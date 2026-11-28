@@ -1,54 +1,47 @@
 # Open Lecturer AI
 
-**Buat draf bahan ajar, asesmen, dan dukungan riset dengan bantuan AI—lalu periksa sebelum digunakan.** Proyek ini menyediakan contoh dan panduan untuk dosen. Anda tidak perlu menulis kode untuk mencoba tugas-tugas yang sudah tersedia.
+**Alat bantu terbuka untuk membuat draf bahan ajar, asesmen, dan materi riset dengan AI—lalu memeriksanya sebelum digunakan.** Dirancang untuk dosen. Anda bisa mencobanya tanpa menulis kode.
 
-Open Lecturer AI berjalan di dalam [OpenCode Desktop](https://opencode.ai/desktop). Ini bukan aplikasi chat terpisah. Anda membuka folder proyek ini di OpenCode, lalu meminta bantuan lewat contoh prompt.
+Open Lecturer AI dijalankan di aplikasi [OpenCode Desktop](https://opencode.ai/desktop). Anggap OpenCode sebagai ruang kerja, dan proyek ini sebagai kumpulan contoh serta panduan yang Anda gunakan di dalamnya.
 
-## Mengapa menggunakan OpenCode?
+## Mulai dalam beberapa langkah
 
-Anda bisa memilih berbagai model AI. Mulai dari model bertanda **Free** di `/models` atau model gratis dari penyedia yang Anda gunakan; pilihan, batas, dan ketentuan datanya dapat berubah. Proyek ini mengarahkan keluaran agar ringkas untuk menghemat token. Jangan aktifkan billing atau auto-recharge jika ingin menjaga biaya tetap nol. Baca [tutorial memilih model gratis dan hemat token](tutorials/108-connect-models/README.md) serta [informasi model OpenCode](https://opencode.ai/docs/models/).
-
-## Mulai di sini
-
-1. **Pasang OpenCode Desktop.** Unduh dari [situs OpenCode](https://opencode.ai/desktop) dan buka aplikasinya.
-2. **Unduh proyek ini.** Pilih **Code → Download ZIP** di GitHub, lalu ekstrak ZIP ke folder yang mudah ditemukan. [Unduh ZIP langsung](https://github.com/iwanconysetiadi/open-lecturer-ai/archive/refs/heads/master.zip). Anda tidak perlu memakai Git.
-3. **Buka foldernya.** Di OpenCode Desktop, buka folder hasil ekstrak `open-lecturer-ai` sebagai proyek.
-4. **Hubungkan model.** Di sesi proyek, jalankan `/models` dan pilih model bertanda **Free** untuk mulai tanpa biaya API. Jika model tertentu diperlukan, jalankan `/connect` dan ikuti petunjuknya. Lihat [tutorial koneksi GPT, Claude, atau Gemini](tutorials/108-connect-models/README.md) untuk membandingkan akses gratis, langganan, dan API.
-5. **Coba prompt pertama.** Salin ini ke sesi:
+1. **Pasang OpenCode Desktop** dari [situs resminya](https://opencode.ai/desktop).
+2. **Unduh proyek ini.** Di halaman GitHub, pilih **Code → Download ZIP**, lalu ekstrak berkasnya. [Unduh ZIP langsung](https://github.com/iwanconysetiadi/open-lecturer-ai/archive/refs/heads/master.zip). Anda tidak perlu memasang Git.
+3. **Buka folder proyek** yang sudah diekstrak di OpenCode Desktop.
+4. **Pilih model.** Di kolom percakapan, ketik `/models`, lalu pilih model bertanda **Free** jika tersedia. Untuk pilihan lain, ikuti [panduan koneksi GPT, Claude, atau Gemini](tutorials/108-connect-models/README.md). Model gratis dapat memiliki kuota dan aturan privasi yang berbeda.
+5. **Ketik permintaan Anda** di kolom percakapan. Contoh, salin ini dan tempelkan bahan kuliah Anda di bagian bawah:
 
    ```text
-   /create-diktat
-   Topik: [topik kuliah Anda]
-   Audiens: [program dan tingkat mahasiswa]
-   Durasi: [lama pertemuan]
-   Jawab dalam bahasa Indonesia.
+   Ringkas bahan kuliah berikut untuk mahasiswa tahun kedua dalam bahasa Indonesia.
+   Batasi ringkasan menjadi 5 poin. Pertahankan konsep dan persamaan penting.
+   Jangan menambah sumber atau fakta yang tidak ada di bahan. Tandai bagian
+   yang perlu saya periksa.
+
+   BAHAN KULIAH:
+   [tempel bahan di sini]
    ```
 
-Langkah bergambar dan bantuan jika macet ada di [Tutorial Memulai](tutorials/100-getting-started/README.md).
+Jika perlu bantuan langkah demi langkah, ikuti [Tutorial Memulai](tutorials/100-getting-started/README.md).
 
-## Pilih yang ingin dibuat
+## Pilih tugas
 
-- **Bahan kuliah:** [diktat](tutorials/101-create-diktat/README.md), [ringkasan](tutorials/102-summarize-material/README.md), atau [struktur presentasi](tutorials/104-create-ppt-structure/README.md).
-- **Penilaian:** [tugas](tutorials/103-create-assignment/README.md), [kuis](tutorials/106-create-quiz/README.md), atau [RPS](tutorials/105-create-rps/README.md).
-- **Praktikum, riset, dan penyuntingan:** [panduan praktikum](tutorials/107-create-lab-report/README.md), [tinjauan literatur](tutorials/201-review-literature/README.md), [analisis data](tutorials/202-analyze-data/README.md), [pemeriksaan draf](tutorials/203-validate-academic-output/README.md), atau [tinjauan tulisan generik dan berulang](tutorials/204-review-ai-slop/README.md).
-- **Hasil siap dibagikan:** [ekspor PDF](tutorials/301-export-latex-pdf/README.md).
+- **Menyiapkan bahan kuliah:** [diktat](tutorials/101-create-diktat/README.md), [ringkasan](tutorials/102-summarize-material/README.md), [presentasi](tutorials/104-create-ppt-structure/README.md), atau [RPS](tutorials/105-create-rps/README.md).
+- **Menyusun penilaian:** [tugas](tutorials/103-create-assignment/README.md) atau [kuis](tutorials/106-create-quiz/README.md).
+- **Membantu praktikum dan riset:** [laporan praktikum](tutorials/107-create-lab-report/README.md), [tinjauan literatur](tutorials/201-review-literature/README.md), atau [analisis data](tutorials/202-analyze-data/README.md).
+- **Membuat dokumen PDF:** coba [satu prompt menjadi PDF LaTeX](tutorials/303-latex-thermodynamics/README.md) dan lihat [contoh PDF gas ideal](examples/latex/ideal-gas-handout/build/contoh-produksi.pdf).
 
-Anda cukup memilih satu tutorial yang sesuai kebutuhan. Tidak perlu mempelajari semua bagian proyek.
+Pilih satu tugas yang sesuai. Anda tidak perlu mempelajari semua panduan untuk mulai.
 
-## Sebelum memakai hasil AI
+## Sebelum memakai hasilnya
 
-- Cocokkan fakta dan persamaan dengan sumber asli.
-- Gunakan CPL, aturan penilaian, dan kebijakan resmi dari institusi Anda. Jangan biarkan AI menebaknya.
-- Jangan masukkan data mahasiswa atau dokumen rahasia sebelum memastikan aturan institusi dan penyedia model mengizinkannya.
-- Dosen meninjau dan menyetujui bahan sebelum diajarkan, dinilai, atau dibagikan.
+- Periksa fakta, persamaan, dan angka dengan bahan sumber.
+- Jangan masukkan data mahasiswa atau dokumen rahasia kecuali aturan institusi dan penyedia mengizinkannya.
+- Sesuaikan hasil dengan kebutuhan mata kuliah dan tinjau sendiri sebelum dibagikan atau dinilai.
 
-## Untuk yang ingin tahu lebih jauh
-
-Di dalam proyek, **command** adalah pintasan seperti `/create-diktat`; **Skill** adalah panduan tugas yang bisa dipakai ulang; **Agent** mengatur langkah untuk suatu jenis tugas. Anda dapat memakai proyek tanpa mengubah atau memahami berkas-berkas tersebut.
+## Panduan lainnya
 
 - [Semua tutorial](tutorials/README.md)
-- [Peta folder Skill dan cara memanggilnya](tutorials/304-skill-map/README.md)
-- [Memilih dan memanggil Skill LaTeX](tutorials/304-skill-map/README.md)
-- [Peta berkas proyek](PROJECT-MAP.md)
-- [Panduan mutu akademik](docs/academic-quality.md)
-- [Panduan untuk kontributor](CONTRIBUTING.md)
+- [Panduan model gratis dan hemat token](tutorials/108-connect-models/README.md)
+- [Peta folder Skill](tutorials/304-skill-map/README.md) — untuk yang ingin tahu kemampuan khusus di proyek.
+- [Peta berkas proyek](PROJECT-MAP.md) dan [panduan kontributor](CONTRIBUTING.md)
