@@ -47,6 +47,7 @@ Anda cukup memilih satu tutorial yang sesuai kebutuhan. Tidak perlu mempelajari 
 Di dalam proyek, **command** adalah pintasan seperti `/create-diktat`; **Skill** adalah panduan tugas yang bisa dipakai ulang; **Agent** mengatur langkah untuk suatu jenis tugas. Anda dapat memakai proyek tanpa mengubah atau memahami berkas-berkas tersebut.
 
 - [Semua tutorial](tutorials/README.md)
+- [Memilih dan memanggil Skill LaTeX](tutorials/304-skill-latex/README.md)
 - [Peta berkas proyek](PROJECT-MAP.md)
 - [Panduan mutu akademik](docs/academic-quality.md)
 - [Panduan untuk kontributor](CONTRIBUTING.md)

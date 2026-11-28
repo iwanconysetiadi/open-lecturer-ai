@@ -32,6 +32,7 @@ Jika belum pernah memakai proyek ini, mulai dari [Memulai dengan OpenCode](100-g
 - [Mengekspor PDF dengan LaTeX](301-export-latex-pdf/README.md)
 - [Membuat Skill untuk tugas berulang](302-generate-skill/README.md)
 - [Membuat PDF LaTeX dari diktat termodinamika](303-latex-thermodynamics/README.md)
+- [Memilih dan memanggil Skill LaTeX](304-skill-latex/README.md)
 
 ## Cara mencoba satu tutorial
 
