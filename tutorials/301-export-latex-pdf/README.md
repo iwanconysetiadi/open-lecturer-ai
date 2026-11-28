@@ -30,3 +30,5 @@ Perintah berhasil jika menghasilkan `main.pdf` tanpa referensi yang belum terdef
 
 ## Sebelum dibagikan
 Periksa PDF, persamaan, font, sitasi, jumlah halaman, dan log build. Contoh struktur proyek ada di `example-output.md`; isi tetap perlu persetujuan dosen.
+
+Untuk contoh khusus diktat Termodinamika, lihat [tutorial LaTeX Termodinamika](../303-latex-thermodynamics/README.md).
