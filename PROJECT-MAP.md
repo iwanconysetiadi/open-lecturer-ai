@@ -1,27 +1,27 @@
 # Peta Proyek
 
-## Mulai
-- [Peta fase](GETTING-STARTED.md) -> sembilan fase dari instalasi hingga kontribusi
-- [Indeks tutorial](tutorials/README.md) -> jalur pembelajaran berurutan
-- [Memulai](tutorials/100-getting-started/README.md) -> instalasi, akun, koneksi, menjalankan pertama kali, model gratis
+## Jika Anda dosen yang baru mencoba
 
-## Pengajaran
-- `/create-diktat` -> tujuan pembelajaran + catatan kuliah + validasi
-- `/create-summary` -> ringkasan pengajaran / handout
-- `/create-assignment` -> tugas + rubrik
-- `/create-ppt-structure` -> naratif kuliah per slide
-- `/create-rps` -> RPS + pemetaan CPL-CPMK + rencana mingguan
-- `/create-quiz` -> kisi-kisi ujian + butir soal + kunci jawaban
-- `/create-lab-report` -> panduan laboratorium + analisis + struktur laporan
+1. Baca [README](README.md) untuk cara mulai.
+2. Buka [Tutorial Memulai](tutorials/100-getting-started/README.md) jika perlu bantuan membuka proyek atau memilih model.
+3. Pilih satu tugas dari [indeks tutorial](tutorials/README.md).
 
-## Riset
-- `/review-literature` -> catatan artikel + sintesis bukti
-- `@data-analysis` -> perencanaan analisis data yang reprodusibel
-- `/validate-academic-output` -> tinjauan ilmiah independen
+Anda tidak perlu membuka folder teknis di bawah ini untuk memakai command yang tersedia.
 
-## Produksi
-- `/create-latex-pdf` -> proyek LaTeX + PDF terkompilasi + laporan QA
+## Isi proyek
 
-## Perluas
-- `/create-skill` -> Skill baru + tutorial opsional + validasi
-- Tambahkan kemampuan baru di bawah `.opencode/skills/<id>/SKILL.md`, lalu panggil langsung dengan `@<id>` atau gabungkan ke dalam Agent/Command.
+- `.opencode/commands/` — pintasan tugas, misalnya `/create-diktat`.
+- `.opencode/skills/` — panduan yang dipakai ulang untuk jenis tugas tertentu.
+- `.opencode/agents/` — pengatur langkah untuk tugas khusus.
+- `tutorials/` — petunjuk sederhana dan contoh keluaran.
+- `examples/` — bahan dan contoh latihan.
+- `workflows/` — resep yang menggabungkan beberapa langkah.
+- `handbook/` dan `docs/` — penjelasan konsep, mutu akademik, dan penggunaan lanjutan.
+- `tests/` — pemeriksaan berkas proyek untuk kontributor.
+
+## Pintasan yang tersedia
+
+- Mengajar: `/create-diktat`, `/create-summary`, `/create-assignment`, `/create-ppt-structure`, `/create-rps`, `/create-quiz`, `/create-lab-report`.
+- Meneliti dan memeriksa: `/review-literature`, `@data-analysis`, `/validate-academic-output`.
+- Menyiapkan dokumen: `/create-latex-pdf`.
+- Menambah panduan tugas: `/create-skill`.

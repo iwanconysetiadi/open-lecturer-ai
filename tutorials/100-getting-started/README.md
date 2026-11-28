@@ -1,48 +1,59 @@
 # Memulai dengan OpenCode
 
-Panduan ini membantu Anda membuka proyek dan menjalankan satu prompt. Akun berbayar tidak diperlukan jika Anda memilih model gratis yang tersedia.
+Ikuti panduan ini satu kali untuk membuka proyek dan mencoba prompt pertama. Anda tidak perlu memakai Git atau terminal.
 
 ## Yang diperlukan
-- Windows 10/11, macOS, atau Linux.
+
+- Komputer dengan Windows, macOS, atau Linux.
 - Koneksi internet.
-- OpenCode Desktop dan satu model yang dapat dipilih.
+- OpenCode Desktop dan akses ke satu model AI. Biaya atau langganan bergantung pada penyedia yang dipilih.
 
-## Langkah 1: Pasang dan buka aplikasi
-Unduh OpenCode Desktop dari [halaman unduhan](https://opencode.ai/desktop), pasang, lalu buka aplikasinya. Jika Anda memilih versi terminal, petunjuknya ada di [halaman instalasi](https://opencode.ai/download).
+## Langkah 1: Pasang OpenCode
 
-## Langkah 2: Pilih model
-Di sesi OpenCode, jalankan `/connect`, pilih penyedia, lalu ikuti petunjuknya. Setelah itu jalankan `/models` dan pilih salah satu model yang tampil. Akun dan model berbayar bersifat opsional.
+Unduh OpenCode Desktop dari [situs OpenCode](https://opencode.ai/desktop), pasang, lalu buka aplikasinya.
 
-Jika daftar model kosong, selesaikan koneksi penyedia terlebih dahulu. Lihat [panduan penyedia](https://opencode.ai/docs/providers/) bila diperlukan.
+## Langkah 2: Unduh proyek ini
 
-## Langkah 3: Buka proyek dan coba prompt
-1. Buka folder `open-lecturer-ai` di OpenCode Desktop dan mulai sesi baru.
-2. Pastikan `AGENTS.md` terlihat di akar folder proyek.
-3. Kirim prompt ini:
+1. Buka halaman [Open Lecturer AI di GitHub](https://github.com/iwanconysetiadi/open-lecturer-ai).
+2. Tekan tombol **Code**, lalu pilih **Download ZIP**.
+3. Setelah unduhan selesai, ekstrak ZIP. Ingat lokasi folder `open-lecturer-ai`.
 
-   ```text
-   Jelaskan tujuan repositori ini dalam lima poin singkat. Jawab dalam bahasa Indonesia.
-   ```
+## Langkah 3: Buka proyek di OpenCode
 
-4. Jika sudah berhasil, coba satu tugas akademik:
+Di OpenCode Desktop, pilih untuk membuka folder proyek, lalu pilih folder `open-lecturer-ai` yang tadi diekstrak. Mulai sesi baru. Folder yang benar berisi berkas `AGENTS.md`.
 
-   ```text
-   /create-summary
-   Sumber: examples/physics/wave-interference/course-brief.md
-   Audiens: mahasiswa Fisika Teknik tahun kedua
-   Panjang: handout satu halaman
-   Jawab dalam bahasa Indonesia.
-   ```
+## Langkah 4: Hubungkan model
 
-## Tanda berhasil
-Prompt pertama menghasilkan ringkasan singkat tentang isi proyek. Prompt kedua menghasilkan draf ringkasan materi yang dapat Anda cocokkan dengan `course-brief.md`.
+Di sesi proyek:
 
-## Sebelum memasukkan materi
-Ketentuan model berbeda-beda. Jangan masukkan data mahasiswa, riset belum terbit, atau dokumen rahasia ke model sebelum memastikan hal itu sesuai kebijakan institusi dan ketentuan penyedia. Jangan bagikan API key.
+1. Ketik `/connect` dan tekan Enter.
+2. Pilih penyedia yang ingin Anda gunakan dan ikuti petunjuk di layar.
+3. Ketik `/models` dan pilih model yang tersedia.
 
-## Jika terjadi kendala
-- **Model tidak muncul:** jalankan `/connect` dan selesaikan pengaturan penyedia, lalu periksa `/models` lagi.
-- **Folder tidak dikenali:** buka folder proyek yang berisi `AGENTS.md` dan mulai sesi baru.
-- **Jawaban tidak konsisten:** periksa klaim penting terhadap sumber dan catat model yang digunakan.
+Biaya dan aturan penyimpanan data berbeda antarpenyedia. Jangan masukkan data mahasiswa atau dokumen rahasia sebelum memastikan aturan institusi dan penyedia mengizinkannya. Untuk bantuan, lihat [panduan penyedia OpenCode](https://opencode.ai/docs/providers/).
 
-Setelah ini, pilih tutorial yang sesuai kebutuhan Anda di [indeks tutorial](../README.md). Tidak perlu mengerjakannya secara berurutan.
+## Langkah 5: Coba prompt pertama
+
+Ketik atau salin ini ke sesi:
+
+```text
+Jelaskan tujuan repositori ini dalam lima poin singkat. Jawab dalam bahasa Indonesia.
+```
+
+Jika berhasil, Anda akan melihat ringkasan singkat tentang proyek. Setelah itu, coba tugas kuliah:
+
+```text
+/create-summary
+Sumber: examples/physics/wave-interference/course-brief.md
+Audiens: mahasiswa Fisika Teknik tahun kedua
+Panjang: handout satu halaman
+Jawab dalam bahasa Indonesia.
+```
+
+## Jika ada masalah
+
+- **Tidak ada model yang muncul:** jalankan `/connect` lagi dan selesaikan pengaturan penyedia.
+- **Folder proyek tidak terbuka:** pastikan Anda mengekstrak ZIP dan memilih folder yang berisi `AGENTS.md`.
+- **Jawaban tidak tepat:** periksa klaim terhadap bahan sumber. AI dapat membuat kesalahan.
+
+Sekarang pilih [tutorial sesuai kebutuhan](../README.md). Anda tidak perlu mengerjakan tutorial lain secara berurutan.
