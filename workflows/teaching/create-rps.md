@@ -2,7 +2,7 @@
 
 Masukan: identitas mata kuliah, SKS, semester, prasyarat, CPL institusi, kebijakan asesmen.
 
-`rps-cpmk -> learning-objectives -> assessment-rubric -> consistency check -> lecturer review`
+`rps-cpmk -> learning-objectives -> rubric-design -> consistency check -> lecturer review`
 
 Keluaran: identitas mata kuliah, matriks CPL-CPMK, rencana mingguan, bobot asesmen, referensi, daftar periksa tinjauan.
 

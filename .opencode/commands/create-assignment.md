@@ -3,7 +3,7 @@ description: Rancang tugas perguruan tinggi yang selaras beserta rubrik penilaia
 agent: assessment-designer
 ---
 
-Gunakan @learning-objectives, @assignment-design, dan @assessment-rubric. Kembalikan ringkasan tugas untuk mahasiswa dan catatan dosen terpisah berisi pendekatan solusi dan logika penilaian.
+Gunakan @learning-objectives, @assignment-design, dan @rubric-design. Pastikan instruksi dapat dikerjakan dalam waktu dan sumber daya yang disebutkan. Jika konteksnya teknis, periksa klaim kunci dengan @scientific-validation. Kembalikan ringkasan tugas untuk mahasiswa dan catatan dosen terpisah berisi pendekatan solusi dan logika penilaian.
 
 ## Contoh prompt
 ```text

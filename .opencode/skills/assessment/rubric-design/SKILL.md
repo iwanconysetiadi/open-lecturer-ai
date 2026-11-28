@@ -1,5 +1,5 @@
 ---
-name: assessment-rubric
+name: rubric-design
 description: Buat rubrik penilaian, panduan penskoran, kriteria penilaian, dan deskriptor kinerja untuk tugas, proyek, laporan, presentasi, dan kerja laboratorium.
 ---
 

@@ -4,7 +4,7 @@ Ikuti panduan ini satu kali untuk membuka proyek dan mencoba prompt pertama. And
 
 ## Mengapa OpenCode?
 
-Dalam satu aplikasi, Anda dapat memilih berbagai model AI. Beberapa pilihan tersedia gratis, jadi Anda bisa mencoba tanpa langsung membayar model. Daftar dan batas model gratis dapat berubah. Periksa `/models` dan ketentuan penyedia; gratis tidak selalu berarti materi Anda boleh dikirim dengan aman.
+Dalam satu aplikasi, Anda dapat memilih berbagai model AI. Untuk mulai tanpa biaya API, buka `/models` dan pilih model bertanda **Free** bila tersedia. Daftar serta batasnya dapat berubah. Jangan aktifkan billing atau auto-recharge jika ingin tetap di free tier. Periksa ketentuan privasi penyedia sebelum mengirim materi kuliah.
 
 ## Yang diperlukan
 
@@ -28,11 +28,11 @@ Di OpenCode Desktop, pilih untuk membuka folder proyek, lalu pilih folder `open-
 
 ## Langkah 4: Hubungkan model
 
-Di sesi proyek:
+Di sesi proyek, mulai dengan:
 
-1. Ketik `/connect` dan tekan Enter.
-2. Pilih penyedia yang ingin Anda gunakan dan ikuti petunjuk di layar.
-3. Ketik `/models` dan pilih model yang tersedia.
+1. Ketik `/models` dan pilih model bertanda **Free** bila ingin mulai tanpa biaya API.
+2. Jika model yang Anda perlukan belum muncul, ketik `/connect`, pilih penyedia, dan ikuti petunjuk di layar.
+3. Jika memakai ChatGPT Plus/Pro, pilih login ChatGPT bila tersedia; pemakaian mengikuti kuota paket. Jangan memilih model berbayar atau mengaktifkan billing jika ingin tetap di free tier.
 
 Biaya dan aturan penyimpanan data berbeda antarpenyedia. Jangan masukkan data mahasiswa atau dokumen rahasia sebelum memastikan aturan institusi dan penyedia mengizinkannya. Untuk bantuan, lihat [panduan penyedia OpenCode](https://opencode.ai/docs/providers/).
 
@@ -44,7 +44,7 @@ Ketik atau salin ini ke sesi:
 Jelaskan tujuan repositori ini dalam lima poin singkat. Jawab dalam bahasa Indonesia.
 ```
 
-Jika berhasil, Anda akan melihat ringkasan singkat tentang proyek. Setelah itu, coba tugas kuliah:
+Jika berhasil, Anda akan melihat ringkasan singkat tentang proyek. Untuk menghemat token, ajukan satu tugas dengan batas keluaran yang jelas dan lampirkan hanya sumber yang relevan. Setelah itu, coba tugas kuliah:
 
 ```text
 /create-summary

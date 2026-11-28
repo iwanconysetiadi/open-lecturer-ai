@@ -1,4 +1,4 @@
-# Tutorial Open Lecturer AI
+﻿# Tutorial Open Lecturer AI
 
 Tutorial ini membantu Anda mencoba satu tugas dosen pada satu waktu. Anda tidak perlu menyelesaikan semuanya secara berurutan.
 
@@ -9,6 +9,8 @@ Tutorial ini membantu Anda mencoba satu tugas dosen pada satu waktu. Anda tidak 
 3. Salin prompt contoh, lengkapi bagian dalam tanda kurung siku, lalu tinjau hasilnya sebelum digunakan.
 
 Jika belum pernah memakai proyek ini, mulai dari [Memulai dengan OpenCode](100-getting-started/README.md). Setelah itu, pilih salah satu:
+
+Jika OpenCode meminta Anda menghubungkan model, ikuti [tutorial menghubungkan GPT, Claude, atau Gemini](108-connect-models/README.md).
 
 ## Mengajar
 
@@ -31,8 +33,9 @@ Jika belum pernah memakai proyek ini, mulai dari [Memulai dengan OpenCode](100-g
 
 - [Mengekspor PDF dengan LaTeX](301-export-latex-pdf/README.md)
 - [Membuat Skill untuk tugas berulang](302-generate-skill/README.md)
+- [Peta folder Skill dan cara memanggilnya](304-skill-map/README.md)
 - [Membuat PDF LaTeX dari diktat termodinamika](303-latex-thermodynamics/README.md)
-- [Memilih dan memanggil Skill LaTeX](304-skill-latex/README.md)
+- [Memilih dan memanggil Skill LaTeX](304-skill-map/README.md)
 
 ## Cara mencoba satu tutorial
 

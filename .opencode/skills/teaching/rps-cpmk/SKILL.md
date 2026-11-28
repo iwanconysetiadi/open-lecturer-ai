@@ -83,4 +83,4 @@ Lecturer-review checklist:
 - Tinjauan dosen pengampu dan koordinator kurikulum.
 
 ## Serah Terima
-Teruskan ke `learning-objectives` dan `assessment-rubric` untuk penyempurnaan, lalu tinjauan dosen. Wajibkan `scientific-validation` bila memuat klaim teknis.
+Teruskan ke `learning-objectives` dan `rubric-design` untuk penyempurnaan, lalu tinjauan dosen. Wajibkan `scientific-validation` bila memuat klaim teknis.

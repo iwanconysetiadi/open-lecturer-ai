@@ -86,4 +86,4 @@ Review checklist:
 - Uji waktu terhadap durasi sesi.
 
 ## Serah Terima
-Teruskan ke `assessment-rubric` untuk konsistensi penskoran dan ke `scientific-validation` untuk kebenaran teknis.
+Teruskan ke `rubric-design` untuk konsistensi penskoran dan ke `scientific-validation` untuk kebenaran teknis.

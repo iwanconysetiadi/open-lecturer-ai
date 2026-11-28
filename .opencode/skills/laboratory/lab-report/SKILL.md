@@ -79,4 +79,4 @@ Assessment criteria
 - Kalibrasi laporan contoh terhadap kriteria asesmen.
 
 ## Serah Terima
-Teruskan klaim teknis dan interpretasi data ke `scientific-validation` sebelum penilaian atau publikasi, dan gunakan `assessment-rubric` untuk menilai laporan.
+Teruskan klaim teknis dan interpretasi data ke `scientific-validation` sebelum penilaian atau publikasi, dan gunakan `rubric-design` untuk menilai laporan.

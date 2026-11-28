@@ -30,7 +30,7 @@ Rancang tugas yang menghasilkan bukti sahih atas capaian pembelajaran yang dituj
 6. Rancang akuntabilitas individual untuk kerja kelompok.
 7. Sediakan panduan solusi untuk dosen secara terpisah dari ringkasan tugas untuk mahasiswa.
 8. Uji kejelasan dengan pembaca yang belum mengenal topik.
-9. Panggil `assessment-rubric` untuk kriteria penilaian.
+9. Panggil `rubric-design` untuk kriteria penilaian.
 
 ## Template Keluaran
 ```text
@@ -83,4 +83,4 @@ Instructor note
 - Pemeriksaan integritas: kebocoran jawaban, data, dan kebijakan AI.
 
 ## Serah Terima
-Pasangkan dengan `assessment-rubric`, teruskan butir teknis ke `quiz-exam` bila relevan, dan wajibkan `scientific-validation` untuk data atau klaim teknis sebelum dirilis.
+Pasangkan dengan `rubric-design`, teruskan butir teknis ke `quiz-exam` bila relevan, dan wajibkan `scientific-validation` untuk data atau klaim teknis sebelum dirilis.

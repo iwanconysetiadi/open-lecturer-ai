@@ -3,7 +3,7 @@ description: Susun Rencana Pembelajaran Semester (RPS) dengan keselarasan CPL-CP
 agent: curriculum-designer
 ---
 
-Gunakan @rps-cpmk, @learning-objectives, dan @assessment-rubric. Tanyakan identitas mata kuliah, SKS, dan CPL institusi; jika tidak ada, gunakan placeholder (penanda tempat) yang diberi label jelas alih-alih mengarang kebijakan. Kembalikan rencana mingguan, bobot asesmen, dan daftar periksa tinjauan dosen.
+Gunakan @rps-cpmk, @learning-objectives, dan @rubric-design. Gunakan teks CPL, identitas mata kuliah, SKS, kebijakan, dan bobot hanya dari informasi yang diberikan. Untuk hal yang belum tersedia, pakai placeholder berlabel alih-alih mengarang aturan institusi. Periksa konsistensi minggu, CPMK, kegiatan, asesmen, dan total bobot. Kembalikan draf RPS dan butir yang wajib ditinjau dosen.
 
 ## Contoh prompt
 ```text

@@ -10,7 +10,7 @@ Keluaran: templat umpan balik yang merujuk rubrik
 
 ## Usulan berkas
 ```text
-.opencode/skills/lab-report-feedback/SKILL.md
+.opencode/skills/laboratory/lab-report-feedback/SKILL.md
 ```
 
 ## Isi yang diharapkan

@@ -3,7 +3,7 @@ description: Rancang kisi-kisi kuis atau ujian dengan butir soal yang selaras da
 agent: assessment-designer
 ---
 
-Gunakan @learning-objectives, @quiz-exam, dan @assessment-rubric. Hasilkan kisi-kisi, butir soal dengan kunci jawaban dan penskoran, serta daftar periksa tinjauan. Pisahkan butir soal untuk mahasiswa dari catatan dosen.
+Gunakan @learning-objectives, @quiz-exam, dan @rubric-design. Buat kisi-kisi sebelum menulis butir. Periksa kecukupan informasi, kejelasan bahasa, tingkat kognitif, waktu, serta keselarasan kunci dan poin. Untuk soal teknis, periksa hitungan dan satuannya secara terpisah. Pisahkan keluaran mahasiswa dari kunci dan catatan dosen.
 
 ## Contoh prompt
 ```text

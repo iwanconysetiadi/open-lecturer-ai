@@ -2,7 +2,7 @@
 
 Masukan: capaian pembelajaran, tingkat kognitif, alokasi waktu, format, sumber daya yang diizinkan.
 
-`learning-objectives -> assignment-design -> assessment-rubric -> solvability check -> lecturer review`
+`learning-objectives -> assignment-design -> rubric-design -> solvability check -> lecturer review`
 
 Keluaran: panduan mahasiswa, catatan pengajar, rubrik analitik, pemeriksaan kelayakan penyelesaian.
 

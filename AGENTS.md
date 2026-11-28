@@ -14,8 +14,14 @@ Bangun alur kerja AI yang terbuka, dapat diperiksa, dan reprodusibel untuk dosen
 - Saat menghasilkan dukungan riset, pertahankan provenans dan tandai ketidakpastian.
 - Jangan menganggap keluaran AI sebagai otoritatif hanya karena terdengar lancar.
 
+## Hemat token dan biaya
+- Utamakan model gratis yang tersedia atau model berbiaya paling rendah yang memadai; jangan mengaktifkan billing, auto-recharge, atau fallback berbayar tanpa permintaan pengguna.
+- Untuk tugas rutin, berikan keluaran ringkas sesuai batas panjang pengguna. Jangan mengulang sumber, membuat beberapa versi, atau menambahkan latar belakang yang tidak diminta.
+- Kerjakan satu keluaran yang diminta, gunakan berkas sumber yang relevan saja, dan panggil hanya Skill/Agent yang diperlukan.
+- Hemat token tidak boleh menghilangkan asumsi, satuan, provenans, validasi penting, atau peringatan akademik.
+
 ## Konvensi repositori
-- Letakkan kemampuan yang dapat digunakan kembali di `.opencode/skills/<id>/SKILL.md`.
+- Kelompokkan Skill di `.opencode/skills/<kategori>/<id>/SKILL.md`; nama folder `<id>` adalah ID yang dipanggil dengan `@<id>` di OpenCode.
 - Letakkan agent spesialis di `.opencode/agents/`.
 - Letakkan pintasan tugas di `.opencode/commands/`.
 - Letakkan konten pembelajaran langkah demi langkah di `tutorials/`.

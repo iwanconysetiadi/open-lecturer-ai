@@ -8,13 +8,14 @@ skill_dir = ROOT / ".opencode" / "skills"
 agent_dir = ROOT / ".opencode" / "agents"
 command_dir = ROOT / ".opencode" / "commands"
 
-skill_names = {
-    p.parent.name for p in skill_dir.glob("*/SKILL.md")
-}
+skill_paths = list(skill_dir.rglob("SKILL.md"))
+skill_names = {p.parent.name for p in skill_paths}
+if len(skill_names) != len(skill_paths):
+    errors.append("Duplicate skill ID (folder name) under .opencode/skills")
 agent_names = {p.stem for p in agent_dir.glob("*.md")}
 
 # Validate skill and agent metadata used by OpenCode.
-for path in skill_dir.glob("*/SKILL.md"):
+for path in skill_paths:
     content = path.read_text(encoding="utf-8-sig")
     name = re.search(r"(?m)^name:\s*([^\s#]+)\s*$", content)
     if not content.startswith("---") or not re.search(r"(?m)^description:\s*\S", content):

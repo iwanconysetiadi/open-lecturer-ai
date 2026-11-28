@@ -6,14 +6,14 @@ Open Lecturer AI berjalan di dalam [OpenCode Desktop](https://opencode.ai/deskto
 
 ## Mengapa menggunakan OpenCode?
 
-Anda bisa memilih dari berbagai model AI dalam satu aplikasi. Ada juga pilihan model gratis, sehingga dosen dapat mencoba alur kerja tanpa langsung membeli model berbayar. Pilihan gratis, batas pemakaian, dan ketersediaannya dapat berubah; lihat daftar `/models` di aplikasi. Ketentuan privasi juga berbeda antarpenyedia, jadi model gratis belum tentu cocok untuk bahan rahasia. Baca [informasi model](https://opencode.ai/docs/models) dan [daftar model Console](https://opencode.ai/docs/console/models/).
+Anda bisa memilih berbagai model AI. Mulai dari model bertanda **Free** di `/models` atau model gratis dari penyedia yang Anda gunakan; pilihan, batas, dan ketentuan datanya dapat berubah. Proyek ini mengarahkan keluaran agar ringkas untuk menghemat token. Jangan aktifkan billing atau auto-recharge jika ingin menjaga biaya tetap nol. Baca [tutorial memilih model gratis dan hemat token](tutorials/108-connect-models/README.md) serta [informasi model OpenCode](https://opencode.ai/docs/models/).
 
 ## Mulai di sini
 
 1. **Pasang OpenCode Desktop.** Unduh dari [situs OpenCode](https://opencode.ai/desktop) dan buka aplikasinya.
 2. **Unduh proyek ini.** Pilih **Code → Download ZIP** di GitHub, lalu ekstrak ZIP ke folder yang mudah ditemukan. [Unduh ZIP langsung](https://github.com/iwanconysetiadi/open-lecturer-ai/archive/refs/heads/master.zip). Anda tidak perlu memakai Git.
 3. **Buka foldernya.** Di OpenCode Desktop, buka folder hasil ekstrak `open-lecturer-ai` sebagai proyek.
-4. **Hubungkan model.** Di sesi proyek, jalankan `/connect`, ikuti petunjuk penyedia model, lalu pilih model yang tersedia lewat `/models`. Biaya dan aturan penggunaan bergantung pada penyedia; periksa sebelum memasukkan bahan kuliah.
+4. **Hubungkan model.** Di sesi proyek, jalankan `/models` dan pilih model bertanda **Free** untuk mulai tanpa biaya API. Jika model tertentu diperlukan, jalankan `/connect` dan ikuti petunjuknya. Lihat [tutorial koneksi GPT, Claude, atau Gemini](tutorials/108-connect-models/README.md) untuk membandingkan akses gratis, langganan, dan API.
 5. **Coba prompt pertama.** Salin ini ke sesi:
 
    ```text
@@ -47,7 +47,8 @@ Anda cukup memilih satu tutorial yang sesuai kebutuhan. Tidak perlu mempelajari 
 Di dalam proyek, **command** adalah pintasan seperti `/create-diktat`; **Skill** adalah panduan tugas yang bisa dipakai ulang; **Agent** mengatur langkah untuk suatu jenis tugas. Anda dapat memakai proyek tanpa mengubah atau memahami berkas-berkas tersebut.
 
 - [Semua tutorial](tutorials/README.md)
-- [Memilih dan memanggil Skill LaTeX](tutorials/304-skill-latex/README.md)
+- [Peta folder Skill dan cara memanggilnya](tutorials/304-skill-map/README.md)
+- [Memilih dan memanggil Skill LaTeX](tutorials/304-skill-map/README.md)
 - [Peta berkas proyek](PROJECT-MAP.md)
 - [Panduan mutu akademik](docs/academic-quality.md)
 - [Panduan untuk kontributor](CONTRIBUTING.md)

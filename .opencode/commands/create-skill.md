@@ -3,7 +3,7 @@ description: Hasilkan Skill OpenCode baru dengan struktur dan validasi yang bena
 agent: skill-architect
 ---
 
-Gunakan @skill-authoring. Tanyakan tugas akademik, pengguna sasaran, kondisi pemicu, dan kemampuan terkait. Kembalikan `.opencode/skills/<id>/SKILL.md` yang baru, tutorial yang sesuai bila ditujukan untuk pengguna, dan hasil validator. Jangan pernah membuat Skill untuk tugas sekali pakai; sarankan Command atau prompt langsung sebagai gantinya.
+Gunakan @skill-authoring. Simpulkan kategori dan ID dari tugasnya; ikuti kelompok yang ada di `.opencode/skills/` (misalnya `teaching/<id>/SKILL.md`, `assessment/<id>/SKILL.md`, `research/<id>/SKILL.md`, atau `quality/<id>/SKILL.md`). Pertahankan ID Skill yang sudah ada dan jangan membuat duplikat. Buat Skill hanya untuk prosedur berulang; untuk tugas sekali pakai, sarankan Command atau prompt langsung. Jalankan `python tests/validate_project.py` dan perbarui tutorial/pemanggilan jika perlu.
 
 ## Contoh prompt
 ```text

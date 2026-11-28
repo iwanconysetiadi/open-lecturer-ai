@@ -2,7 +2,7 @@
 
 Masukan: tugas akademik, pengguna sasaran, kondisi pemicu, kemampuan terkait.
 
-`skill-authoring -> draft SKILL.md -> compose into Agent or Command -> tutorial and example -> validator -> lecturer review`
+`skill-authoring -> choose category and ID -> draft SKILL.md -> compose into Agent or Command -> tutorial and example -> validator -> lecturer review`
 
 Keluaran: folder Skill baru, tutorial dan contoh opsional, hasil validator.
 

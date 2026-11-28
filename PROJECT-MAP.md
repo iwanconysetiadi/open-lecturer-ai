@@ -25,3 +25,22 @@ Anda tidak perlu membuka folder teknis di bawah ini untuk memakai command yang t
 - Meneliti dan memeriksa: `/review-literature`, `@data-analysis`, `/validate-academic-output`.
 - Menyiapkan dokumen: `/create-latex-pdf`.
 - Menambah panduan tugas: `/create-skill`.
+
+## Kategori Skill
+
+Skill dikelompokkan menurut pekerjaan utama. ID untuk pemanggilan `@` adalah nama folder Skill paling bawah; nama kategori hanya untuk merapikan berkas.
+
+```text
+.opencode/skills/
+teaching/              # learning-objectives, lecture-notes, material-summary, rps-cpmk
+presentation/          # ppt-structure
+assessment/            # assignment-design, quiz-exam, rubric-design
+laboratory/            # lab-report
+research/              # literature-review, paper-summary
+scientific-computing/  # data-analysis
+quality/               # ai-slop-review, scientific-validation
+typesetting/           # latex-pdf dan tujuh Skill kerja LaTeX
+meta/                  # skill-authoring
+```
+
+Lihat [peta folder Skill dan daftar ID](tutorials/304-skill-map/README.md). Panduan menambahkan Skill ada di [tutorial Membuat Skill](tutorials/302-generate-skill/README.md).

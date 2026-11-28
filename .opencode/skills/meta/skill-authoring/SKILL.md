@@ -22,8 +22,8 @@ Rancang Skill yang dapat digunakan ulang dan dapat diperiksa (inspectable), yang
 
 ## Alur Kerja
 1. Pastikan tugas dapat diulang dan lebih tepat dibuat sebagai Skill daripada Command atau Agent.
-2. Pilih `id` dalam format kebab-case dan buat `.opencode/skills/<id>/SKILL.md`.
-3. Tulis frontmatter YAML dengan `name` sama dengan nama folder dan `description` yang spesifik dan menyatakan kapan menggunakannya.
+2. Pilih `id` dalam format kebab-case dan letakkan di kategori yang sesuai, misalnya `.opencode/skills/teaching/<id>/SKILL.md` atau `.opencode/skills/research/<id>/SKILL.md`. Nama folder terakhir adalah ID pemanggilan `@<id>`.
+3. Tulis frontmatter YAML dengan `name` sama dengan nama folder terakhir dan `description` yang spesifik dan menyatakan kapan menggunakannya.
 4. Tentukan masukan, alur kerja, template keluaran, daftar periksa mutu, pola yang harus dihindari, dan serah terima.
 5. Jaga alur kerja tetap terurut dan dapat diamati; hindari kata kerja kabur.
 6. Rujuk kemampuan terkait berdasarkan nama; jangan menduplikasi instruksinya.
@@ -33,7 +33,7 @@ Rancang Skill yang dapat digunakan ulang dan dapat diperiksa (inspectable), yang
 
 ## Template Keluaran
 ```text
-.opencode/skills/<id>/SKILL.md
+.opencode/skills/<category>/<id>/SKILL.md
 ---
 name: <id>
 description: <when to use this Skill>
