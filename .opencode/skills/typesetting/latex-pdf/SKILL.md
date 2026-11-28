@@ -52,6 +52,13 @@ Hasilkan PDF akademik siap cetak dari sumber LaTeX yang dikendalikan versi, deng
 - Jaga heading tetap bersama paragraf pertama, hindari widow/orphan, tabel atau gambar yang terpisah dari caption, dan float yang jauh dari pembahasannya. Pecah tabel panjang secara wajar dan ulangi kepala tabel bila perlu.
 - Render semua halaman PDF untuk inspeksi. Pastikan setiap halaman A4 terisi secara seimbang, font dan diagram terbaca, persamaan tidak terpotong, margin cetak cukup, serta tidak ada halaman kosong yang tidak disengaja.
 
+## Saat pengguna memberi PDF sebagai acuan visual
+
+- Periksa metadata, ukuran kertas, dan contoh halaman yang mewakili sampul, halaman awal, pembuka bab, teks berjalan, persamaan, tabel/gambar, serta lampiran.
+- Terjemahkan ciri visual yang relevan ke aturan LaTeX yang konsisten: ukuran huruf, margin, indentasi, hierarki judul, header/footer, nomor halaman, caption, dan gaya contoh/definisi.
+- Terapkan gaya pada seluruh dokumen dan tinjau ulang semua halaman hasil render. Pertahankan isi, sumber, dan kebenaran akademik dokumen yang sedang dikerjakan.
+- Tiru tata letak, bukan identitas, klaim, status draf, checklist, atau isi unik dari PDF acuan. Bila format acuan memuat catatan internal atau label pratinjau, jangan salin ke edisi mahasiswa final.
+
 ## Template Keluaran
 ```text
 Project tree:

@@ -1,6 +1,10 @@
 # Diktat Termodinamika: Sifat Zat Murni
 
-PDF mahasiswa final: `diktat-termodinamika-bab-03.pdf`.
+PDF mahasiswa final: `diktat-termodinamika-bab-03.pdf` (39 halaman A4).
+
+## Format dokumen
+
+Tata letak mengikuti contoh diktat buku ajar: sampul formal monokrom, halaman awal bernomor Romawi, daftar isi, judul bab rata kiri, header judul diktat dan bab, nomor halaman di tengah footer, serta persamaan dan contoh bernomor per bab. Isi memakai font serif 11 pt dengan margin cetak A4. PDF acuan dipakai untuk gaya visual; isi dan identitasnya tidak disalin.
 
 ## Bangun ulang
 

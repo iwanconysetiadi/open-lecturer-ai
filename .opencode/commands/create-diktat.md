@@ -3,7 +3,7 @@ description: Tulis diktat utuh seperti buku ajar dan, bila diminta, hasilkan PDF
 agent: teaching-assistant
 ---
 
-Buat dan selesaikan artefak diktat untuk topik, audiens, dan konteks mata kuliah yang tersedia. Periksa berkas proyek yang relevan sebelum menulis agar cakupan dan istilah konsisten. Jalankan tugas sampai manuskrip final selesai; jangan berhenti setelah memberi outline, rencana, atau contoh satu bab jika pengguna meminta diktat lengkap.
+Buat dan selesaikan artefak diktat untuk topik, audiens, dan konteks mata kuliah yang tersedia. Periksa berkas proyek yang relevan sebelum menulis agar cakupan dan istilah konsisten. Jika pengguna memberi PDF acuan, periksa ciri visual pada sampul, halaman awal, halaman bab, dan halaman berisi persamaan/tabel, lalu terapkan gaya yang relevan ke seluruh dokumen tanpa menyalin isi atau catatan internal acuan. Jalankan tugas sampai manuskrip final selesai; jangan berhenti setelah memberi outline, rencana, atau contoh satu bab jika pengguna meminta diktat lengkap.
 
 Gunakan `@learning-objectives` untuk tujuan belajar dan `@lecture-notes` untuk desain serta penulisan manuskrip. Untuk materi ilmiah/kuantitatif gunakan `@scientific-validation`; untuk PDF gunakan `@latex-pdf`. Tinjau draf final dengan `@ai-slop-review` untuk menemukan repetisi dan isi pengisi, tanpa menghapus pengulangan yang memang mendukung pembelajaran.
 
