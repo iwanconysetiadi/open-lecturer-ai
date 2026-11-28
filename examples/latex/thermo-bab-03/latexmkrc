@@ -1,0 +1,3 @@
+@default_files = ('main.tex');
+$pdf_mode = 1;
+$clean_ext = 'aux log out toc loa lot nav snm fdb_latexmk fls synctex.gz';

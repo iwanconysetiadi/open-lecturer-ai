@@ -1,0 +1,78 @@
+﻿\chapter{Kualitas dan tabel sifat air}
+
+\section{Kualitas campuran cair--uap}
+Kualitas $x$ adalah fraksi massa total yang berada dalam fasa uap pada campuran jenuh:
+\begin{equation}
+ x=\frac{m_g}{m_f+m_g}, \qquad 0\leq x\leq 1.
+\end{equation}
+Subskrip $f$ menandai cairan jenuh, $g$ menandai uap jenuh, dan $fg$ menandai selisih $g-f$. Untuk sifat spesifik ekstensif per satuan massa seperti volume spesifik dan entalpi, aturan campuran adalah
+\begin{equation}
+ y=(1-x)y_f+xy_g=y_f+xy_{fg}, \qquad y\in\{v,u,h,s\}.
+\label{eq:mixture}
+\end{equation}
+Kualitas adalah fraksi massa, bukan fraksi volume. Karena volume spesifik uap jauh lebih besar, sedikit massa uap dapat mengisi sebagian besar volume campuran.
+
+\worked{Volume spesifik dan entalpi campuran}
+Pada \SI{100}{\degreeCelsius}, tabel NIST memberikan $P_{\rm sat}=\SI{0.10142}{MPa}$, $v_f=\SI{0.0010435}{m^3.kg^{-1}}$, $v_g=\SI{1.6718}{m^3.kg^{-1}}$, $h_f=\SI{419.2}{kJ.kg^{-1}}$, dan $h_{fg}=\SI{2256.4}{kJ.kg^{-1}}$ \cite{niststeam}. Untuk $x=0.25$:
+\begin{align*}
+v&=v_f+x(v_g-v_f)\\
+ &=0.0010435+0.25(1.6718-0.0010435)\\
+ &=\SI{0.4187}{m^3.kg^{-1}},\\
+h&=h_f+xh_{fg}=419.2+0.25(2256.4)\\
+ &=\SI{983.3}{kJ.kg^{-1}}.
+\end{align*}
+Pemeriksaan batas: hasil $v$ berada di antara $v_f$ dan $v_g$, sebagaimana harus terjadi untuk campuran. Jika diketahui $v$ alih-alih $x$, persamaan dibalik: $x=(v-v_f)/(v_g-v_f)$.
+
+\important{Gunakan persamaan kualitas hanya di daerah dua fasa. Nilai $x$ di luar rentang 0 sampai 1 menandakan bahwa keadaan berada di luar kubah atau data yang dipakai tidak sesuai.}
+
+\section{Membaca tabel uap}
+Tabel merupakan cara praktis mengambil sifat dari formulasi termodinamika. Untuk air dan uap, formulasi IAPWS-95 ditujukan bagi penggunaan umum dan ilmiah; IAPWS-IF97 disusun bagi aplikasi industri \cite{harvey1998,iapwsif97}. Data NIST yang dirujuk dalam bab ini dihitung dari IAPWS-95 \cite{harvey1998,niststeam}. Edisi tabel yang berbeda dapat memiliki pembulatan atau pilihan referensi yang berbeda.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.27\linewidth}XX}
+\toprule
+Informasi keadaan & Tabel yang dicari & Cara menggunakannya\\
+\midrule
+Suhu atau tekanan saturasi & Saturasi berdasarkan $T$ atau $P$ & Ambil pasangan cairan jenuh dan uap jenuh serta sifat selisihnya.\\
+$P,T$ di atas kondisi saturasi & Uap panas lanjut & Pilih tekanan, lalu suhu; pastikan suhu di atas $T_{\rm sat}$.\\
+$P,T$ di bawah kondisi saturasi & Cairan terkompresi & Gunakan data cairan terkompresi bila tersedia; pendekatan cair jenuh harus dinyatakan.\\
+\bottomrule
+\end{tabularx}
+\caption{Peta ringkas keluarga tabel.}
+\end{table}
+
+\subsection{Ekstrak saturasi pada \SI{100}{\degreeCelsius}}
+Nilai berikut diambil dari tabel saturasi NIST berbasis IAPWS-95 \cite{niststeam}. Kolom volume pada sumber diberikan dalam \si{cm^3.g^{-1}} lalu dikonversi; $1\,\si{cm^3.g^{-1}}=0.001\,\si{m^3.kg^{-1}}$.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Sifat & Cairan jenuh ($f$) & Perubahan penguapan ($fg$)\\
+\midrule
+$v$ (\si{m^3.kg^{-1}}) & 0.0010435 & 1.6708\\
+$h$ (\si{kJ.kg^{-1}}) & 419.2 & 2256.4\\
+$s$ (\si{kJ.kg^{-1}.K^{-1}}) & 1.3072 & 6.0469\\
+\bottomrule
+\end{tabular}
+\caption{Sifat saturasi air pada \SI{100}{\degreeCelsius}; kolom perubahan adalah $g-f$. Tekanan saturasi \SI{0.10142}{MPa}.}
+\label{tab:sat100}
+\end{table}
+Contoh pemeriksaan: $v_g=v_f+v_{fg}=\SI{1.6718}{m^3.kg^{-1}}$. Selalu perhatikan apakah tabel menyediakan nilai fasa uap langsung ($g$) atau selisih penguapan ($fg$).
+
+\section{Interpolasi satu variabel}
+Jika kondisi berada di antara dua entri dalam tabel yang sama dan pada tekanan tetap, interpolasi linier memberi perkiraan:
+\begin{equation}
+ y(T)\approx y_1+\frac{T-T_1}{T_2-T_1}(y_2-y_1).
+\end{equation}
+Metode ini menganggap perubahan $y$ hampir linier pada interval yang digunakan. Jangan menginterpolasi melintasi batas fasa atau titik kritis. Bila tabel menyediakan nilai pada kondisi tepat, gunakan nilai tabel tersebut.
+
+\worked{Menaksir entalpi uap panas lanjut}
+Pada $P=\SI{0.10}{MPa}$, suhu saturasi adalah \SI{99.606}{\degreeCelsius}. Karena itu keadaan pada \SI{250}{\degreeCelsius} merupakan uap panas lanjut. Data NIST pada tekanan ini memberikan $h=\SI{2875.5}{kJ.kg^{-1}}$ pada \SI{200}{\degreeCelsius} dan $h=\SI{3074.5}{kJ.kg^{-1}}$ pada \SI{300}{\degreeCelsius} \cite{harvey1998}. Untuk \SI{250}{\degreeCelsius}, faktor interpolasi adalah $f=(250-200)/(300-200)=0.5$, sehingga
+\[
+h\approx2875.5+0.5(3074.5-2875.5)=\SI{2975.0}{kJ.kg^{-1}}.
+\]
+Ini merupakan estimasi tabel akibat pembulatan dan interpolasi, bukan nilai eksak persamaan keadaan.
+
+\section{Cairan terkompresi}
+Cairan terkompresi berada pada suhu di bawah suhu saturasi untuk tekanan yang sama. Jika data cairan terkompresi tidak tersedia, pendekatan yang lazim adalah mengambil $v\approx v_f(T)$ dan $u\approx u_f(T)$. Untuk entalpi dapat digunakan $h\approx h_f(T)+v_f(T)[P-P_{\rm sat}(T)]$. Ini adalah pendekatan; gunakan data cairan terkompresi atau formulasi sifat jika tuntutan ketelitian mengharuskannya.

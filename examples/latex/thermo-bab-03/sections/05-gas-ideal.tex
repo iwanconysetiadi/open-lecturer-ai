@@ -1,0 +1,58 @@
+﻿\chapter{Model gas ideal}
+
+\section{Persamaan keadaan}
+Untuk gas ideal, tekanan, volume spesifik, dan suhu mutlak terkait melalui
+\begin{equation}
+ Pv=RT, \qquad PV=mRT,
+ \label{eq:ideal-gas}
+\end{equation}
+dengan $R$ konstanta gas spesifik zat tersebut. Untuk massa molar $M$,
+\begin{equation}
+ R=\frac{R_u}{M}.
+\end{equation}
+Gunakan konstanta gas universal $R_u=\SI{8.31446}{kJ.kmol^{-1}.K^{-1}}$. Massa molar uap air sekitar $M=\SI{18.015}{kg.kmol^{-1}}$; akibatnya konstanta gas spesifiknya $R=R_u/M\approx\SI{0.4615}{kJ.kg^{-1}.K^{-1}}$.
+
+Jika $P$ memakai kPa dan $v$ memakai \si{m^3.kg^{-1}}, maka $Pv$ memiliki satuan \si{kJ.kg^{-1}}; gunakan $R$ dalam \si{kJ.kg^{-1}.K^{-1}}. Suhu pada Persamaan~\eqref{eq:ideal-gas} selalu dinyatakan dalam kelvin:
+\[
+ T[\si K]=t[\si{\degreeCelsius}]+273.15.
+\]
+
+\worked{Menghitung volume spesifik uap dengan gas ideal}
+Uap air pada $P=\SI{0.10}{MPa}=\SI{100}{kPa}$ dan $t=\SI{300}{\degreeCelsius}$ memiliki $T=\SI{573.15}{K}$. Dengan asumsi gas ideal:
+\[
+v=\frac{RT}{P}=\frac{(0.4615)(573.15)}{100}
+ =\SI{2.645}{m^3.kg^{-1}}.
+\]
+Data tabel NIST pada tekanan dan suhu yang sama adalah $v=\SI{2.6388}{m^3.kg^{-1}}$ \cite{harvey1998}. Selisih relatif terhadap tabel sekitar $0.24\%$, sehingga pendekatan ini cukup dekat untuk estimasi awal pada keadaan tersebut.
+
+\section{Energi dalam dan entalpi gas ideal}
+Untuk gas ideal, energi dalam dan entalpi bergantung pada suhu saja:
+\begin{equation}
+ du=c_v(T)\,dT, \qquad dh=c_p(T)\,dT, \qquad c_p-c_v=R.
+\end{equation}
+Jika kalor jenis dapat dianggap konstan pada rentang suhu yang dipelajari, maka $\Delta u\approx c_v\Delta T$ dan $\Delta h\approx c_p\Delta T$. Untuk rentang suhu besar, gunakan nilai kalor jenis sebagai fungsi suhu atau tabel gas ideal; jangan menganggap satu nilai kalor jenis konstan tanpa memeriksa rentangnya.
+
+\section{Batas model dan faktor kompresibilitas}
+Zat nyata tidak selalu mengikuti persamaan gas ideal. Penyimpangannya dapat diringkas dengan faktor kompresibilitas:
+\begin{equation}
+ Z=\frac{Pv}{RT}.
+\end{equation}
+Gas ideal menganggap $Z=1$. Nilai $Z$ dekat satu menunjukkan bahwa persamaan gas ideal merepresentasikan volume dengan baik pada kondisi tersebut. Kedekatan pada satu kondisi tidak membuktikan bahwa model berlaku pada semua kondisi zat yang sama.
+
+Pendekatan gas ideal umumnya lebih masuk akal pada tekanan rendah dan ketika suhu cukup jauh dari daerah kondensasi. Di dekat saturasi atau pada tekanan tinggi, gunakan tabel atau persamaan keadaan yang sesuai. Untuk air, formulasi IAPWS membedakan formulasi umum IAPWS-95 dan formulasi industri IF97 \cite{iapwsif97,wagner2002}.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{lXX}
+\toprule
+Model & Kegunaan & Perlu diperhatikan\\
+\midrule
+Gas ideal & Perhitungan ringkas $P,v,T$ dan perubahan energi gas pada kondisi yang sesuai & Gunakan $T$ mutlak dan $R$ zat yang benar; cek kemungkinan perubahan fasa.\\
+Tabel atau formulasi sifat & Keadaan air/uap yang dekat saturasi atau ketika ketelitian sifat diperlukan & Pilih formulasi/tabel yang sesuai serta satuan dan konvensi datanya.\\
+\bottomrule
+\end{tabularx}
+\caption{Memilih pendekatan untuk menghitung sifat.}
+\end{table}
+
+\checkyourself
+Seseorang menggunakan $R=\SI{0.287}{kJ.kg^{-1}.K^{-1}}$ untuk menghitung uap air. Nilai ini lazim untuk udara kering, bukan uap air. Kesalahan nilai $R$ akan langsung memengaruhi volume atau massa hasil perhitungan.

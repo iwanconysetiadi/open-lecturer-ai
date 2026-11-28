@@ -1,0 +1,54 @@
+\chapter{Klinik soal dan kesalahan yang sering terjadi}
+
+\section{Kekeliruan memilih data}
+Kesalahan pada soal sifat sering terjadi sebelum kalkulator digunakan. Jenis yang umum adalah memilih tabel dari keadaan yang salah, memakai tekanan gauge seolah-olah absolut, atau membaca kolom selisih sebagai properti fasa uap.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{p{.29\linewidth}XX}
+\toprule
+Kekeliruan & Akibat & Perbaikan\\
+\midrule
+Tidak membandingkan $T$ dengan $T_{sat}$ & Salah memilih tabel cair atau uap & Klasifikasikan daerah fasa terlebih dahulu.\\
+Menganggap $P$ dan $T$ menentukan kualitas & Menghasilkan jawaban unik padahal ada banyak campuran & Minta sifat tambahan seperti $v$ atau $x$.\\
+Membaca $h_{fg}$ sebagai $h_g$ & Enthalpi uap jenuh terlalu kecil & Gunakan $h_g=h_f+h_{fg}$.\\
+Menganggap kualitas adalah persen volume & Menafsirkan proporsi fasa secara salah & Ingat $x=m_g/(m_f+m_g)$ adalah fraksi massa.\\
+Menggunakan satuan tekanan yang tidak cocok & Hasil $Pv$ meleset faktor 1000 atau lebih & Tulis semua satuan pada substitusi.\\
+\bottomrule
+\end{tabularx}
+\caption{Pemeriksaan mandiri atas kesalahan pemilihan data.}
+\end{table}
+
+\section{Kekeliruan pada model gas}
+Kesalahan suhu Celsius di persamaan gas terjadi karena $PV=mRT$ memakai suhu termodinamik. Contoh: 300°C harus menjadi 573.15 K. Memasukkan nilai 300 sebagai kelvin berarti model menghitung keadaan yang berbeda.
+
+Kesalahan kedua adalah konstanta gas yang salah. Konstanta spesifik selalu terkait dengan jenis gas. Nilai untuk udara tidak dapat dipakai untuk uap air. Jika komposisi zat berubah, $R$ juga dapat berubah.
+
+Kesalahan ketiga adalah menganggap hasil dari persamaan ideal otomatis benar karena satuannya cocok. Satuan hanya memeriksa konsistensi dimensi; ia tidak membuktikan asumsi gas ideal berlaku. Bandingkan terhadap data zat nyata bila kondisi mendekati saturasi atau ketelitian menuntutnya.
+
+\section{Mengapa referensi energi tidak nol mutlak?}
+Tabel properti menetapkan titik acuan agar nilai energi dapat dihitung konsisten. Nol entalpi atau energi dalam pada salah satu keadaan tabel bukan pernyataan bahwa partikel tidak memiliki energi mikroskopik. Besaran yang lazim dipakai dalam perubahan keadaan adalah selisih $\Delta u$ atau $\Delta h$ pada satu konvensi tabel yang konsisten.
+
+Saat menggabungkan sumber, pastikan keadaan acuan sama. Jika berbeda, nilai absolut dapat tampak tidak cocok walaupun perubahan energi antarkeadaan tetap konsisten setelah dikonversi. Dalam latihan bab ini, semua data air diambil dari satu sumber NISTIR yang sama.
+
+\section{Prosedur pemeriksaan enam pertanyaan}
+Sebelum menyerahkan jawaban, ajukan enam pertanyaan berikut:
+\begin{enumerate}
+\item Apakah zat dan komposisi sistem telah dikenali?
+\item Apakah suhu dan tekanan menggunakan satuan dan basis yang benar?
+\item Apakah pasangan sifat yang tersedia independen di daerah tersebut?
+\item Apakah model atau tabel yang dipilih sesuai dengan daerah fasa?
+\item Apakah nilai hasil berada dalam batas fisik, seperti $0\le x\le1$?
+\item Apakah sumber angka, pembulatan, dan asumsi disebutkan?
+\end{enumerate}
+
+\section{Latihan diagnosis}
+Untuk setiap pernyataan, jelaskan apakah benar, salah, atau belum cukup informasi. Jika salah, tulis langkah koreksi.
+\begin{enumerate}
+\item “Air pada 100°C dan tekanan saturasi pasti berupa uap jenuh.”
+\item “Kualitas 0.25 berarti seperempat volume tangki berisi uap.”
+\item “Pada 0.10 MPa dan 300°C, gas ideal dapat menjadi estimasi yang cukup dekat; tetap perlu membandingkannya dengan kebutuhan ketelitian.”
+\item “Jika $h_{fg}$ diketahui, maka nilai entalpi campuran sama dengan $x h_{fg}$ untuk semua campuran.”
+\item “Persamaan keadaan yang menghasilkan satuan benar pasti berlaku pada keadaan yang dianalisis.”
+\item “Tekanan saturasi ditentukan oleh suhu saturasi untuk zat murni pada kesetimbangan dua fasa.”
+\end{enumerate}

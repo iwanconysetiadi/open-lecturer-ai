@@ -37,10 +37,10 @@ Hasilkan PDF akademik siap cetak dari sumber LaTeX yang dikendalikan versi, deng
 4. Konfigurasikan bahasa, font, geometry, microtype, header, dan metadata.
 5. Gunakan struktur semantik: sections, label, `\ref`, `\autoref` atau `\cref`, dan `\cite`.
 6. Tata persamaan dengan `amsmath`, satuan dengan `siunitx`, tabel dengan `booktabs`, dan gambar sebagai PDF vektor.
-7. Pastikan entri daftar pustaka terverifikasi; gunakan placeholder hanya bila diberi label jelas.
+7. Pastikan entri daftar pustaka terverifikasi; jangan sertakan placeholder atau sitasi sementara pada berkas final.
 8. Kompilasi dengan latexmk, selesaikan referensi dan daftar pustaka, dan perbaiki semua galat.
 9. Periksa peringatan: referensi tak terdefinisi, sitasi hilang, overfull box, dan masalah font.
-10. Verifikasi PDF: jumlah halaman, font tertanam, metadata, bookmark, dan dasar-dasar aksesibilitas.
+10. Verifikasi PDF: jumlah halaman, font tertanam, metadata, bookmark, teks dapat diekstrak, serta tata letak setiap halaman melalui render visual.
 11. Catat perintah build dan versi engine yang tepat.
 
 ## Template Keluaran
@@ -73,6 +73,9 @@ QA checklist:
 - [ ] Satuan dan persamaan ditata dengan paket khusus.
 - [ ] Metadata PDF, bookmark, dan aksesibilitas dasar telah diatur.
 - [ ] Kepatuhan terhadap template institusi dipertahankan.
+- [ ] Edisi mahasiswa tidak memuat draft/pratinjau, placeholder, komentar penyunting, atau kunci jawaban dosen.
+- [ ] Semua halaman, tabel, diagram, dan persamaan terbaca tanpa teks terpotong atau halaman kosong yang tidak disengaja.
+- [ ] Sumber LaTeX dan instruksi build disertakan untuk artefak yang diminta siap produksi.
 
 ## Pertimbangan Profesional dan Trade-off
 - Kesetiaan pada template versus kualitas tipografi: pertahankan struktur yang diwajibkan, tingkatkan hanya yang diizinkan.
@@ -88,6 +91,7 @@ QA checklist:
 - Entri daftar pustaka yang hilang atau dikarang.
 - Mencampur backend `bibtex` dan `biber`.
 - Mengirim PDF yang fontnya tidak tertanam.
+- Membiarkan catatan internal, jawaban pengajar, atau placeholder masuk ke edisi mahasiswa.
 - Merusak template institusi agar tampak lebih bagus.
 
 ## Protokol Tinjauan

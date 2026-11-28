@@ -1,0 +1,53 @@
+\chapter{Kapan model gas ideal tidak cukup?}
+
+\section{Faktor kompresibilitas}
+Faktor kompresibilitas didefinisikan sebagai
+\begin{equation}
+Z=\frac{Pv}{RT}.
+\end{equation}
+Untuk model gas ideal, $Z=1$. Untuk zat nyata, nilai $Z$ menggambarkan seberapa jauh volume aktual berbeda dari hasil gas ideal pada $P$, $T$, dan komposisi yang sama.
+
+\worked{Menghitung $Z$ dari data air}
+Pada 0.10 MPa dan 300°C, volume spesifik dari tabel adalah 2.6388 m$^3$/kg. Dengan $R=0.4615$ kJ/(kg K), $T=573.15$ K, dan $P=100$ kPa:
+\[
+Z=\frac{(100)(2.6388)}{(0.4615)(573.15)}=0.9978.
+\]
+Karena nilai ini dekat satu, persamaan gas ideal memberikan estimasi volume yang baik pada contoh ini. Nilai $Z$ tersebut berlaku untuk kondisi yang dihitung, bukan semua kondisi uap air.
+
+\section{Membaca tanda penyimpangan}
+Kerapatan dan interaksi molekul makin berpengaruh ketika tekanan naik atau suhu mendekati perubahan fasa. Model gas ideal mengabaikan volume molekul dan gaya tarik antarmolekul. Akibatnya, pada kondisi tertentu $Z$ dapat menyimpang berarti dari satu.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{lXX}
+\toprule
+Petunjuk keadaan & Implikasi awal & Langkah yang disarankan\\
+\midrule
+Tekanan rendah, jauh dari saturasi & Model ideal sering menjadi estimasi pertama & Hitung sifat, lalu cek $Z$ jika data tersedia.\\
+Dekat $T_{sat}$ atau $P_{sat}$ & Risiko salah klasifikasi fasa meningkat & Bandingkan kondisi dengan saturasi; gunakan tabel.\\
+Tekanan tinggi atau dekat titik kritis & Sifat berubah sensitif terhadap keadaan & Gunakan formulasi sifat yang tepat untuk kebutuhan.\\
+Ketelitian tinggi dibutuhkan & Pembulatan/model sederhana mungkin tak memadai & Gunakan data tervalidasi dan dokumentasikan sumber.\\
+\bottomrule
+\end{tabularx}
+\caption{Tanda praktis untuk memilih model. Ini panduan awal, bukan batas universal.}
+\end{table}
+
+\section{Perbandingan volume dan galat model}
+Galat relatif volume ideal terhadap data tabel dapat dihitung sebagai
+\begin{equation}
+\epsilon_v=\frac{v_{ideal}-v_{tabel}}{v_{tabel}}\times100\%.
+\end{equation}
+Untuk contoh uap air pada 0.10 MPa dan 300°C, $v_{ideal}=2.645$ m$^3$/kg dan $v_{tabel}=2.6388$ m$^3$/kg, sehingga $\epsilon_v\approx0.24\%$. Jika hasil akan digunakan untuk desain atau keputusan keselamatan, toleransi yang diterima harus ditentukan terlebih dahulu; “dekat” tidak memiliki arti tanpa konteks ketelitian.
+
+\section{Model ideal bukan model universal}
+Persamaan gas ideal bermanfaat karena sederhana dan mudah diperiksa. Namun, kesederhanaan itu berasal dari asumsi fisik. Ia bukan tabel air yang disederhanakan untuk semua keadaan. Saat soal menyebut uap jenuh, campuran, tekanan tinggi, atau kondisi dekat titik kritis, langkah pertama adalah menguji daerah fasa dan mencari data zat nyata.
+
+Untuk air, IAPWS menyediakan formulasi IAPWS-95 untuk penggunaan umum dan ilmiah serta IAPWS-IF97 untuk penggunaan industri \cite{iapwsif97,wagner2002}. Keduanya adalah formulasi sifat air/uap; pemilihan formulasi bergantung pada tujuan perhitungan. Tabel NISTIR 5078 yang digunakan di bab ini dihitung dari IAPWS-95 \cite{harvey1998}.
+
+\section{Latihan menilai model}
+\begin{enumerate}
+\item Hitung $Z$ pada contoh uap air 0.10 MPa dan 300°C menggunakan angka tak dibulatkan di langkah hitung, lalu bandingkan dengan nilai 0.9978.
+\item Jika $Z=0.80$, apakah model ideal memberi volume terlalu besar atau terlalu kecil dibanding keadaan nyata pada $P,T$ yang sama? Tunjukkan dari definisinya.
+\item Sebutkan dua alasan untuk memilih tabel air/uap dibanding persamaan gas ideal.
+\item Mengapa nilai $Z$ yang dekat satu pada satu keadaan tidak membuktikan model ideal berlaku pada seluruh lintasan proses?
+\end{enumerate}

@@ -1,0 +1,72 @@
+﻿\chapter{Fasa dan keadaan zat murni}
+
+\section{Diagram tekanan--suhu}
+Diagram $P$--$T$ menunjukkan kondisi saat dua fasa berada dalam kesetimbangan. Garis sublimasi memisahkan padat dan uap, garis peleburan memisahkan padat dan cair, dan garis vaporisasi memisahkan cair dan uap. Ketiga garis bertemu pada titik tripel. Garis vaporisasi berakhir pada titik kritis.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=.92,>=Stealth]
+  \draw[->,thick] (0,0)--(7.4,0) node[right] {$T$};
+  \draw[->,thick] (0,0)--(0,5.2) node[above] {$P$};
+  \draw[navy,very thick] (.65,.65)--(2.45,1.5);
+  \draw[teal,very thick] (2.45,1.5)--(2.12,4.35);
+  \draw[teal,very thick] (2.45,1.5) .. controls (3.4,2.05) and (5.0,3.1) .. (6.25,4.0);
+  \fill[navy] (2.45,1.5) circle (2pt) node[below left] {tripel};
+  \fill[navy] (6.25,4.0) circle (2pt) node[above left] {kritis};
+  \node at (1.05,3.15) {padat};\node at (3.55,4.15) {cair};\node at (5.9,1.55) {uap};
+  \node[rotate=25] at (1.05,.98) {sublimasi};
+  \node[rotate=90] at (1.82,3.05) {peleburan};
+  \node[rotate=31] at (4.45,2.65) {vaporisasi};
+\end{tikzpicture}
+\caption{Skema konseptual diagram $P$--$T$ air. Bentuk kurva tidak berskala.}
+\label{fig:pt}
+\end{figure}
+
+Untuk air, titik tripel berada dekat \SI{0.01}{\degreeCelsius} dan \SI{0.6117}{kPa}; titik kritis berada dekat \SI{373.946}{\degreeCelsius} dan \SI{22.064}{MPa} \cite{harvey1998,iapwsif97}. Angka ini adalah nilai karakteristik air dari formulasi sifat yang dirujuk, bukan pembacaan skala gambar.
+
+Di atas suhu kritis tidak ada batas cair--uap yang tajam. Zat dapat berubah secara berkelanjutan dari keadaan rapat seperti cairan ke keadaan seperti gas. Istilah \emph{superkritis} merujuk pada kondisi di atas titik kritis, dengan tekanan dan suhu melampaui nilai kritisnya.
+
+\section{Kubah saturasi pada diagram \texorpdfstring{$P$--$v$}{P-v}}
+Diagram tekanan--volume spesifik memperlihatkan proses perubahan fasa dengan jelas. Ketika cairan dipanaskan pada tekanan tetap hingga mulai menguap, ia mencapai \textbf{cairan jenuh}. Setelah itu, campuran cair--uap berada di dalam kubah saturasi. Uap yang seluruh cairannya telah menguap disebut \textbf{uap jenuh}. Penambahan panas berikutnya menghasilkan \textbf{uap panas lanjut}.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=.95,>=Stealth]
+  \draw[->,thick] (0,0)--(8,0) node[right] {$v$};
+  \draw[->,thick] (0,0)--(0,5.1) node[above] {$P$};
+  \draw[navy,very thick] (1.05,.7) .. controls (1.55,1.75) and (2.1,3.6) .. (4.15,4.15);
+  \draw[teal,very thick] (4.15,4.15) .. controls (5.8,3.95) and (6.1,1.65) .. (7.1,.65);
+  \draw[gray,dashed] (1.05,.7)--(7.1,.65);
+  \fill[navy] (4.15,4.15) circle (2pt) node[above] {titik kritis};
+  \node[align=center,text width=18mm] at (1.7,1.65) {cairan kompresi};
+  \node[align=center,text width=18mm] at (4.15,1.65) {campuran dua fasa};
+  \node[align=center,text width=18mm] at (6.45,1.65) {uap panas lanjut};
+  \node[below] at (1.25,.32) {$v_f$};\node[below] at (6.8,.32) {$v_g$};
+  \node[below] at (1.1,-.38) {cairan jenuh};\node[below] at (6.65,-.38) {uap jenuh};
+\end{tikzpicture}
+\caption{Skema diagram $P$--$v$ dan daerah fasa. Bentuk kubah tidak berskala.}
+\label{fig:pv}
+\end{figure}
+
+Pada tekanan tertentu, bandingkan volume spesifik dengan nilai saturasi:
+\begin{itemize}
+\item $v<v_f$: cairan terkompresi (atau cairan tertekan);
+\item $v_f<v<v_g$: campuran cair--uap;
+\item $v>v_g$: uap panas lanjut.
+\end{itemize}
+Simbol $v_f$ dan $v_g$ masing-masing menunjukkan volume spesifik cairan jenuh dan uap jenuh pada suhu atau tekanan saturasi yang sama.
+
+\section{Menentukan daerah dari data keadaan}
+Jika tekanan dan suhu diketahui, bandingkan suhu dengan suhu saturasi pada tekanan tersebut:
+\begin{itemize}
+\item $T<T_{\mathrm{sat}}(P)$: cairan terkompresi;
+\item $T=T_{\mathrm{sat}}(P)$: keadaan jenuh, tetapi kualitas belum diketahui;
+\item $T>T_{\mathrm{sat}}(P)$: uap panas lanjut.
+\end{itemize}
+Perbandingan serupa dapat dilakukan memakai tekanan saturasi pada suhu yang diketahui. Di wilayah dua fasa, pasangan $P,T$ hanya menempatkan keadaan pada kurva saturasi—belum menentukan proporsi cair dan uap.
+
+\worked{Membedakan keadaan jenuh}
+Air pada \SI{100}{\degreeCelsius} berada dekat tekanan saturasi \SI{0.10142}{MPa} \cite{harvey1998}. Jika tekanan aktual sama dengan tekanan itu, data $P$ dan $T$ belum membedakan cairan jenuh dari uap jenuh. Diperlukan data tambahan, misalnya $v$, kualitas $x$, atau besaran ekstensif lain yang menetapkan proporsi fasa. Jika pada tekanan tersebut suhu dinaikkan menjadi \SI{120}{\degreeCelsius}, keadaan telah melewati suhu saturasi dan menjadi uap panas lanjut.
+
+\checkyourself
+Mengapa tekanan dan suhu tidak independen di dalam kubah? Karena selama dua fasa berada dalam kesetimbangan, tekanan campuran harus sama dengan tekanan saturasi pada suhu tersebut: $P=P_{\mathrm{sat}}(T)$.

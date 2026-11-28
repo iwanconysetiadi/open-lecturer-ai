@@ -1,21 +1,31 @@
 ---
-description: Susun catatan kuliah terstruktur atau diktat dari topik dan konteks mata kuliah
+description: Susun catatan kuliah atau naskah diktat lengkap sesuai audiens dan tujuan pembelajaran
 agent: teaching-assistant
 ---
 
-Buat catatan kuliah siap pakai untuk dosen dari topik pengguna dan konteks mata kuliah yang tersedia. Gunakan @learning-objectives dan @lecture-notes. Untuk konten teknis, minta @scientific-validation sebelum finalisasi. Mulailah dengan menyatakan audiens/lingkup yang disimpulkan jika tidak diberikan secara eksplisit, lalu lanjutkan dengan default yang wajar alih-alih menghentikan proses.
+Buat materi pengajaran berdasarkan topik dan konteks mata kuliah yang tersedia. Gunakan @learning-objectives dan @lecture-notes. Untuk klaim teknis dan kuantitatif, gunakan @scientific-validation.
+
+Tentukan bentuk dari permintaan:
+- Jika diminta ringkasan/catatan kuliah, hasilkan catatan yang terstruktur dan cukup untuk kebutuhan itu.
+- Jika diminta diktat lengkap, seperti buku, PDF siap produksi, atau materi siap disebarkan, hasilkan naskah lengkap dan PDF final melalui @latex-pdf, bukan outline atau pratinjau.
+
+Gunakan asumsi umum yang masuk akal jika rincian non-kritis tidak ada; sebutkan asumsi secara ringkas pada naskah hanya jika membantu pembaca. Jangan mengarang sumber, data, identitas penulis/institusi, capaian resmi, atau aturan penilaian. Referensi harus nyata dan dapat diperiksa.
+
+Untuk versi mahasiswa, serahkan materi yang utuh tanpa label pratinjau/draf, placeholder, catatan editorial/dosen, checklist internal, atau kunci jawaban pengajar. Jika kunci jawaban diperlukan, buat sebagai berkas pengajar terpisah.
 
 ## Contoh prompt
+
 ```text
 /create-diktat
-Topic: Two-wave interference
-Audience: second-year Engineering Physics
-Duration: 2 x 50 minutes
-References: course-brief.md
+Topik: Sifat zat murni, tabel uap, dan model gas ideal
+Audiens: Mahasiswa tahun kedua Teknik
+Keluaran: Diktat PDF lengkap yang siap dibagikan
+Sumber: NISTIR 5078 dan formulasi IAPWS
 ```
 
-## Keluaran yang diharapkan
-- 3-6 tujuan yang terukur.
-- Kerangka bab terurut berdasarkan dependensi dengan simbol dan satuan yang didefinisikan.
-- Minimal satu contoh yang dikerjakan dan latihan yang selaras dengan tujuan.
-- Temuan scientific-validation dan daftar periksa tinjauan dosen.
+## Pemeriksaan sebelum serah terima
+
+- Tujuan, urutan konsep, isi, contoh, dan latihan saling selaras.
+- Simbol, asumsi, dan satuan konsisten; perhitungan dan rujukan telah diperiksa.
+- Jika diminta PDF: bangun ulang, periksa log, teks, font, navigasi, tabel, diagram, serta tata letak tiap halaman.
+- Serahkan berkas final, sumber yang dapat dibangun ulang, dan perintah build.

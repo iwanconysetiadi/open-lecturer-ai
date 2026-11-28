@@ -1,0 +1,109 @@
+\documentclass[12pt,a4paper,oneside]{book}
+
+\usepackage{fontspec}
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{\setmainfont{Latin Modern Roman}}
+\usepackage[indonesian]{babel}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs,tabularx,longtable,array}
+\usepackage[a4paper,inner=22mm,outer=20mm,top=20mm,bottom=22mm,headheight=15pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{siunitx}
+
+\definecolor{navy}{HTML}{17324D}
+\definecolor{teal}{HTML}{087E8B}
+\definecolor{mist}{HTML}{EDF5F6}
+\definecolor{warm}{HTML}{F5F1E8}
+\definecolor{ink}{HTML}{263238}
+\color{ink}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal,citecolor=teal,
+  pdftitle={Termodinamika: Sifat Zat Murni dan Gas Ideal},
+  pdfsubject={Diktat Termodinamika},
+  pdfkeywords={termodinamika, zat murni, tabel uap, gas ideal}}
+\sisetup{output-decimal-marker={,},group-separator={.},per-mode=symbol}
+\setlist{topsep=4pt,itemsep=2pt,parsep=1pt}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\emergencystretch=2em
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Termodinamika}}
+\fancyhead[R]{\small Sifat zat murni dan gas ideal}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter\enspace #1}{}}
+\newcommand{\important}[1]{\begin{center}\colorbox{mist}{\parbox{0.91\linewidth}{\vspace{4pt}\textbf{Gagasan kunci.} #1\vspace{4pt}}}\end{center}}
+\newcommand{\worked}[1]{\paragraph{Contoh dikerjakan: #1}}
+\newcommand{\checkyourself}{\paragraph{Cek pemahaman}}
+
+\begin{document}
+\frontmatter
+\begin{titlepage}
+\pagecolor{navy}\color{white}
+\vspace*{22mm}
+{\Large TERMODINAMIKA\par}
+\vspace{22mm}
+{\Huge\bfseries Membaca Keadaan\par}
+\vspace{4mm}
+{\Huge\bfseries Zat Murni\par}
+\vspace{5mm}
+{\Large Diagram fasa, tabel uap, dan model gas ideal\par}
+\vfill
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \fill[white,opacity=.12,rounded corners=4pt] (0,0) rectangle (13,3.2);
+  \draw[white,line width=1.3pt] (1,0.55) .. controls (2.4,1.0) and (3.1,2.75) .. (6.6,2.8)
+    .. controls (9.1,2.8) and (10.2,1.1) .. (12,0.7);
+  \draw[white,line width=1.3pt] (1,0.55) -- (12,0.55);
+  \node[white] at (6.5,1.6) {daerah dua fasa};
+  \node[white] at (1.8,.25) {cair};\node[white] at (11.1,.25) {uap};
+  \fill[white] (6.6,2.8) circle (2pt);
+  \node[white,anchor=west] at (6.8,2.85) {titik kritis};
+\end{tikzpicture}
+\vfill
+{\large Diktat pembelajaran \textbullet{} Termodinamika\par}
+\end{titlepage}
+\nopagecolor\color{ink}
+
+\section*{Tentang buku ini}
+Bab ini membangun cara kerja untuk menjawab dua pertanyaan dasar: keadaan zat berada di daerah fasa yang mana, dan dari mana sifat termodinamiknya diperoleh? Pembahasan bergerak dari gambaran fasa ke tabel sifat, lalu ke model gas ideal sebagai pendekatan.
+
+Materi ditujukan bagi mahasiswa tahun awal bidang teknik yang telah mengenal sistem, keadaan, tekanan absolut, suhu, dan satuan SI. Semua tekanan pada contoh dinyatakan sebagai tekanan absolut. Sifat air dan uap dirujuk ke data NIST yang dihitung dari formulasi IAPWS; angka tabel yang dicetak di sini dibulatkan untuk pembelajaran.
+
+\textbf{Cara menggunakan bab:} baca diagram bersama uraian, ikuti contoh dengan pensil, lalu kerjakan latihan tanpa melihat kembali langkah penyelesaian. Huruf kecil menyatakan sifat spesifik per satuan massa; huruf besar menyatakan besaran total.
+
+\section*{Tujuan belajar}
+Setelah mempelajari bab ini, mahasiswa dapat:
+\begin{enumerate}
+\item menjelaskan zat murni, fasa, garis saturasi, titik tripel, dan titik kritis;
+\item mengidentifikasi daerah cair, campuran dua fasa, atau uap dari pasangan sifat yang diketahui;
+\item menghitung kualitas serta volume spesifik dan entalpi campuran jenuh;
+\item memilih keluarga tabel air yang tepat dan melakukan interpolasi satu variabel;
+\item menggunakan persamaan gas ideal dengan suhu absolut dan konstanta gas spesifik yang sesuai;
+\item membandingkan pendekatan gas ideal dengan data tabel serta menjelaskan batas pemakaiannya.
+\end{enumerate}
+
+\tableofcontents
+\mainmatter
+\input{sections/01-pengantar}
+\input{sections/02-fasa-keadaan}
+\input{sections/03-kualitas-tabel}
+\input{sections/04-decision-refrigeran}
+\input{sections/05-gas-ideal}
+\input{sections/06-latihan}
+\input{sections/07-lintasan-fasa}
+\input{sections/08-praktik-tabel}
+\input{sections/09-gas-ideal-lanjutan}
+\input{sections/10-penyimpangan-model}
+\input{sections/11-studi-kasus}
+\input{sections/12-klinik-soal}
+\input{sections/13-latihan-integratif}
+\input{sections/14-panduan-rumus-glosarium}
+\backmatter
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

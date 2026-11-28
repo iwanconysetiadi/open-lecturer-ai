@@ -1,80 +1,56 @@
 ---
 name: lecture-notes
-description: Buat catatan kuliah akademik, diktat, bab mata kuliah, atau handout yang diperluas. Gunakan ketika diminta menyiapkan catatan pengajaran dari sebuah topik, silabus, capaian pembelajaran, materi sumber, atau daftar referensi.
+description: Buat materi kuliah lengkap, diktat, bab buku, atau handout yang sesuai tujuan dan audiens. Gunakan untuk naskah pengajaran, termasuk PDF final yang siap dibagikan bila diminta.
 ---
 
-# Catatan Kuliah / Diktat
+# Catatan Kuliah dan Diktat
 
-Hasilkan catatan kuliah dengan standar dosen universitas berpengalaman: terurut secara konseptual, dapat dikelola secara kognitif, dapat dipertanggungjawabkan secara teknis, dan eksplisit soal provenans (asal-usul).
+Hasilkan materi yang dapat dipelajari mandiri, benar secara akademik, runtut, dan sesuai tingkat mahasiswa. Tentukan skala dari permintaan: ringkasan kuliah menjadi catatan ringkas; “diktat lengkap”, “seperti buku”, “siap produksi”, atau “siap disebarkan” berarti naskah lengkap dan artefak final, bukan kerangka.
 
-## Kerangka Keilmuan
-- Terapkan teori beban kognitif (cognitive load theory): kelola beban intrinsik, kurangi beban ekstraneus, dan dukung pemrosesan germane.
-- Gunakan contoh yang dikerjakan (worked example) dan panduan yang memudar untuk pemula; kurangi scaffolding seiring tumbuhnya keahlian.
-- Bangun latihan mengingat (retrieval practice) dan pemeriksaan formatif ke dalam urutan.
-- Tangani threshold concept dan miskonsepsi yang terdokumentasi secara eksplisit.
-- Gunakan dual coding dan representasi yang konsisten; jaga notasi tetap stabil di sepanjang bab.
-- Pisahkan fakta bersumber, penurunan formal, penyederhanaan pedagogis, dan spekulasi.
+## Prinsip
 
-## Masukan
-- Capaian pembelajaran, audiens, prasyarat, dan pengetahuan awal.
-- Cakupan, durasi, dan batas sumber.
-- Notasi, satuan, dan konvensi disiplin ilmu.
-- Gambar, data, referensi, dan contoh yang dikerjakan yang tersedia.
-- Batasan aksesibilitas dan penyampaian.
+- Jangan mengarang sumber, data, sitasi, capaian kurikulum, atau kebijakan institusi.
+- Pertahankan provenans: rujuk klaim dan angka pada sumber yang benar-benar digunakan; bedakan fakta sumber dari perhitungan turunan melalui penjelasan dan sitasi.
+- Untuk hitungan, nyatakan asumsi, simbol, satuan, batas keberlakuan, dan pemeriksaan hasil.
+- Susun alur dari prasyarat dan intuisi ke konsep, metode, contoh, penerapan, dan latihan.
+- Sejajarkan tujuan belajar, isi, contoh, aktivitas, dan asesmen.
+- Gunakan diagram, tabel, persamaan, dan contoh yang benar-benar membantu pemahaman; gambar untuk publikasi harus menjadi aset final yang terbaca, bukan placeholder.
+- Materi untuk mahasiswa harus berdiri sendiri. Jangan memasukkan komentar penyunting, status pratinjau/draf, catatan internal dosen, checklist publikasi, pertanyaan untuk meminta informasi kepada dosen, penanda provenance internal, atau solusi pengajar ke PDF mahasiswa.
+- Sertakan hanya sumber yang diverifikasi. Bila metadata bibliografis belum diketahui, jangan menebak edisi, halaman, penulis, DOI, atau tautan.
+- Jangan mengarang nama penulis, institusi, logo, edisi, atau afiliasi. Gunakan hanya identitas yang tersedia atau metadata netral.
 
-## Alur Kerja
-1. Petakan threshold concept dan miskonsepsi yang harus dihadapi bab.
-2. Urutkan konsep berdasarkan ketergantungan dan beban kognitif; tentukan apa yang ditunda.
-3. Untuk setiap segmen, pilih representasi: prosa, penurunan, contoh yang dikerjakan, simulasi, atau kasus.
-4. Definisikan simbol, satuan, dan konvensi sebelum penggunaan pertama dan jaga tetap stabil.
-5. Rancang contoh yang dikerjakan dengan dukungan yang memudar dan setidaknya satu tugas transfer.
-6. Sisipkan pemeriksaan mengingat dan sorotan kesalahan umum pada batas-batas alami.
-7. Tandai provenans: bersumber, diturunkan, disederhanakan, atau dihasilkan.
-8. Jalankan validasi teknis dan pemeriksaan keselarasan sebelum dirilis.
+## Alur kerja
 
-## Template Keluaran
-```text
-Title, audience, prerequisites
-Learning outcomes
-Concept map and sequence
-For each section:
-- Purpose and key idea
-- Representation (prose, derivation, example, figure)
-- Worked example with assumptions and units
-- Retrieval check
-- Common misconception or error
-- Provenance tag
-Summary and synthesis
-Exercises with outcome mapping
-Lecturer-review checklist
-```
+1. Tetapkan audiens, cakupan, prasyarat, bahasa, dan bentuk keluaran dari permintaan dan berkas proyek. Gunakan asumsi umum yang aman bila detail tidak tersedia.
+2. Rancang tujuan terukur dan peta konsep. Pastikan urutan mengikuti ketergantungan konsep.
+3. Tulis penjelasan lengkap dalam bahasa yang sesuai; definisikan istilah dan simbol sebelum digunakan.
+4. Sertakan contoh kerja dengan langkah, satuan, asumsi, interpretasi, dan pemeriksaan kewajaran. Tambahkan penerapan dan latihan berjenjang.
+5. Verifikasi sumber, rumus, nilai numerik, sitasi, konversi satuan, konsistensi notasi, dan keselarasan tujuan-asesmen. Gunakan `scientific-validation` untuk konten teknis.
+6. Jika keluaran PDF atau naskah siap sebar diminta, gunakan `latex-pdf` dan hasilkan PDF akhir beserta sumber yang dapat dibangun ulang. Kompilasi, periksa log dan teks hasil ekstraksi, font, navigasi, tabel/diagram, dan setiap halaman secara visual.
+7. Benahi semua cacat sebelum menyerahkan. Serahkan artefak final, sumber, dan cara membangun ulang dengan ringkas.
 
-## Standar Mutu Ahli
-- [ ] Urutan mengikuti ketergantungan konseptual, bukan urutan halaman sumber.
-- [ ] Beban kognitif dikelola dengan segmentasi dan contoh yang dikerjakan.
-- [ ] Simbol, satuan, dan konvensi didefinisikan dan stabil.
-- [ ] Setidaknya satu contoh yang dikerjakan dan satu tugas transfer per konsep utama.
-- [ ] Provenans eksplisit untuk setiap klaim faktual atau numerik.
-- [ ] Miskonsepsi dan kasus batas ditangani.
-- [ ] Latihan terpetakan ke capaian dan bervariasi dalam tuntutan kognitif.
+## Bentuk naskah panjang
 
-## Pertimbangan Profesional dan Trade-off
-- Cakupan versus kedalaman: nyatakan apa yang sengaja ditunda.
-- Penurunan formal versus intuitif: pilih sesuai audiens dan ungkapkan penyederhanaannya.
-- Pengetahuan yang diperdebatkan: sajikan keadaan perdebatan, bukan konsensus palsu.
-- Kompleksitas contoh: cukup realistis untuk ditransfer, cukup sederhana untuk diselesaikan tepat waktu.
+Pilih struktur sesuai disiplin dan cakupan. Buku atau diktat lengkap biasanya mencakup:
 
-## Mode Kegagalan
-- Klaim faktual atau numerik tanpa dukungan.
-- Pergeseran simbol, kesalahan satuan, atau notasi yang tidak konsisten.
-- Contoh yang tidak mengikuti teori yang disajikan.
-- Menyembunyikan asumsi atau kondisi batas.
-- Membebani satu sesi dengan terlalu banyak representasi baru.
+- halaman judul yang tidak mengarang identitas;
+- pengantar singkat, audiens/prasyarat, dan tujuan belajar;
+- daftar isi bila naskah cukup panjang;
+- bab dengan bagian yang saling tersambung, definisi, penalaran, persamaan, gambar/tabel, contoh kerja, penerapan, dan pemeriksaan pemahaman;
+- rangkuman dan latihan mandiri;
+- daftar pustaka yang terverifikasi.
 
-## Protokol Tinjauan
-- Validasi teknis persamaan, satuan, dan kasus batas.
-- Tinjauan pedagogis untuk beban, pengurutan, dan mengingat.
-- Uji coba mahasiswa atau penelusuran ahli (opsional).
+Solusi lengkap, kunci penilaian, catatan pengajar, atau checklist internal ditempatkan pada berkas dosen terpisah dan tidak disertakan di PDF mahasiswa kecuali pengguna secara eksplisit meminta edisi pengajar.
 
-## Serah Terima
-Kembalikan kerangka (outline) lebih dahulu untuk cakupan besar; jika tidak, serahkan catatan lengkap dengan tag provenans dan daftar periksa tinjauan. Wajibkan `scientific-validation` sebelum publikasi.
+## Kriteria final siap dibagikan
+
+- Isi selesai, utuh, dan dapat dipahami tanpa percakapan atau instruksi penyunting.
+- Tidak ada placeholder, label “pratinjau/draf”, bagian kosong, penanda sementara, atau klaim yang belum didukung.
+- Sitasi dan daftar pustaka nyata serta cocok dengan materi.
+- Contoh dan latihan sesuai tujuan; jawaban numerik telah dihitung ulang.
+- PDF terkompilasi bersih, teks dapat diekstrak, huruf terbaca, semua diagram/tabel terbaca, tidak ada teks terpotong, halaman kosong yang tak disengaja, rujukan rusak, atau font hilang.
+- Sumber LaTeX dan instruksi build disertakan untuk reproduksibilitas.
+
+## Mode kegagalan
+
+Kerangka yang diserahkan saat pengguna meminta buku final; angka tanpa sumber; sitasi rekaan; contoh tanpa satuan; diagram placeholder; kunci jawaban yang bocor ke edisi mahasiswa; catatan tinjauan internal di dalam PDF; atau PDF yang dikompilasi tanpa pemeriksaan isi dan tata letak.

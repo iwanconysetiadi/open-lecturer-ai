@@ -1,0 +1,70 @@
+\chapter{Memakai model gas ideal dengan benar}
+
+\section{Bentuk-bentuk praktis persamaan}
+Persamaan $Pv=RT$ dapat disusun untuk mencari besaran yang belum diketahui:
+\begin{align}
+v&=\frac{RT}{P}, & P&=\frac{RT}{v}, & T&=\frac{Pv}{R}.
+\end{align}
+Untuk massa $m$ di dalam volume total $V$, gunakan $PV=mRT$. Untuk jumlah mol $n$ dan volume molar $\bar V$, gunakan $P\bar V=nR_uT$. Jangan mencampur bentuk basis massa dengan konstanta basis mol.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{lXX}
+\toprule
+Bentuk & Data yang lazim diketahui & Besaran yang dapat dicari\\
+\midrule
+$Pv=RT$ & Sifat spesifik $P,T$ dan konstanta $R$ & Volume spesifik atau suhu.\\
+$PV=mRT$ & Tekanan, suhu, volume, dan massa & Massa atau besaran total.\\
+$P_1v_1/T_1=P_2v_2/T_2$ & Massa tetap dari gas ideal & Hubungan dua keadaan pada massa tetap.\\
+\bottomrule
+\end{tabularx}
+\caption{Bentuk persamaan gas ideal dan penggunaan yang umum.}
+\end{table}
+
+\section{Perbandingan keadaan massa tetap}
+Untuk massa tetap dari gas ideal, $R$ sama pada keadaan awal dan akhir. Membagi persamaan keadaan menghasilkan
+\begin{equation}
+\frac{P_1V_1}{T_1}=\frac{P_2V_2}{T_2}.
+\end{equation}
+Jika bejana kaku, $V_1=V_2$, sehingga $P_2/P_1=T_2/T_1$. Jika tekanan dijaga tetap, $V_2/V_1=T_2/T_1$. Suhu pada perbandingan ini harus kelvin.
+
+\worked{Tekanan dalam tangki kaku}
+Gas ideal berada pada $P_1=\SI{100}{kPa}$ dan $t_1=\SI{27}{\degreeCelsius}$ dalam tangki kaku. Gas dipanaskan hingga $t_2=\SI{127}{\degreeCelsius}$. Massa dan volume tetap, sehingga
+\[
+P_2=P_1\frac{T_2}{T_1}=100\frac{400.15}{300.15}
+  =\SI{133.3}{kPa}.
+\]
+Menggunakan Celsius langsung akan menghasilkan rasio yang salah, karena nol Celsius bukan nol energi termal pada skala mutlak.
+
+\section{Menentukan massa dari data keadaan}
+Untuk uap air di luar daerah saturasi, model gas ideal dapat digunakan sebagai estimasi bila penyimpangannya kecil. Dalam Contoh pada Bab 5, volume spesifik hasil gas ideal pada 0.10 MPa dan 300°C adalah 2.645 m$^3$/kg. Jika volume tangki 0.050 m$^3$, maka
+\[
+m_{ideal}=\frac{V}{v_{ideal}}=\frac{0.050}{2.645}=\SI{0.0189}{kg}.
+\]
+Dari tabel pada kondisi sama, $v=2.6388$ m$^3$/kg dan $m_{tabel}=0.050/2.6388=\SI{0.0190}{kg}$. Selisih kecil pada contoh ini berasal dari pendekatan model, bukan dari beda massa fisik sistem.
+
+\section{Kalor jenis dan perubahan energi}
+Untuk gas ideal, perubahan energi dalam dan entalpi ditentukan oleh perubahan suhu:
+\begin{align}
+\Delta u&=\int_{T_1}^{T_2}c_v(T)\,dT,\\
+\Delta h&=\int_{T_1}^{T_2}c_p(T)\,dT.
+\end{align}
+Jika kalor jenis rata-rata dapat dianggap konstan, bentuk pendekatannya adalah $\Delta u\approx c_v\Delta T$ dan $\Delta h\approx c_p\Delta T$. Perkiraan ini menjelaskan perubahan energi, tetapi tidak menentukan keadaan fasanya: persamaan keadaan dan pemeriksaan terhadap saturasi tetap diperlukan.
+
+\section{Membedakan model keadaan dan model energi}
+Persamaan gas ideal $Pv=RT$ menghubungkan $P$, $v$, dan $T$. Pernyataan $u=u(T)$ dan $h=h(T)$ adalah hubungan energi untuk gas ideal. Ketiganya berhubungan, tetapi menjawab pertanyaan yang berbeda. Satu persamaan tidak menggantikan yang lain.
+
+\begin{itemize}
+\item Untuk mencari volume dari tekanan dan suhu, gunakan persamaan keadaan.
+\item Untuk mencari perubahan energi dalam dari perubahan suhu, gunakan $c_v$ atau tabel $u(T)$.
+\item Untuk mencari perubahan entalpi dari perubahan suhu, gunakan $c_p$ atau tabel $h(T)$.
+\item Untuk air dekat saturasi, evaluasi sifat dari tabel air/uap sebelum memakai asumsi gas ideal.
+\end{itemize}
+
+\section{Latihan gas ideal}
+\begin{enumerate}
+\item Gas ideal pada 100 kPa dan 27°C dipanaskan dalam tangki kaku ke 127°C. Hitung tekanan akhir dan tuliskan asumsi yang digunakan.
+\item Uap air pada 0.10 MPa dan 300°C mengisi tangki 0.050 m$^3$. Hitung massanya dengan model ideal dan tabel, lalu bandingkan persen selisihnya.
+\item Pada perubahan suhu 300 K ke 500 K, jelaskan data apa yang diperlukan untuk menentukan $\Delta u$ dan $\Delta h$ secara lebih akurat.
+\item Mengapa kecocokan volume ideal pada tekanan rendah tidak cukup untuk menjamin bahwa energi dalam ideal juga akurat pada semua suhu?
+\end{enumerate}

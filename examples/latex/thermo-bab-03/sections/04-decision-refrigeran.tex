@@ -1,0 +1,54 @@
+﻿\chapter{Prosedur evaluasi sifat}
+
+\section{Pohon keputusan}
+Tentukan daerah sebelum memakai hubungan campuran atau tabel panas lanjut. Prosedur berikut mengasumsikan zat murni dan keadaan kesetimbangan.
+\begin{enumerate}
+\item Jika diketahui $P$ dan $T$, cari $T_{\rm sat}(P)$ atau $P_{\rm sat}(T)$. Di bawah kondisi saturasi: cairan terkompresi. Tepat pada saturasi: gunakan sifat ketiga untuk menentukan kualitas. Di atas saturasi: uap panas lanjut.
+\item Jika diketahui $P$ dan $v$, cari $v_f$ dan $v_g$ pada tekanan tersebut. Bandingkan $v$ dengan kedua batas itu. Di antaranya berarti campuran; hitung kualitas.
+\item Jika diketahui $T$ dan $v$, lakukan perbandingan yang sama pada suhu tersebut.
+\item Setelah daerah diketahui, ambil sifat yang diminta dari tabel atau model yang sesuai dan periksa satuan serta konsistensi.
+\end{enumerate}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+ node distance=8mm and 12mm,
+ box/.style={draw=navy,rounded corners,fill=mist,align=center,text width=36mm,minimum height=10mm},
+ smallbox/.style={draw=teal,rounded corners,fill=white,align=center,text width=35mm,minimum height=10mm},
+ decision/.style={draw=navy,diamond,aspect=2,align=center,inner sep=2pt},
+ arr/.style={-{Stealth},thick,draw=navy}]
+ \node[box] (data) {Catat dua sifat diketahui};
+ \node[decision,below=of data] (sat) {Apakah keadaan jenuh?};
+ \node[smallbox,below left=of sat] (satyes) {Gunakan $v$ atau sifat lain untuk memperoleh $x$};
+ \node[decision,below right=of sat] (compare) {Bandingkan dengan batas saturasi};
+ \node[smallbox,below=of compare] (region) {Tentukan cair, dua fasa, atau uap panas lanjut};
+ \node[box,below=of region] (lookup) {Pilih tabel/model; hitung dan cek satuan};
+ \draw[arr] (data)--(sat);
+ \draw[arr] (sat)--node[above left,font=\small]{ya}(satyes);
+ \draw[arr] (sat)--node[above right,font=\small]{belum}(compare);
+ \draw[arr] (compare)--(region);
+ \draw[arr] (satyes) |- (lookup);
+ \draw[arr] (region)--(lookup);
+\end{tikzpicture}
+\caption{Alur keputusan untuk evaluasi sifat.}
+\label{fig:flow}
+\end{figure}
+
+\section{Contoh penentuan keadaan dengan \texorpdfstring{$P$ dan $v$}{P dan v}}
+Pada $P=\SI{0.10}{MPa}$, data saturasi NIST menunjukkan $T_{\rm sat}=\SI{99.606}{\degreeCelsius}$, $v_f=\SI{0.00104315}{m^3.kg^{-1}}$, dan $v_g=\SI{1.6939}{m^3.kg^{-1}}$ \cite{harvey1998}. Suatu sistem air memiliki $v=\SI{0.80}{m^3.kg^{-1}}$. Karena $v_f<v<v_g$, keadaan adalah campuran jenuh. Kualitasnya:
+\[
+x=\frac{0.80-0.00104315}{1.6939-0.00104315}\approx0.472.
+\]
+Jadi sekitar 47 persen massa berada dalam fasa uap; pernyataan ini tidak berarti 47 persen volume ditempati uap. Karena keadaan dua fasa pada tekanan tersebut, suhunya sama dengan $T_{\rm sat}=\SI{99.606}{\degreeCelsius}$.
+
+\section{Memeriksa hasil}
+Pemeriksaan sederhana mengungkap banyak kesalahan sebelum hasil digunakan:
+\begin{itemize}
+\item kualitas campuran harus berada antara 0 dan 1;
+\item volume spesifik campuran harus di antara $v_f$ dan $v_g$;
+\item suhu absolut harus dipakai dalam persamaan gas;
+\item tekanan dan volume spesifik harus konsisten dengan satuan konstanta gas;
+\item entalpi memenuhi $h=u+Pv$ dengan energi dalam dan kerja alir dalam satuan yang konsisten.
+\end{itemize}
+
+\important{Konsistensi aljabar tidak menjamin bahwa model fisiknya tepat. Periksa daerah fasa dan validitas model sebelum menerima angka yang tampak rapi.}
