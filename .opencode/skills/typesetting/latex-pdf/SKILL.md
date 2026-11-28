@@ -43,6 +43,15 @@ Hasilkan PDF akademik siap cetak dari sumber LaTeX yang dikendalikan versi, deng
 10. Verifikasi PDF: jumlah halaman, font tertanam, metadata, bookmark, teks dapat diekstrak, serta tata letak setiap halaman melalui render visual.
 11. Catat perintah build dan versi engine yang tepat.
 
+## Buku ajar dan diktat cetak
+
+- Pilih class `book` atau class institusi yang sesuai dengan struktur naskah. Pertahankan tingkatan bab dan bagian, daftar isi, header/footer, nomor halaman, metadata, dan bookmark yang konsisten.
+- Untuk A4, tetapkan ukuran kertas eksplisit dan gunakan bidang teks sebesar mungkin dengan margin dalam/luar, header, dan footer yang tetap aman untuk printer atau penjilidan. Hindari margin yang lebar tanpa alasan dan jangan membuat isi menempel ke tepi kertas.
+- Gunakan ukuran huruf isi yang nyaman dibaca pada cetakan (umumnya 11–12 pt), panjang baris yang wajar, jarak baris konsisten, serta pemisahan paragraf yang terkontrol. Jangan memenuhi target halaman dengan memperbesar huruf, spasi, atau pemaksaan halaman.
+- Jika pengguna menentukan jumlah halaman, ukur dari PDF hasil build final. Capai jumlah itu lewat cakupan dan kedalaman materi yang relevan; catat jumlah aktual dan periksa halaman yang terlalu kosong atau terlalu padat.
+- Jaga heading tetap bersama paragraf pertama, hindari widow/orphan, tabel atau gambar yang terpisah dari caption, dan float yang jauh dari pembahasannya. Pecah tabel panjang secara wajar dan ulangi kepala tabel bila perlu.
+- Render semua halaman PDF untuk inspeksi. Pastikan setiap halaman A4 terisi secara seimbang, font dan diagram terbaca, persamaan tidak terpotong, margin cetak cukup, serta tidak ada halaman kosong yang tidak disengaja.
+
 ## Template Keluaran
 ```text
 Project tree:
