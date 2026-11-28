@@ -1,26 +1,22 @@
-# Membuat RPS dengan Pemetaan CPL-CPMK
+# Membuat Rencana Pembelajaran Semester (RPS)
 
 ## Tujuan
-Susun Rencana Pembelajaran Semester yang menghubungkan capaian program dengan pengajaran dan asesmen mingguan tanpa mengarang kebijakan institusi.
-
-Buka proyek ini di OpenCode Desktop, mulai sesi, dan masukkan command di bawah. Berikan teks CPL institusi Anda persis seperti tertulis.
+Menyusun draf RPS dengan memetakan CPL, CPMK, materi mingguan, kegiatan, dan asesmen.
 
 ## Coba
+Tempel informasi resmi yang Anda miliki. Jangan memakai bobot atau CPL contoh sebagai kebijakan mata kuliah.
 
 ```text
 /create-rps
-Course: Waves and Optics (3 credits, semester 4)
-CPL: paste the institutional CPL text here
-Assessment: midterm 30%, final 40%, assignments 20%, project 10%
+Nama mata kuliah: [isi nama resmi]
+SKS dan semester: [isi sesuai dokumen resmi]
+CPL: [tempel teks resmi; jika belum tersedia, tulis BELUM TERSEDIA]
+Aturan penilaian: [tempel aturan resmi; jika belum tersedia, tulis BELUM TERSEDIA]
+Jawab dalam bahasa Indonesia. Untuk informasi yang belum tersedia, gunakan placeholder dan jangan menebak.
 ```
 
-## Alur kerja
-1. `rps-cpmk` mencatat identitas mata kuliah dan mempertahankan CPL secara verbatim.
-2. `learning-objectives` merumuskan CPMK yang terukur.
-3. `assessment-rubric` memeriksa bobot asesmen dan keselarasannya.
-4. Pemeriksaan konsistensi memverifikasi kredit, minggu, dan jam kontak.
+## Jika berhasil
+Draf menunjukkan pemetaan CPL-CPMK, rencana mingguan, dan daftar informasi yang masih perlu dilengkapi. Jika aturan resmi belum diberikan, bagian itu harus tetap ditandai sebagai placeholder.
 
-## Pembelajaran yang diharapkan
-Anda seharusnya dapat memeriksa matriks CPL-CPMK, mengkritik rencana mingguan, dan mengganti placeholder dengan teks resmi institusi Anda.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum disahkan
+Bandingkan CPL, SKS, jam kontak, kalender, dan bobot asesmen dengan dokumen institusi. `example-output.md` adalah ilustrasi fiktif untuk menunjukkan format, bukan template kebijakan.

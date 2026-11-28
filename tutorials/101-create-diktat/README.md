@@ -1,25 +1,23 @@
-# Membuat Diktat / Catatan Kuliah
+# Membuat Diktat atau Catatan Kuliah
 
 ## Tujuan
-Susun catatan kuliah terstruktur dari suatu topik dengan menjaga keselarasan capaian pembelajaran, urutan konsep, contoh, latihan, dan validasi.
-
-Buka proyek ini di OpenCode Desktop, mulai sesi, dan masukkan command di bawah. Anda dapat memberikan detail dalam bahasa biasa; tidak diperlukan alur kerja terminal.
+Membuat draf catatan kuliah yang menghubungkan tujuan belajar, penjelasan, contoh, dan latihan.
 
 ## Coba
+1. Buka proyek ini di OpenCode Desktop.
+2. Salin prompt berikut. Ganti bagian dalam tanda kurung siku sesuai mata kuliah Anda.
 
 ```text
 /create-diktat
-Topic: Wave Interference
-Audience: second-year Engineering Physics
-Duration: 2 x 50 minutes
+Topik: interferensi dua gelombang
+Audiens: mahasiswa Fisika Teknik tahun kedua
+Durasi: 2 pertemuan, masing-masing 50 menit
+Sumber: examples/physics/wave-interference/course-brief.md
+Jawab dalam bahasa Indonesia.
 ```
 
-## Alur kerja
-1. `learning-objectives` mendefinisikan target yang terukur.
-2. `lecture-notes` membangun struktur dan isi bab.
-3. `scientific-validation` mengaudit persamaan, asumsi, dan klaim.
+## Jika berhasil
+Draf memuat tujuan belajar, urutan konsep, setidaknya satu contoh, latihan, dan catatan pemeriksaan dosen. Bandingkan klaim dan persamaannya dengan sumber.
 
-## Pembelajaran yang diharapkan
-Anda seharusnya dapat memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasil, dan menyesuaikan alur kerja untuk mata kuliah Anda sendiri.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum digunakan
+Sesuaikan tingkat kesulitan dan waktu kelas. Pastikan setiap tujuan belajar punya materi dan kegiatan yang mendukungnya. `example-output.md` menunjukkan bentuk keluaran, bukan jawaban wajib.

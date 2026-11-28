@@ -1,26 +1,20 @@
-# Analisis Data Penelitian
+# Menganalisis Data
 
 ## Tujuan
-Rencanakan analisis reproduksibel yang membedakan data mentah, pembersihan, pilihan statistik/pemodelan, visualisasi, dan interpretasi ilmiah.
-
-Buka proyek ini di OpenCode Desktop, mulai sesi, dan minta untuk menggunakan `@data-analysis` dengan CSV yang disertakan. Tutorial ini mengasumsikan konteks proyek Desktop; penggunaan terminal bersifat opsional.
+Membuat analisis yang dapat diulang dan memisahkan data, asumsi, perhitungan, serta interpretasi.
 
 ## Coba
+CSV latihan sudah tersedia di `datasets/sensor-calibration.csv`. Buka proyek di OpenCode Desktop, lalu kirim prompt berikut:
 
 ```text
-Use @data-analysis to analyze datasets/sensor-calibration.csv and propose a reproducible calibration workflow.
+Gunakan @data-analysis untuk menganalisis datasets/sensor-calibration.csv.
+Jelaskan kolom dan satuannya, buat model kalibrasi sederhana, periksa residual, dan tulis langkah agar analisis dapat diulang.
+Nyatakan asumsi dan keterbatasan. Jangan menyebut data latihan ini sebagai pengukuran nyata.
+Jawab dalam bahasa Indonesia.
 ```
 
-## Alur kerja
-1. Periksa variabel dan satuan.
-2. Tentukan pertanyaan kalibrasi.
-3. Fit model baseline yang sesuai.
-4. Periksa residual dan ketidakpastian.
-5. Laporkan keterbatasan.
+## Jika berhasil
+Hasil menyebut satuan, model dan asumsi, pemeriksaan residual, serta batas penggunaan data. Contoh hasil ada di `example-output.md`.
 
-## Capaian pembelajaran
-Anda seharusnya mampu memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasilnya, dan mengadaptasi alur kerja untuk mata kuliah Anda sendiri.
-
-Skrip baseline tanpa dependensi tersedia di [calibration_analysis.py](../../examples/data-analysis/calibration_analysis.py).
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum menyimpulkan
+Dataset ini sintetis dan hanya untuk latihan. Jalankan ulang perhitungan atau gunakan skrip [calibration_analysis.py](../../examples/data-analysis/calibration_analysis.py), lalu tinjau interpretasinya sebelum melaporkan hasil ilmiah.

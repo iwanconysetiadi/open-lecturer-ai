@@ -1,26 +1,22 @@
-# Membuat Struktur PPT
+# Membuat Struktur Presentasi Kuliah
 
 ## Tujuan
-Rancang narasi slide pedagogis sebelum membuat slide visual.
-
-Buka proyek ini di OpenCode Desktop, mulai sesi, dan masukkan command di bawah. Sertakan capaian mata kuliah, audiens, dan waktu kelas yang tersedia untuk memandu struktur.
+Menyusun urutan slide dan kegiatan sebelum membuat berkas presentasi.
 
 ## Coba
+Salin prompt berikut dan sesuaikan topik, audiens, tujuan, serta waktu kelas.
 
 ```text
 /create-ppt-structure
-Lecture: Electromagnetic Wave Propagation
-Audience: second-year engineering students
-Duration: 100 minutes
+Topik: perambatan gelombang elektromagnetik
+Audiens: mahasiswa teknik tahun kedua
+Durasi: 100 menit
+Tujuan belajar: menghubungkan persamaan Maxwell dengan perilaku gelombang
+Jawab dalam bahasa Indonesia.
 ```
 
-## Alur kerja
-1. Definisikan tujuan pembelajaran.
-2. Gunakan `ppt-structure`.
-3. Alokasikan satu tujuan instruksional per slide.
-4. Tambahkan pemeriksaan konsep dan peluang visual.
+## Jika berhasil
+Anda mendapat daftar slide bernomor dengan tujuan, pesan utama, saran visual, dan kegiatan atau pemeriksaan pemahaman. Cocokkan waktu tiap bagian dengan durasi kelas.
 
-## Pembelajaran yang diharapkan
-Anda seharusnya dapat memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasil, dan menyesuaikan alur kerja untuk mata kuliah Anda sendiri.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum digunakan
+Periksa persamaan, gambar yang disarankan, prasyarat, dan keselarasan dengan tujuan mata kuliah. Perintah ini membuat struktur, bukan berkas PPTX. Lihat `example-output.md` untuk contoh.

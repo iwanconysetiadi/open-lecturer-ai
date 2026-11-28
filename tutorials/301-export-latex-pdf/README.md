@@ -1,40 +1,32 @@
-# Ekspor PDF dengan LaTeX
+# Mengekspor PDF dengan LaTeX
 
 ## Tujuan
-Ubah konten akademik menjadi PDF siap cetak yang reproduksibel menggunakan proyek LaTeX yang bersih dan build yang terdokumentasi.
+Membuat PDF dari proyek LaTeX dengan langkah build yang dapat diulang.
 
-## Sebelum Anda mulai
-- Instal distribusi TeX: TeX Live, MiKTeX, atau MacTeX.
-- Pastikan engine tersedia: `pdflatex --version`, `xelatex --version`, atau `lualatex --version`.
-- Instal `latexmk` dan, jika Anda menggunakan biblatex, `biber`.
+## Sebelum mulai
+Pasang distribusi TeX (TeX Live, MiKTeX, atau MacTeX) dan `latexmk`. Untuk memakai daftar pustaka `biblatex`, Anda juga memerlukan `biber`.
 
 ## Coba
+Buka proyek di OpenCode Desktop dan kirim prompt berikut. Sesuaikan bahasa, isi, dan batas halaman.
 
 ```text
 /create-latex-pdf
-Document: one-column article for a course handout
-Language: English
+Dokumen: handout kuliah satu kolom
+Bahasa: Indonesia
 Engine: pdflatex
-Content: the wave-interference section
-Page limit: 4
+Isi: bagian interferensi gelombang yang saya lampirkan
+Batas halaman: 4
+Jangan mengarang sitasi atau entri daftar pustaka.
 ```
 
-## Alur kerja
-1. `latex-pdf` memilih class, engine, dan paket.
-2. Ia membangun pohon proyek yang bersih dengan markup semantik.
-3. Ia mengompilasi dengan `latexmk` dan menyelesaikan referensi serta daftar pustaka.
-4. Ia meninjau log untuk referensi tak terdefinisi, overfull box, dan masalah font.
-5. `scientific-validation` memeriksa konten sebelum rilis.
-
-## Perintah build
+## Buat PDF
+Di terminal pada folder yang berisi `main.tex`, jalankan:
 
 ```text
 latexmk -pdf main.tex
 ```
 
-Gunakan `-xelatex` atau `-lualatex` ketika dokumen memerlukan Unicode atau font sistem.
+Perintah berhasil jika menghasilkan `main.pdf` tanpa referensi yang belum terdefinisi. Jika templat memakai font sistem atau karakter yang tidak didukung, minta penyesuaian engine.
 
-## Capaian pembelajaran
-Anda seharusnya mampu memeriksa pohon proyek, mereproduksi build, dan menjelaskan mengapa PDF siap atau belum siap untuk didistribusikan.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum dibagikan
+Periksa PDF, persamaan, font, sitasi, jumlah halaman, dan log build. Contoh struktur proyek ada di `example-output.md`; isi tetap perlu persetujuan dosen.

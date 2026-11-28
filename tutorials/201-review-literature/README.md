@@ -1,24 +1,21 @@
-# Tinjauan Literatur
+# Meninjau Literatur
 
 ## Tujuan
-Sintesis artikel yang disediakan seputar pertanyaan penelitian menggunakan matriks bukti dan logika kesenjangan (gap) yang eksplisit.
-
-Buka proyek ini di OpenCode Desktop, mulai sesi, berikan pertanyaan penelitian dan artikel teks lengkap yang diizinkan atau referensi terverifikasi, lalu masukkan perintah di bawah ini. Contoh keluaran bersifat fiktif secara eksplisit dan hanya demonstrasi format.
+Menyusun sintesis terbatas berdasarkan artikel yang benar-benar Anda sediakan.
 
 ## Coba
+Lampirkan artikel teks lengkap yang boleh digunakan atau berikan referensi terverifikasi. Jangan jalankan prompt tanpa sumber.
 
 ```text
 /review-literature
-Question: How are fiber-optic sensors used for structural monitoring?
+Pertanyaan: bagaimana sensor serat optik digunakan untuk pemantauan struktur?
+Sumber: [nama berkas artikel yang saya lampirkan atau referensi terverifikasi]
+Kriteria inklusi: [isi jika ada]
+Jawab dalam bahasa Indonesia. Jika sumber tidak cukup, jelaskan keterbatasannya; jangan mengarang sitasi atau temuan.
 ```
 
-## Alur kerja
-1. Ringkas setiap artikel dengan `paper-summary`.
-2. Bangun matriks bukti.
-3. Gunakan `literature-review` untuk mengelompokkan temuan dan keterbatasan.
-4. Validasi bahwa kesenjangan berbasis bukti.
+## Jika berhasil
+Hasil menghubungkan setiap ringkasan dan klaim ke sumber yang diberikan, lalu menyebut kesepakatan, perbedaan, dan keterbatasan bukti.
 
-## Capaian pembelajaran
-Anda seharusnya mampu memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasilnya, dan mengadaptasi alur kerja untuk mata kuliah Anda sendiri.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum digunakan
+Periksa metadata dan setiap klaim pada artikel asli. Contoh di `example-output.md` memakai catatan sumber fiktif untuk menunjukkan format saja; itu bukan bukti penelitian.

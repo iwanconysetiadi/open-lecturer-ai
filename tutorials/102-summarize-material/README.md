@@ -1,24 +1,22 @@
 # Meringkas Materi Pengajaran
 
 ## Tujuan
-Ubah bab atau paket sumber menjadi handout ringkas tanpa kehilangan persamaan kunci, definisi, asumsi, dan hubungan konseptual.
-
-Buka proyek ini di OpenCode Desktop, mulai sesi, lampirkan atau rujuk materi sumber yang diizinkan, dan masukkan command di bawah. Nyatakan audiens dan panjang yang dituju dalam bahasa biasa.
+Membuat handout ringkas yang tetap menjaga istilah, persamaan, asumsi, dan batas sumber.
 
 ## Coba
+1. Lampirkan atau rujuk materi yang boleh Anda gunakan.
+2. Salin prompt ini dan sesuaikan audiens serta panjangnya.
 
 ```text
 /create-summary
-Summarize the supplied material for a 20-minute pre-class reading.
+Sumber: materi yang saya lampirkan
+Audiens: mahasiswa Fisika Teknik tahun kedua
+Panjang: handout satu halaman untuk persiapan kelas 20 menit
+Jawab dalam bahasa Indonesia dan jangan menambahkan fakta di luar sumber.
 ```
 
-## Alur kerja
-1. Periksa batas-batas sumber.
-2. Muat `material-summary`.
-3. Ekstrak konsep, persamaan, dan asumsi.
-4. Hasilkan poin utama dan pertanyaan tinjauan.
+## Jika berhasil
+Ringkasan menyebut gagasan utama, istilah, persamaan dan asumsi penting, lalu memberi beberapa pertanyaan tinjauan. Periksa setiap bagian terhadap materi yang dilampirkan.
 
-## Pembelajaran yang diharapkan
-Anda seharusnya dapat memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasil, dan menyesuaikan alur kerja untuk mata kuliah Anda sendiri.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum digunakan
+Pastikan materi sumber lengkap dan diizinkan untuk dibagikan ke penyedia AI yang Anda pilih. Lihat `example-output.md` untuk contoh format.

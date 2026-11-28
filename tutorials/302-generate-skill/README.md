@@ -1,30 +1,23 @@
-# Minta OpenCode Menghasilkan Skill
+# Membuat Skill untuk Tugas Berulang
 
 ## Tujuan
-Ubah tugas akademik yang berulang menjadi Skill OpenCode yang dapat digunakan kembali dengan struktur valid, tutorial, dan validator yang lulus.
+Mengubah pekerjaan akademik yang dilakukan berulang kali menjadi panduan yang dapat dipakai kembali.
 
 ## Coba
+Pilih tugas yang memang berulang, lalu kirim prompt berikut:
 
 ```text
 /create-skill
-Task: give structured feedback on student lab reports
-Users: lecturers in Engineering Physics
-Output: feedback template + rubric-linked comments
+Tugas berulang: memberi umpan balik terstruktur pada laporan praktikum mahasiswa
+Pengguna: dosen Fisika Teknik
+Masukan: laporan, rubrik, dan capaian mata kuliah yang diberikan dosen
+Keluaran: templat umpan balik yang merujuk rubrik
+Jangan menilai tanpa rubrik atau mengarang data mahasiswa.
+Jawab dalam bahasa Indonesia.
 ```
 
-## Alur kerja
-1. `skill-authoring` memutuskan apakah tugas memerlukan Skill, Command, atau Agent.
-2. Ia menyusun `.opencode/skills/<id>/SKILL.md` dengan frontmatter, masukan, alur kerja, dan kontrak keluaran.
-3. Ia menambahkan tutorial dan contoh keluaran ketika Skill ditujukan untuk pengguna.
-4. Ia menjalankan `python tests/validate_project.py`.
-5. Anda meninjau Skill dan mengadaptasinya untuk mata kuliah Anda.
+## Jika berhasil
+Usulan memuat berkas Skill, cara penggunaannya, batasan, dan daftar periksa. Contoh bentuknya ada di `example-output.md`.
 
-## Varian prompt contoh
-- "Buat Skill untuk meninjau proposal tesis."
-- "Buat Skill untuk mengubah catatan kuliah menjadi kisi-kisi ujian."
-- "Tambahkan Skill untuk memeriksa daftar referensi tanpa mengarang sumber."
-
-## Capaian pembelajaran
-Anda seharusnya mampu meminta Skill, memeriksa strukturnya, dan memvalidasinya sebelum dibagikan.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Periksa sebelum dipakai
+Pastikan Skill hanya memakai bukti dalam laporan dan rubrik, menjaga privasi mahasiswa, dan meminta tinjauan dosen. Setelah menambahkan berkas Skill, jalankan `python tests/validate_project.py` dari folder utama proyek.

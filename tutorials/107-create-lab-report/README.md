@@ -1,27 +1,23 @@
 # Membuat Panduan Praktikum
 
 ## Tujuan
-Rancang panduan praktikum dengan keselamatan, prosedur, pencatatan data, ketidakpastian, dan kriteria laporan.
-
-Buka proyek ini di OpenCode Desktop, mulai sesi, dan masukkan command di bawah.
+Menyusun draf panduan praktikum dengan prosedur, keselamatan, pencatatan data, dan rencana analisis.
 
 ## Coba
+Lengkapi prompt dengan alat dan aturan keselamatan yang benar-benar tersedia di laboratorium.
 
 ```text
 /create-lab-report
-Experiment: simple pendulum measurement of g
-Audience: first-year Engineering Physics
-Equipment: string, bob, stopwatch, ruler
-Duration: 100 minutes
+Percobaan: mengukur percepatan gravitasi dengan bandul sederhana
+Audiens: mahasiswa Fisika Teknik tahun pertama
+Alat: tali, beban bandul, statif, stopwatch, penggaris
+Durasi: 100 menit
+Aturan keselamatan lokal: [tempel aturan atau tulis BELUM TERSEDIA]
+Jawab dalam bahasa Indonesia. Jangan mengarang hasil pengukuran.
 ```
 
-## Alur kerja
-1. `lab-report` mendefinisikan tujuan, peralatan, keselamatan, dan prosedur.
-2. Ini menetapkan format pencatatan data dan satuannya.
-3. Rencana analisis mencakup ketidakpastian dan perbandingan dengan teori.
-4. `scientific-validation` memeriksa klaim teknis.
+## Jika berhasil
+Panduan berisi tujuan, teori dan asumsi, alat, prosedur, tabel data dengan satuan, serta rencana analisis ketidakpastian.
 
-## Pembelajaran yang diharapkan
-Anda seharusnya dapat menjalankan praktikum dengan aman, mencatat data secara konsisten, dan menilai laporan terhadap kriteria yang jelas.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum praktikum
+Dosen atau petugas laboratorium harus memeriksa keselamatan, prosedur, alat, dan pembuangan bahan sesuai kondisi setempat. Contoh format tersedia di `example-output.md`.

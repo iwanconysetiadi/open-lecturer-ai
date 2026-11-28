@@ -1,27 +1,22 @@
 # Membuat Kuis atau Ujian
 
 ## Tujuan
-Susun kuis atau ujian dengan kisi-kisi, butir yang selaras, kunci jawaban, dan penskoran.
-
-Buka proyek ini di OpenCode Desktop, mulai sesi, dan masukkan command di bawah.
+Membuat kisi-kisi dan draf soal yang sesuai dengan tujuan belajar, lengkap dengan kunci serta pedoman penskoran.
 
 ## Coba
+Sesuaikan jumlah soal dan durasi dengan kebutuhan Anda.
 
 ```text
 /create-quiz
-Outcome: analyze a first-order RC transient response
-Cognitive levels: apply and analyze
-Duration: 60 minutes
-Format: 5 multiple choice, 2 constructed response
+Tujuan belajar: menganalisis respons transien rangkaian RC orde pertama
+Tingkat berpikir: menerapkan dan menganalisis
+Durasi: 60 menit
+Format: 5 pilihan ganda dan 2 jawaban terstruktur
+Jawab dalam bahasa Indonesia. Pisahkan soal mahasiswa dari kunci dosen.
 ```
 
-## Alur kerja
-1. `learning-objectives` mengonfirmasi capaian dan level kognitif.
-2. `quiz-exam` membangun kisi-kisi dan menulis butir soal.
-3. `assessment-rubric` memeriksa konsistensi penskoran.
-4. `scientific-validation` memeriksa kebenaran teknis.
+## Jika berhasil
+Hasil berisi kisi-kisi, soal, kunci, dan penskoran. Contoh format ada di `example-output.md`.
 
-## Pembelajaran yang diharapkan
-Anda seharusnya dapat memeriksa kisi-kisi, memverifikasi bahwa butir soal sesuai dengan level yang dituju, dan menyesuaikan ujian untuk mata kuliah Anda.
-
-Lihat `example-output.md` untuk contoh ringkas.
+## Sebelum digunakan
+Kerjakan ulang perhitungan dan pastikan jumlah, waktu, bobot, serta tingkat kesulitan sesuai kebijakan mata kuliah. Simpan kunci jawaban terpisah dari soal mahasiswa.
