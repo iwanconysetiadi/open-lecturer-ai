@@ -1,34 +1,34 @@
-﻿# Example output: Thin-Film Assignment
+﻿# Contoh keluaran: Tugas Lapisan Tipis
 
-## Student brief
+## Ringkasan tugas untuk mahasiswa
 
-**Audience:** undergraduate optics. **Time:** 90 minutes. **Format:** individual derivation and short design note. Assume a lossless, non-absorbing, single-layer film at normal incidence. The instructor supplies a design wavelength `lambda_0` and substrate refractive index `n_s`; students may select a feasible film index `n_f` from the provided material table.
+**Audiens:** optika sarjana. **Waktu:** 90 menit. **Format:** penurunan individual dan catatan desain singkat. Asumsikan lapisan tunggal tanpa rugi, tidak menyerap, pada insidensi normal. Instruktur menyediakan panjang gelombang desain `lambda_0` dan indeks bias substrat `n_s`; mahasiswa dapat memilih indeks lapisan `n_f` yang layak dari tabel material yang disediakan.
 
-Design an antireflection coating for light incident from air. State the phase changes at both reflecting interfaces, derive the condition for destructive interference of the reflected rays, and calculate a film thickness for the supplied `lambda_0` and chosen `n_f`. Explain one reason the coating may perform less well away from the design wavelength.
+Rancang lapisan antirefleksi untuk cahaya yang datang dari udara. Nyatakan perubahan fase pada kedua antarmuka pemantulan, turunkan syarat interferensi destruktif untuk berkas yang dipantulkan, dan hitung ketebalan lapisan untuk `lambda_0` yang disediakan dan `n_f` yang dipilih. Jelaskan satu alasan mengapa lapisan mungkin berkinerja kurang baik di luar panjang gelombang desain.
 
-### Deliverables
+### Keluaran
 
-- A labeled ray/phase diagram and stated assumptions
-- A derivation of the quarter-wave optical-thickness condition
-- A thickness calculation with units and significant figures
-- A brief discussion of one limitation
+- Diagram berkas/fase berlabel dan asumsi yang dinyatakan
+- Penurunan syarat ketebalan optik seperempat gelombang
+- Perhitungan ketebalan dengan satuan dan angka penting
+- Pembahasan singkat tentang satu keterbatasan
 
-Do not assume the two reflected amplitudes are equal unless you justify that approximation. Use only the material table and course notes supplied with the assignment.
+Jangan mengasumsikan kedua amplitudo yang dipantulkan sama kecuali Anda membenarkan aproksimasi tersebut. Gunakan hanya tabel material dan catatan mata kuliah yang disediakan bersama tugas.
 
-## Instructor guidance
+## Panduan instruktur
 
-For the common case of a low-index incident medium and the appropriate reflection phase changes, the reflected rays cancel when their phase difference is an odd multiple of `pi`; the first-order thickness is `t = lambda_0/(4 n_f)`. Check the interface phase shifts before applying this expression. The ideal impedance/index matching condition for complete cancellation also depends on the indices; thickness alone does not guarantee zero reflection.
+Untuk kasus umum medium datang berindeks rendah dan perubahan fase refleksi yang sesuai, berkas yang dipantulkan saling meniadakan ketika beda fasenya adalah kelipatan ganjil dari `pi`; ketebalan orde pertama adalah `t = lambda_0/(4 n_f)`. Periksa pergeseran fase antarmuka sebelum menerapkan ekspresi ini. Syarat pencocokan impedansi/indeks ideal untuk peniadaan sempurna juga bergantung pada indeks; ketebalan saja tidak menjamin refleksi nol.
 
-## Analytic rubric (100 points)
+## Rubrik analitik (100 poin)
 
-| Criterion | Weight | Full-credit evidence |
+| Kriteria | Bobot | Bukti nilai penuh |
 | --- | ---: | --- |
-| Physical model and assumptions | 20 | Correctly identifies rays, incidence, and relevant interface phase changes. |
-| Phase derivation | 30 | Derives the destructive-interference condition with a consistent convention. |
-| Calculation and units | 25 | Substitutes supplied values correctly and reports a plausible thickness with units. |
-| Design reasoning and limitation | 15 | Explains wavelength dependence or index mismatch without overstating performance. |
-| Communication | 10 | Diagram, symbols, and reasoning are clear and internally consistent. |
+| Model fisik dan asumsi | 20 | Mengidentifikasi berkas, insidensi, dan perubahan fase antarmuka yang relevan dengan benar. |
+| Penurunan fase | 30 | Menurunkan syarat interferensi destruktif dengan konvensi yang konsisten. |
+| Perhitungan dan satuan | 25 | Mensubstitusi nilai yang disediakan dengan benar dan melaporkan ketebalan yang masuk akal beserta satuannya. |
+| Penalaran desain dan keterbatasan | 15 | Menjelaskan ketergantungan panjang gelombang atau ketidakcocokan indeks tanpa melebih-lebihkan kinerja. |
+| Komunikasi | 10 | Diagram, simbol, dan penalaran jelas dan konsisten secara internal. |
 
-## Lecturer review
+## Tinjauan dosen
 
-Insert the actual wavelength, material table, and course conventions. Solve the numerical instance independently, check the intended difficulty and time budget, and adapt weights to local grading policy.
+Masukkan panjang gelombang aktual, tabel material, dan konvensi mata kuliah. Selesaikan contoh numerik secara mandiri, periksa tingkat kesulitan dan anggaran waktu yang dituju, dan sesuaikan bobot dengan kebijakan penilaian lokal.

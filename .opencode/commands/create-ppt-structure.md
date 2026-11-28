@@ -1,6 +1,20 @@
 ---
-description: Design a slide-by-slide lecture presentation structure
+description: Rancang struktur presentasi kuliah slide demi slide
 agent: presentation-architect
 ---
 
-Use @learning-objectives and @ppt-structure. Produce a numbered slide map with purpose, key message, suggested visual, and speaker-note intent for every slide. Do not generate a PPTX file unless explicitly asked.
+Gunakan @learning-objectives dan @ppt-structure. Hasilkan peta slide bernomor dengan tujuan, pesan kunci, saran visual, dan maksud catatan pembicara untuk setiap slide. Jangan membuat berkas PPTX kecuali diminta secara eksplisit.
+
+## Contoh prompt
+```text
+/create-ppt-structure
+Topic: Thin-film interference
+Audience: second-year Engineering Physics
+Duration: 100 minutes
+Outcome: explain intensity dependence on film thickness
+```
+
+## Keluaran yang diharapkan
+- Peta slide bernomor dengan tujuan, pesan kunci, visual, dan maksud catatan pembicara.
+- Slide titik pemeriksaan (checkpoint) dan perkiraan waktu.
+- Tidak ada PPTX final kecuali diminta secara eksplisit.

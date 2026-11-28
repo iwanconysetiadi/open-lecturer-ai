@@ -1,24 +1,26 @@
-# Analyze Research Data
+# Analisis Data Penelitian
 
-## Goal
-Plan a reproducible analysis that distinguishes raw data, cleaning, statistical/modeling choices, visualization, and scientific interpretation.
+## Tujuan
+Rencanakan analisis reproduksibel yang membedakan data mentah, pembersihan, pilihan statistik/pemodelan, visualisasi, dan interpretasi ilmiah.
 
-Open this project in OpenCode Desktop, start a session, and ask it to use `@data-analysis` with the included CSV. This tutorial assumes the Desktop project context; using the terminal is optional.
+Buka proyek ini di OpenCode Desktop, mulai sesi, dan minta untuk menggunakan `@data-analysis` dengan CSV yang disertakan. Tutorial ini mengasumsikan konteks proyek Desktop; penggunaan terminal bersifat opsional.
 
-## Try it
+## Coba
 
 ```text
 Use @data-analysis to analyze datasets/sensor-calibration.csv and propose a reproducible calibration workflow.
 ```
 
-## Workflow
-1. Inspect variables and units.
-2. Define calibration question.
-3. Fit an appropriate baseline model.
-4. Inspect residuals and uncertainty.
-5. Report limitations.
+## Alur kerja
+1. Periksa variabel dan satuan.
+2. Tentukan pertanyaan kalibrasi.
+3. Fit model baseline yang sesuai.
+4. Periksa residual dan ketidakpastian.
+5. Laporkan keterbatasan.
 
-## Expected learning
-You should be able to inspect the Skill and Agent involved, run the task in OpenCode, critique the result, and adapt the workflow for your own course.
+## Capaian pembelajaran
+Anda seharusnya mampu memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasilnya, dan mengadaptasi alur kerja untuk mata kuliah Anda sendiri.
 
-See `example-output.md` for a compact example.
+Skrip baseline tanpa dependensi tersedia di [calibration_analysis.py](../../examples/data-analysis/calibration_analysis.py).
+
+Lihat `example-output.md` untuk contoh ringkas.

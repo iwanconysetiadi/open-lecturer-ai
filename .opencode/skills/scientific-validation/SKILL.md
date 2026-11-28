@@ -1,19 +1,45 @@
 ---
 name: scientific-validation
-description: Validate scientific teaching and research outputs for equations, units, assumptions, numerical claims, evidence strength, and citation integrity. Use as a reviewer before publishing or distributing academic content.
+description: Validasi keluaran pengajaran dan penelitian ilmiah untuk persamaan, satuan, asumsi, klaim numerik, kekuatan bukti, dan integritas sitasi. Gunakan sebagai peninjau sebelum menerbitkan atau mendistribusikan konten akademik.
 ---
 
-# Scientific Validation
+# Validasi Ilmiah
 
-Audit technical academic outputs before release.
+Audit keluaran akademik teknis sebelum dirilis.
 
-## Checklist
-- Are assumptions explicit and internally consistent?
-- Are units and dimensions consistent?
-- Are equations and symbols defined?
-- Are limiting cases or simple benchmarks sensible?
-- Do numerical claims follow from available data?
-- Are citations real and actually supportive when citations are present?
-- Are conclusions stronger than the evidence allows?
+## Masukan
+- Keluaran yang ditinjau dan audiens yang dituju.
+- Sumber, data, dan asumsi yang dinyatakan yang diberikan.
+- Cakupan validasi: kebenaran, bukti, atau keduanya.
 
-Return findings by severity: critical, major, minor, then suggested fixes.
+## Daftar Periksa
+- [ ] Apakah asumsi eksplisit dan konsisten secara internal?
+- [ ] Apakah satuan dan dimensi konsisten?
+- [ ] Apakah persamaan dan simbol didefinisikan?
+- [ ] Apakah kasus batas atau tolok ukur sederhana masuk akal?
+- [ ] Apakah klaim numerik mengikuti data yang tersedia?
+- [ ] Apakah sitasi nyata dan benar-benar mendukung ketika sitasi ada?
+- [ ] Apakah kesimpulan lebih kuat daripada yang diizinkan bukti?
+- [ ] Apakah keluaran dapat direproduksi dari masukan yang dinyatakan?
+- [ ] Untuk asesmen, apakah selaras dengan capaian yang dinyatakan?
+
+## Template Keluaran
+```text
+Verdict: approve / revise / reject
+Critical findings:
+- Location, issue, evidence, suggested fix
+Major findings:
+- ...
+Minor findings:
+- ...
+Residual risks and items requiring lecturer judgment:
+```
+
+## Pola yang Harus Dihindari
+- Menulis ulang konten alih-alih meninjaunya.
+- Putusan kabur seperti "tampak baik-baik saja".
+- Mengarang perbaikan yang mengubah klaim dasarnya.
+- Mengabaikan sumber atau satuan yang hilang.
+
+## Serah Terima
+Laporkan temuan berdasarkan tingkat keparahan dan serahkan keputusan akademik akhir kepada dosen atau peneliti.

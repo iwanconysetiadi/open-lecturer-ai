@@ -1,26 +1,26 @@
-﻿# Example output: Temporal Coherence
+﻿# Contoh keluaran: Koherensi Temporal
 
-**Illustrative summary of a short teaching source.** This is a pedagogical example, not a substitute for a cited course text. The relationship between bandwidth and coherence time depends on the spectral shape and definition used.
+**Ringkasan ilustratif dari sumber pengajaran singkat.** Ini adalah contoh pedagogis, bukan pengganti teks mata kuliah yang disitasi. Hubungan antara bandwidth dan waktu koherensi bergantung pada bentuk spektral dan definisi yang digunakan.
 
-## Main idea
+## Gagasan utama
 
-Temporal coherence describes how predictably the phase of a field remains related to itself at a later time. A finite coherence time limits the delay over which stable interference is observed.
+Koherensi temporal menggambarkan seberapa dapat diprediksi fase suatu medan tetap berhubungan dengan dirinya sendiri pada waktu yang lebih kemudian. Waktu koherensi yang terbatas membatasi tunda (delay) selama interferensi stabil dapat diamati.
 
-## Key relationships
+## Hubungan kunci
 
-- The coherence time `tau_c` is a characteristic time scale, not a universal sharp cutoff.
-- In a simple propagation picture, coherence length is approximately `L_c = v_g tau_c`, where `v_g` is group velocity in the medium. In vacuum, this is often written using `c`.
-- For many common spectral models, broader frequency bandwidth corresponds to shorter coherence time. The proportionality factor depends on the spectrum and on how bandwidth and coherence time are defined.
+- Waktu koherensi `tau_c` adalah skala waktu karakteristik, bukan batas tegas yang universal.
+- Dalam gambaran perambatan sederhana, panjang koherensi kira-kira `L_c = v_g tau_c`, di mana `v_g` adalah kecepatan grup dalam medium. Dalam vakum, ini sering ditulis menggunakan `c`.
+- Untuk banyak model spektral umum, bandwidth frekuensi yang lebih lebar berkaitan dengan waktu koherensi yang lebih pendek. Faktor proporsionalitasnya bergantung pada spektrum dan pada bagaimana bandwidth serta waktu koherensi didefinisikan.
 
-## Common misconception
+## Miskonsepsi umum
 
-Coherence length is not always simply `c tau_c`: the propagation medium and definition of the measured coherence scale matter.
+Panjang koherensi tidak selalu sekadar `c tau_c`: medium perambatan dan definisi skala koherensi yang diukur turut berperan.
 
-## Check yourself
+## Uji diri Anda
 
-1. Why does a broader spectrum generally reduce the time over which phase correlation persists?
-2. What speed should be used to convert a coherence time to a propagation length in a dispersive medium?
+1. Mengapa spektrum yang lebih lebar umumnya mengurangi waktu selama korelasi fase bertahan?
+2. Kecepatan apa yang harus digunakan untuk mengonversi waktu koherensi menjadi panjang perambatan dalam medium dispersif?
 
-## Lecturer review
+## Tinjauan dosen
 
-Check the convention for spectral width, the model-specific time-bandwidth relation, and the treatment of group velocity in the assigned source.
+Periksa konvensi lebar spektral, relasi waktu-bandwidth yang spesifik model, dan penanganan kecepatan grup dalam sumber yang ditugaskan.

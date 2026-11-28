@@ -1,24 +1,24 @@
-# Review Literature
+# Tinjauan Literatur
 
-## Goal
-Synthesize supplied papers around a research question using an evidence matrix and explicit gap logic.
+## Tujuan
+Sintesis artikel yang disediakan seputar pertanyaan penelitian menggunakan matriks bukti dan logika kesenjangan (gap) yang eksplisit.
 
-Open this project in OpenCode Desktop, start a session, provide the research question and permitted full-text papers or verified references, then enter the command below. The example output is explicitly fictional and is only a format demonstration.
+Buka proyek ini di OpenCode Desktop, mulai sesi, berikan pertanyaan penelitian dan artikel teks lengkap yang diizinkan atau referensi terverifikasi, lalu masukkan perintah di bawah ini. Contoh keluaran bersifat fiktif secara eksplisit dan hanya demonstrasi format.
 
-## Try it
+## Coba
 
 ```text
 /review-literature
 Question: How are fiber-optic sensors used for structural monitoring?
 ```
 
-## Workflow
-1. Summarize each paper with `paper-summary`.
-2. Build an evidence matrix.
-3. Use `literature-review` to cluster findings and limitations.
-4. Validate that the gap is evidence-based.
+## Alur kerja
+1. Ringkas setiap artikel dengan `paper-summary`.
+2. Bangun matriks bukti.
+3. Gunakan `literature-review` untuk mengelompokkan temuan dan keterbatasan.
+4. Validasi bahwa kesenjangan berbasis bukti.
 
-## Expected learning
-You should be able to inspect the Skill and Agent involved, run the task in OpenCode, critique the result, and adapt the workflow for your own course.
+## Capaian pembelajaran
+Anda seharusnya mampu memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasilnya, dan mengadaptasi alur kerja untuk mata kuliah Anda sendiri.
 
-See `example-output.md` for a compact example.
+Lihat `example-output.md` untuk contoh ringkas.

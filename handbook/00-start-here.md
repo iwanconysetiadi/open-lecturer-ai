@@ -1,7 +1,9 @@
-# Start Here
+# Mulai di Sini
 
-Open Lecturer AI teaches AI workflows through lecturer tasks. The primary tutorial path assumes OpenCode Desktop on Windows: open this repository as a project, connect an available model provider, start a session, then use a slash command or a normal prompt. See [Choosing a Model Provider](03-models-and-providers.md) before sharing source material, and follow institutional rules for confidential data.
+Open Lecturer AI mengajarkan alur kerja AI melalui tugas-tugas dosen. Jalur tutorial utama mengasumsikan OpenCode Desktop di Windows: buka repositori ini sebagai proyek, hubungkan penyedia model yang tersedia, mulai sesi, lalu gunakan Command garis miring (slash command) atau prompt biasa. Lihat [Memilih Penyedia Model](03-models-and-providers.md) sebelum membagikan materi sumber, dan ikuti aturan institusi untuk data rahasia.
 
-You can work at different levels: (1) use a ready-made command in ordinary language, (2) ask for a specific Skill and guide its steps, (3) adapt a Skill, Agent, or Command, or (4) contribute and validate a complete workflow. Start with a ready-made command; learn the underlying components as you want more control.
+Untuk instalasi, penyiapan akun, menghubungkan model, dan menjalankan pertama kali dengan model gratis, lihat [Memulai dengan OpenCode](../tutorials/100-getting-started/README.md).
 
-Each tutorial follows: **problem -> output contract -> Skill -> Agent -> run -> validation -> adaptation**. The examples are teaching references; review the model's actual output against course sources and local academic policy.
+Anda dapat bekerja pada berbagai tingkat: (1) gunakan Command siap pakai dalam bahasa biasa, (2) minta Skill tertentu dan pandu langkah-langkahnya, (3) sesuaikan Skill, Agent, atau Command, atau (4) berkontribusi dan memvalidasi alur kerja lengkap. Mulailah dengan Command siap pakai; pelajari komponen dasarnya saat Anda menginginkan kontrol lebih besar.
+
+Setiap tutorial mengikuti: **masalah -> kontrak keluaran -> Skill -> Agent -> menjalankan -> validasi -> adaptasi**. Contoh-contoh tersebut adalah rujukan pengajaran; tinjau keluaran aktual model terhadap sumber mata kuliah dan kebijakan akademik lokal.

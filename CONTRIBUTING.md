@@ -1,3 +1,3 @@
-# Contributing
+# Berkontribusi
 
-Contributions are welcome: new Skills, Agents, tutorials, examples, datasets, validation checks, and translations. Keep examples reproducible and avoid uploading copyrighted teaching material without permission. Run `python tests/validate_project.py` before opening a pull request.
+Kontribusi sangat diterima: Skill, Agent, tutorial, contoh, dataset, pemeriksaan validasi, dan terjemahan baru. Jaga contoh tetap reprodusibel dan hindari mengunggah materi pengajaran berhak cipta tanpa izin. Jalankan `python tests/validate_project.py` sebelum membuka pull request.

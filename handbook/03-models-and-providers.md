@@ -1,23 +1,23 @@
-# Choosing a Model Provider
+# Memilih Penyedia Model
 
-Open Lecturer AI provides the academic workflow; OpenCode lets you connect that workflow to a model/provider you can access. Depending on current availability, users may select Claude models through Anthropic, OpenAI/GPT models, ChatGPT plan sign-in where supported, Gemini models through Google, or other providers. OpenCode's current provider guide describes ChatGPT Plus or Pro sign-in for OpenAI, with usage counted against the plan; this is a different access route from an OpenAI API key. Exact model names, access requirements, and availability can change, so select from the provider/model list shown in OpenCode Desktop and consult the official [providers guide](https://opencode.ai/docs/providers/) when setting up a connection.
+Open Lecturer AI menyediakan alur kerja akademik; OpenCode memungkinkan Anda menghubungkan alur kerja tersebut ke model/penyedia yang dapat Anda akses. Bergantung pada ketersediaan saat ini, pengguna dapat memilih model Claude melalui Anthropic, model OpenAI/GPT, login paket ChatGPT bila didukung, model Gemini melalui Google, atau penyedia lain. Panduan penyedia OpenCode saat ini menjelaskan login ChatGPT Plus atau Pro untuk OpenAI, dengan penggunaan dihitung terhadap paket; ini adalah jalur akses yang berbeda dari API key OpenAI. Nama model, persyaratan akses, dan ketersediaan yang tepat dapat berubah, jadi pilih dari daftar penyedia/model yang ditampilkan di OpenCode Desktop dan konsultasikan [panduan penyedia](https://opencode.ai/docs/providers/) resmi saat menyiapkan koneksi.
 
-## Match the choice to the task
+## Sesuaikan pilihan dengan tugas
 
-There is no single best model for every lecturer task. Consider:
+Tidak ada satu model terbaik untuk setiap tugas dosen. Pertimbangkan:
 
-- **Task fit:** Does it handle the needed language, long source documents, equations, code, or structured output?
-- **Source handling:** Can you provide the material and inspect whether claims are grounded in it?
-- **Cost and access:** Is the model available through an institutional account, paid plan, or API key, and what usage limits apply?
-- **Data governance:** Where are prompts processed and retained? Follow institutional policy, especially for student records, unpublished research, and restricted documents.
-- **Reproducibility:** Record provider and model identifier when available, along with date, source materials, and workflow. A provider may update a model behind a name, so exact repeatability is not guaranteed.
+- **Kesesuaian tugas:** Apakah model menangani bahasa yang dibutuhkan, dokumen sumber yang panjang, persamaan, kode, atau keluaran terstruktur?
+- **Penanganan sumber:** Dapatkah Anda menyediakan materi dan memeriksa apakah klaim berpijak pada materi tersebut?
+- **Biaya dan akses:** Apakah model tersedia melalui akun institusi, paket berbayar, atau API key, dan batas penggunaan apa yang berlaku?
+- **Tata kelola data:** Di mana prompt diproses dan disimpan? Ikuti kebijakan institusi, terutama untuk catatan mahasiswa, penelitian yang belum dipublikasikan, dan dokumen terbatas.
+- **Reproduksibilitas:** Catat penyedia dan pengenal model bila tersedia, bersama tanggal, materi sumber, dan alur kerja. Penyedia dapat memperbarui model di balik sebuah nama, sehingga pengulangan persis tidak dijamin.
 
-## A practical selection process
+## Proses pemilihan yang praktis
 
-1. Connect a provider in OpenCode Desktop using its current setup flow.
-2. Choose an available model in the app's model selector; use the listed identifier instead of guessing it.
-3. Try the same low-risk task with a representative source and compare source fidelity, reasoning, formatting, and latency.
-4. Keep the workflow and review checklist fixed while comparing models so the comparison is meaningful.
-5. Use the model that meets the task's requirements and institutional data rules; keep lecturer review in the loop.
+1. Hubungkan penyedia di OpenCode Desktop menggunakan alur penyiapan yang berlaku saat ini.
+2. Pilih model yang tersedia di pemilih model aplikasi; gunakan pengenal yang tercantum, jangan menebaknya.
+3. Coba tugas berisiko rendah yang sama dengan sumber yang representatif dan bandingkan kesetiaan terhadap sumber, penalaran, pemformatan, dan latensi.
+4. Jaga alur kerja dan daftar periksa tinjauan tetap sama saat membandingkan model agar perbandingannya bermakna.
+5. Gunakan model yang memenuhi persyaratan tugas dan aturan data institusi; tetap sertakan tinjauan dosen dalam proses.
 
-The model is one part of the workflow. Skills define the academic process and validation expectations; changing models does not remove the need to verify sources, calculations, assessment alignment, or final decisions.
+Model hanyalah salah satu bagian dari alur kerja. Skill mendefinisikan proses akademik dan ekspektasi validasi; mengganti model tidak menghilangkan kebutuhan untuk memverifikasi sumber, perhitungan, keselarasan asesmen, atau keputusan akhir.

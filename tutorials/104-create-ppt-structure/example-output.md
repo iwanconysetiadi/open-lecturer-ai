@@ -1,23 +1,23 @@
-﻿# Example output: Electromagnetic Wave Propagation
+﻿# Contoh keluaran: Perambatan Gelombang Elektromagnetik
 
-**Audience:** second-year engineering students. **Duration:** 100 minutes. This slide map is a structure, not a finished deck.
+**Audiens:** mahasiswa teknik tahun kedua. **Durasi:** 100 menit. Peta slide ini adalah struktur, bukan dek yang sudah jadi.
 
-| Slide | Teaching purpose | Key message | Visual or activity |
+| Slide | Tujuan pengajaran | Pesan kunci | Visual atau aktivitas |
 | ---: | --- | --- | --- |
-| 1. Why fields can travel | Open with a physical phenomenon | Changing fields can propagate energy through space | Antenna or wave propagation sketch; ask what oscillates |
-| 2. Learning objectives | Set expectations | Students will connect Maxwell's equations to wave behavior | Three measurable outcomes |
-| 3. Maxwell recap | Retrieve prerequisites | The source-free equations constrain field divergence and curl | Equation map with units and assumptions |
-| 4. From Maxwell to the wave equation | Show the derivation route | Taking curls and using the curl identities leads to a wave equation | Annotated derivation, one step at a time |
-| 5. Interpret the solution | Connect symbols to motion | The solution has a propagation direction, wavelength, and frequency | Traveling sinusoid with labeled axes |
-| 6. E, B, and propagation direction | Establish vector geometry | In a plane wave, field directions and propagation are mutually constrained | Right-handed vector diagram |
-| 7. Energy flow | Relate fields to transport | The Poynting vector describes electromagnetic energy flux | Vector illustration; distinguish direction from magnitude |
-| 8. Worked example | Apply the model | Frequency and wave speed determine wavelength | Short calculation with units and assumptions |
-| 9. Misconception check | Diagnose understanding | Field oscillation direction is not the propagation direction | Predict-and-explain question |
-| 10. Summary and exit check | Consolidate and assess | Equations, geometry, and energy flow form one model | Three takeaways plus one transfer question |
+| 1. Mengapa medan dapat merambat | Buka dengan fenomena fisik | Medan yang berubah dapat merambatkan energi melalui ruang | Sketsa antena atau perambatan gelombang; tanyakan apa yang berosilasi |
+| 2. Tujuan pembelajaran | Tetapkan ekspektasi | Mahasiswa akan menghubungkan persamaan Maxwell dengan perilaku gelombang | Tiga capaian yang terukur |
+| 3. Rekap Maxwell | Panggil kembali prasyarat | Persamaan tanpa sumber membatasi divergensi dan rotasi medan | Peta persamaan dengan satuan dan asumsi |
+| 4. Dari Maxwell ke persamaan gelombang | Tunjukkan jalur penurunan | Mengambil rotasi dan menggunakan identitas rotasi mengarah ke persamaan gelombang | Penurunan beranotasi, satu langkah demi satu langkah |
+| 5. Menafsirkan solusi | Hubungkan simbol dengan gerak | Solusi memiliki arah perambatan, panjang gelombang, dan frekuensi | Sinusoida berjalan dengan sumbu berlabel |
+| 6. E, B, dan arah perambatan | Tetapkan geometri vektor | Dalam gelombang bidang, arah medan dan perambatan saling terkait | Diagram vektor tangan kanan |
+| 7. Aliran energi | Hubungkan medan dengan transpor | Vektor Poynting menggambarkan fluks energi elektromagnetik | Ilustrasi vektor; bedakan arah dari besaran |
+| 8. Contoh yang dikerjakan | Terapkan model | Frekuensi dan kecepatan gelombang menentukan panjang gelombang | Perhitungan singkat dengan satuan dan asumsi |
+| 9. Pemeriksaan miskonsepsi | Diagnosis pemahaman | Arah osilasi medan bukanlah arah perambatan | Pertanyaan prediksi-dan-jelaskan |
+| 10. Ringkasan dan pemeriksaan akhir | Konsolidasikan dan asesmen | Persamaan, geometri, dan aliran energi membentuk satu model | Tiga poin utama plus satu pertanyaan transfer |
 
-## Lecturer review
+## Tinjauan dosen
 
-- Specify whether the derivation assumes a source-free, homogeneous, linear medium.
-- Check notation and units against the course text.
-- Add a fully worked numerical example using course-approved values.
-- Adjust pacing for the students' vector-calculus preparation.
+- Nyatakan apakah penurunan mengasumsikan medium tanpa sumber, homogen, dan linear.
+- Periksa notasi dan satuan terhadap teks mata kuliah.
+- Tambahkan contoh numerik yang dikerjakan sepenuhnya menggunakan nilai yang disetujui mata kuliah.
+- Sesuaikan tempo dengan persiapan kalkulus vektor mahasiswa.

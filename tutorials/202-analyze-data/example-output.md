@@ -1,27 +1,27 @@
-﻿# Example output: Sensor Calibration
+﻿# Contoh keluaran: Kalibrasi Sensor
 
-**Data source:** `datasets/sensor-calibration.csv`, a small synthetic teaching dataset. Values are illustrative, not real instrument measurements. Temperature is in degrees Celsius and voltage in volts.
+**Sumber data:** `datasets/sensor-calibration.csv`, dataset pengajaran sintetis berukuran kecil. Nilai bersifat ilustratif, bukan pengukuran instrumen nyata. Suhu dalam derajat Celsius dan tegangan dalam volt.
 
-## Question and assumptions
+## Pertanyaan dan asumsi
 
-Use the six supplied pairs to describe a first-order calibration over 20–70 °C. Treat temperature as the predictor and voltage as the response. This descriptive fit assumes a linear relation over the measured range; it does not establish instrument accuracy or performance outside that range.
+Gunakan enam pasangan data yang disediakan untuk menjelaskan kalibrasi orde pertama pada 20–70 °C. Perlakukan suhu sebagai prediktor dan tegangan sebagai respons. Kecocokan deskriptif ini mengasumsikan hubungan linear pada rentang terukur; ini tidak menetapkan akurasi instrumen atau kinerja di luar rentang tersebut.
 
-## Baseline fit
+## Fit baseline
 
-Ordinary least squares gives:
+Kuadrat terkecil biasa (ordinary least squares) menghasilkan:
 
 `voltage_V = 0.01994 * temperature_C + 0.01487`
 
-The slope is approximately `0.01994 V/°C`; the intercept is `0.01487 V`. The residual root-mean-square error, using residual degrees of freedom (`n - 2`), is approximately `0.00177 V`. The largest absolute residual is approximately `0.00273 V`. These describe fit to this small synthetic sample; they are not instrument uncertainty estimates.
+Kemiringan (slope) kira-kira `0.01994 V/°C`; intersepnya `0.01487 V`. Galat akar kuadrat rata-rata (root-mean-square error) residual, menggunakan derajat kebebasan residual (`n - 2`), kira-kira `0.00177 V`. Residual absolut terbesar kira-kira `0.00273 V`. Ini menjelaskan kecocokan terhadap sampel sintetis kecil ini; ini bukan estimasi ketidakpastian instrumen.
 
-## Checks before using the model
+## Pemeriksaan sebelum menggunakan model
 
-1. Plot voltage against temperature with the fitted line and label both axes with units.
-2. Plot residuals against temperature; inspect curvature, changing spread, and influential points.
-3. Repeat the fit from the CSV and preserve the calculation code and software version.
-4. Do not claim repeatability, prediction uncertainty, or calibration traceability: there are no replicate measurements, reference-standard uncertainty, or real instrument context in this dataset.
-5. Treat extrapolation beyond 20–70 °C as unsupported.
+1. Plot tegangan terhadap suhu dengan garis yang di-fit dan beri label satuan pada kedua sumbu.
+2. Plot residual terhadap suhu; periksa kelengkungan, perubahan sebaran, dan titik berpengaruh.
+3. Ulangi fit dari CSV dan simpan kode perhitungan serta versi perangkat lunak.
+4. Jangan mengklaim keterulangan, ketidakpastian prediksi, atau ketertelusuran kalibrasi: tidak ada pengukuran replikat, ketidakpastian standar referensi, atau konteks instrumen nyata dalam dataset ini.
+5. Perlakukan ekstrapolasi di luar 20–70 °C sebagai tidak didukung.
 
-## Lecturer review
+## Tinjauan dosen
 
-Run the calculation independently, verify rounding and residual convention, and replace the synthetic data with an appropriate approved dataset before presenting empirical conclusions.
+Jalankan perhitungan secara independen, verifikasi pembulatan dan konvensi residual, dan ganti data sintetis dengan dataset yang disetujui dan sesuai sebelum menyajikan kesimpulan empiris.

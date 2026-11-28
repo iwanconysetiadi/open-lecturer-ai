@@ -1,60 +1,66 @@
 # Open Lecturer AI
 
-**Open Lecturer AI is an open-source toolkit for building inspectable AI workflows for lecturers.** It provides reusable Skills, Agents, slash commands, tutorials, and validation guidance that run inside [OpenCode Desktop](https://opencode.ai/desktop). It is a project template and learning resource, not a separate standalone chat application.
+**Open Lecturer AI adalah toolkit open-source untuk membangun alur kerja AI yang dapat diperiksa untuk dosen.** Toolkit ini menyediakan Skill, Agent, slash command, tutorial, dan panduan validasi yang dapat digunakan kembali dan berjalan di dalam [OpenCode Desktop](https://opencode.ai/desktop). Ini adalah template proyek dan sumber belajar, bukan aplikasi chat mandiri yang terpisah.
 
-The repository is designed around academic work: teaching materials, assessment, research assistance, scientific computing, and validation. The AI can draft and analyze; lecturers remain responsible for checking sources, academic decisions, student privacy, grading, and publication.
+Repositori ini dirancang untuk pekerjaan akademik: materi pengajaran, asesmen, bantuan riset, komputasi ilmiah, dan validasi. AI dapat menyusun draf dan menganalisis; dosen tetap bertanggung jawab memeriksa sumber, keputusan akademik, privasi mahasiswa, penilaian, dan publikasi.
 
-## Use it in OpenCode Desktop on Windows
+## Menggunakan di OpenCode Desktop pada Windows
 
-1. Install [OpenCode Desktop for Windows](https://opencode.ai/desktop) and connect a provider in the app. Supported choices include Claude models through Anthropic, OpenAI/GPT models, ChatGPT plan sign-in where currently supported, Gemini models through Google, and other providers. Access requirements vary: for example, OpenAI API access and ChatGPT plan sign-in are distinct options. See [Choosing a Model Provider](handbook/03-models-and-providers.md) for selection guidance. The provider/model you choose can affect cost, availability, and how prompts are handled; follow your institution's data rules.
-2. Clone or download this repository, then open `D:\open-lecturer-ai` (or your chosen checkout folder) as a project in OpenCode Desktop.
-3. Start a session in the project. Try `/create-diktat`, `/create-assignment`, or `/create-ppt-structure` and provide the course context and source materials needed for the task.
-4. Review the proposed output and any changes before using or sharing them. For assignment solutions, keep instructor material separate from the student-facing brief.
+Baru mengenal OpenCode? Ikuti [tutorial Memulai](tutorials/100-getting-started/README.md) untuk instalasi, pengaturan akun, koneksi model, dan menjalankan pertama kali dengan model gratis.
 
-OpenCode Desktop supports Windows and loads project configuration and instruction files from the opened project. See the official [Desktop](https://opencode.ai/desktop) and [configuration](https://opencode.ai/docs/config/) guides for current setup details. A terminal workflow is also possible, but it is optional; the tutorials below assume Desktop.
+1. Pasang [OpenCode Desktop untuk Windows](https://opencode.ai/desktop) dan hubungkan penyedia di aplikasi. Pilihan yang didukung mencakup model Claude melalui Anthropic, model OpenAI/GPT, sign-in paket ChatGPT bila saat ini didukung, model Gemini melalui Google, dan penyedia lain. Persyaratan akses bervariasi: misalnya, akses OpenAI API dan sign-in paket ChatGPT adalah opsi yang berbeda. Lihat [Memilih Penyedia Model](handbook/03-models-and-providers.md) untuk panduan memilih. Penyedia/model yang Anda pilih dapat memengaruhi biaya, ketersediaan, dan cara prompt ditangani; ikuti aturan data institusi Anda.
+2. Clone atau unduh repositori ini, lalu buka `D:\open-lecturer-ai` (atau folder checkout pilihan Anda) sebagai proyek di OpenCode Desktop.
+3. Mulai sesi di proyek. Coba `/create-diktat`, `/create-assignment`, atau `/create-ppt-structure` dan berikan konteks mata kuliah serta materi sumber yang dibutuhkan untuk tugas tersebut.
+4. Tinjau keluaran yang diusulkan dan setiap perubahan sebelum digunakan atau dibagikan. Untuk solusi tugas, pisahkan materi pengajar dari ringkasan yang ditujukan untuk mahasiswa.
 
-## Choose a working mode
+OpenCode Desktop mendukung Windows dan memuat konfigurasi proyek serta berkas instruksi dari proyek yang dibuka. Lihat panduan resmi [Desktop](https://opencode.ai/desktop) dan [konfigurasi](https://opencode.ai/docs/config/) untuk detail pengaturan terkini. Alur kerja terminal juga dimungkinkan, tetapi bersifat opsional; tutorial di bawah ini mengasumsikan Desktop.
 
-Use the level of detail that matches your familiarity with AI tools and academic workflow design. You can move between these modes as your needs change.
+## Pilih mode kerja
 
-| Mode | How to work | Best for |
+Gunakan tingkat detail yang sesuai dengan keakraban Anda terhadap alat AI dan desain alur kerja akademik. Anda dapat berpindah antar-mode ini sesuai perubahan kebutuhan.
+
+| Mode | Cara bekerja | Paling cocok untuk |
 | --- | --- | --- |
-| **1. Use a ready-made command** | Run a command such as `/create-summary` and describe the task in ordinary language. Add audience, scope, source files, and constraints. | Getting a first useful draft with minimal setup. |
-| **2. Guide the workflow** | Ask for a specific Skill such as `@data-analysis`, inspect its steps, and tell the assistant which steps or checks matter for your course. | Lecturers who want more control without editing project files. |
-| **3. Adapt a reusable capability** | Edit a Skill, Agent, Command, or workflow in `.opencode/` and compare the resulting outputs. | Users comfortable adapting structured instructions. |
-| **4. Build and validate a project workflow** | Add a new capability, example, and tutorial; run the project validator and review the change. | Contributors and technically confident lecturers developing reusable workflows. |
+| **1. Gunakan command siap pakai** | Jalankan command seperti `/create-summary` dan jelaskan tugas dengan bahasa biasa. Tambahkan audiens, cakupan, berkas sumber, dan batasan. | Mendapatkan draf pertama yang berguna dengan pengaturan minimal. |
+| **2. Pandu alur kerja** | Minta Skill tertentu seperti `@data-analysis`, periksa langkah-langkahnya, dan beri tahu asisten langkah atau pemeriksaan mana yang penting untuk mata kuliah Anda. | Dosen yang menginginkan kontrol lebih tanpa mengedit berkas proyek. |
+| **3. Sesuaikan kemampuan yang dapat digunakan kembali** | Edit Skill, Agent, Command, atau alur kerja di `.opencode/` dan bandingkan keluarannya. | Pengguna yang nyaman menyesuaikan instruksi terstruktur. |
+| **4. Bangun dan validasi alur kerja proyek** | Tambahkan kemampuan, contoh, dan tutorial baru; jalankan validator proyek dan tinjau perubahannya. | Kontributor dan dosen yang cukup percaya diri secara teknis untuk mengembangkan alur kerja yang dapat digunakan kembali. |
 
-Start with the first mode. Move to the next when you want more control over sequence, output format, or validation. See [Start Here](handbook/00-start-here.md), [Skills and Agents](handbook/01-skills-and-agents.md), and [Choosing a Model Provider](handbook/03-models-and-providers.md).
+Mulailah dengan mode pertama. Beralih ke mode berikutnya saat Anda menginginkan kontrol lebih atas urutan, format keluaran, atau validasi. Lihat [Mulai di Sini](handbook/00-start-here.md), [Skill dan Agent](handbook/01-skills-and-agents.md), dan [Memilih Penyedia Model](handbook/03-models-and-providers.md).
 
-## What you can build
+## Yang dapat Anda bangun
 
-- Lecture notes, diktat, and handouts
-- Assignments, quizzes, and rubrics
-- PowerPoint / slide narrative structures
-- Literature reviews and paper summaries
-- Reproducible data-analysis plans
-- Scientific validation and reviewer workflows
+- Catatan kuliah, diktat, dan handout
+- Tugas, kuis, ujian, dan rubrik
+- Rencana pembelajaran semester (RPS) dengan pemetaan CPL-CPMK
+- Struktur naratif PowerPoint / slide
+- Panduan laboratorium dan struktur laporan
+- Tinjauan literatur dan ringkasan artikel
+- Rencana analisis data yang reprodusibel
+- Validasi ilmiah dan alur kerja peninjau
+- PDF siap cetak dari LaTeX (artikel, laporan, slide, ujian)
+- Skill, Agent, dan Command baru yang dihasilkan dari deskripsi tugas
 
-## Learning path
+## Jalur pembelajaran
 
-`Academic task -> Prompt -> Skill -> Agent -> Workflow -> Validation -> Lecturer review`
+`Tugas akademik -> Prompt -> Skill -> Agent -> Alur kerja -> Validasi -> Tinjauan dosen`
 
-## Repository map
+## Peta repositori
 
-- `.opencode/skills/` reusable academic capabilities
-- `.opencode/agents/` specialist teaching and research agents
-- `.opencode/commands/` convenient slash commands
-- `tutorials/` step-by-step lessons with example outputs
-- `workflows/` end-to-end recipes for lecturer tasks
-- `examples/` realistic engineering-physics examples
-- `handbook/` concepts and design guidance
-- `docs/` academic quality and reproducibility guidance
-- `tests/` lightweight project validators
+- `.opencode/skills/` kemampuan akademik yang dapat digunakan kembali
+- `.opencode/agents/` agent pengajaran dan riset spesialis
+- `.opencode/commands/` slash command yang praktis
+- `tutorials/` pelajaran langkah demi langkah dengan contoh keluaran
+- `workflows/` resep end-to-end untuk tugas dosen
+- `examples/` contoh fisika-teknik yang realistis
+- `handbook/` konsep dan panduan desain
+- `docs/` panduan mutu akademik dan reproduktibilitas
+- `tests/` validator proyek yang ringan
 
-## Reproducibility and review
+## Reproduktibilitas dan tinjauan
 
-AI output can vary with the model, provider, source material, and prompt. For work that should be reproducible, record the input boundary, workflow or Skill used, model/provider identifier when available, date, assumptions, and lecturer review. Use the [reproducibility guide](docs/reproducible-workflows.md) as a compact record template. Do not include confidential student or research data in a provider unless your institution permits it.
+Keluaran AI dapat bervariasi menurut model, penyedia, materi sumber, dan prompt. Untuk pekerjaan yang harus reprodusibel, catat batas masukan, alur kerja atau Skill yang digunakan, pengenal model/penyedia bila tersedia, tanggal, asumsi, dan tinjauan dosen. Gunakan [panduan reproduktibilitas](docs/reproducible-workflows.md) sebagai template catatan yang ringkas. Jangan menyertakan data mahasiswa atau riset yang bersifat rahasia ke penyedia kecuali institusi Anda mengizinkannya.
 
-## Contributing
+## Berkontribusi
 
-Contributions are welcome: Skills, Agents, tutorials, examples, datasets, validation checks, and translations. See [CONTRIBUTING.md](CONTRIBUTING.md). This is a starter project and is intended to be extended openly.
+Kontribusi sangat diterima: Skill, Agent, tutorial, contoh, dataset, pemeriksaan validasi, dan terjemahan. Lihat [CONTRIBUTING.md](CONTRIBUTING.md). Ini adalah proyek awal dan dimaksudkan untuk dikembangkan secara terbuka.

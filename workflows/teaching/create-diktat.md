@@ -1,7 +1,9 @@
-# Workflow: Create Diktat
+# Alur Kerja: Membuat Diktat
 
-Input: topic + audience + scope + references when available.
+Masukan: topik, audiens, cakupan, durasi, referensi bila tersedia.
 
 `learning-objectives -> lecture-notes -> scientific-validation -> lecturer review`
 
-Definition of done: coherent sequence, equations/symbols defined, at least one worked example, exercises aligned to objectives, unsupported claims flagged.
+Keluaran: tujuan, bab terurut berdasarkan ketergantungan, simbol dan satuan yang didefinisikan, contoh yang dikerjakan, latihan, temuan validasi.
+
+Definisi selesai: urutan koheren, persamaan dan simbol didefinisikan, minimal satu contoh yang dikerjakan, latihan selaras dengan tujuan, klaim yang tidak didukung ditandai, tinjauan dosen tercatat.

@@ -1,12 +1,12 @@
-# Reproducible AI Workflows
+# Alur Kerja AI yang Reproduksibel
 
-## Purpose
+## Tujuan
 
-Use this record when an AI-assisted teaching or research output needs to be reviewed, repeated, or handed to a colleague. It records the conditions that shaped an output; it does not guarantee that another model run will produce identical text.
+Gunakan catatan ini saat keluaran pengajaran atau penelitian berbantuan AI perlu ditinjau, diulang, atau diserahkan kepada kolega. Catatan ini mendokumentasikan kondisi yang membentuk suatu keluaran; ini tidak menjamin bahwa menjalankan model lain akan menghasilkan teks yang identik.
 
-## Workflow record
+## Catatan alur kerja
 
-Copy and complete the relevant fields alongside the academic output:
+Salin dan lengkapi bidang yang relevan bersama keluaran akademik:
 
 ```text
 Task and intended audience:
@@ -22,13 +22,13 @@ Lecturer/researcher changes and approval:
 Known limitations or unresolved questions:
 ```
 
-Do not copy confidential student data, credentials, or restricted research materials into this record. Follow institutional policy for external model providers and data retention.
+Jangan menyalin data mahasiswa yang rahasia, kredensial, atau materi penelitian terbatas ke dalam catatan ini. Ikuti kebijakan institusi untuk penyedia model eksternal dan penyimpanan data.
 
-## Practical checks
+## Pemeriksaan praktis
 
-- Keep original data and source files separate from generated summaries and derived outputs.
-- Preserve units, sampling context, inclusion criteria, and transformations for quantitative work.
-- Link claims to supplied or retrieved sources; mark generated explanation and interpretation clearly.
-- Record code, formulas, and software versions when calculations materially affect a conclusion.
-- Have the lecturer or researcher review the result before grading, distribution, or publication.
-- For a repeated run, compare evidence and calculations rather than expecting identical wording.
+- Pisahkan data asli dan berkas sumber dari ringkasan yang dihasilkan dan keluaran turunan.
+- Pertahankan satuan, konteks pengambilan sampel, kriteria inklusi, dan transformasi untuk pekerjaan kuantitatif.
+- Kaitkan klaim dengan sumber yang disediakan atau diambil; tandai penjelasan dan interpretasi yang dihasilkan secara jelas.
+- Catat kode, rumus, dan versi perangkat lunak saat perhitungan secara material memengaruhi suatu kesimpulan.
+- Mintalah dosen atau peneliti meninjau hasil sebelum penilaian, distribusi, atau publikasi.
+- Untuk menjalankan ulang, bandingkan bukti dan perhitungan alih-alih mengharapkan kata-kata yang identik.

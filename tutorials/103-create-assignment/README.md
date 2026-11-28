@@ -1,11 +1,11 @@
-# Create an Assignment
+# Membuat Tugas
 
-## Goal
-Design an authentic assignment with clear outcome alignment, student deliverables, constraints, solution approach, and rubric.
+## Tujuan
+Rancang tugas autentik dengan keselarasan capaian yang jelas, keluaran mahasiswa, batasan, pendekatan solusi, dan rubrik.
 
-Open this project in OpenCode Desktop, start a session, and enter the command below. Add course outcomes and local assessment rules when available; review the instructor guidance before sharing the brief with students.
+Buka proyek ini di OpenCode Desktop, mulai sesi, dan masukkan command di bawah. Tambahkan capaian mata kuliah dan aturan asesmen lokal bila tersedia; tinjau panduan instruktur sebelum membagikan ringkasan tugas kepada mahasiswa.
 
-## Try it
+## Coba
 
 ```text
 /create-assignment
@@ -15,13 +15,13 @@ Target: analyze and design
 Time budget: 90 minutes
 ```
 
-## Workflow
-1. Define outcomes.
-2. Use `assignment-design`.
-3. Build `assessment-rubric`.
-4. Check solvability and time budget.
+## Alur kerja
+1. Definisikan capaian.
+2. Gunakan `assignment-design`.
+3. Bangun `assessment-rubric`.
+4. Periksa keterpecahan (solvability) dan anggaran waktu.
 
-## Expected learning
-You should be able to inspect the Skill and Agent involved, run the task in OpenCode, critique the result, and adapt the workflow for your own course.
+## Pembelajaran yang diharapkan
+Anda seharusnya dapat memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasil, dan menyesuaikan alur kerja untuk mata kuliah Anda sendiri.
 
-See `example-output.md` for a compact example.
+Lihat `example-output.md` untuk contoh ringkas.

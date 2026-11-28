@@ -1,24 +1,24 @@
-# Summarize Teaching Material
+# Meringkas Materi Pengajaran
 
-## Goal
-Turn a chapter or source packet into a concise handout without losing key equations, definitions, assumptions, and conceptual relationships.
+## Tujuan
+Ubah bab atau paket sumber menjadi handout ringkas tanpa kehilangan persamaan kunci, definisi, asumsi, dan hubungan konseptual.
 
-Open this project in OpenCode Desktop, start a session, attach or reference the permitted source material, and enter the command below. State the intended audience and length in ordinary language.
+Buka proyek ini di OpenCode Desktop, mulai sesi, lampirkan atau rujuk materi sumber yang diizinkan, dan masukkan command di bawah. Nyatakan audiens dan panjang yang dituju dalam bahasa biasa.
 
-## Try it
+## Coba
 
 ```text
 /create-summary
 Summarize the supplied material for a 20-minute pre-class reading.
 ```
 
-## Workflow
-1. Inspect source boundaries.
-2. Load `material-summary`.
-3. Extract concepts, equations, and assumptions.
-4. Produce takeaways and review questions.
+## Alur kerja
+1. Periksa batas-batas sumber.
+2. Muat `material-summary`.
+3. Ekstrak konsep, persamaan, dan asumsi.
+4. Hasilkan poin utama dan pertanyaan tinjauan.
 
-## Expected learning
-You should be able to inspect the Skill and Agent involved, run the task in OpenCode, critique the result, and adapt the workflow for your own course.
+## Pembelajaran yang diharapkan
+Anda seharusnya dapat memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasil, dan menyesuaikan alur kerja untuk mata kuliah Anda sendiri.
 
-See `example-output.md` for a compact example.
+Lihat `example-output.md` untuk contoh ringkas.

@@ -1,11 +1,11 @@
-# Create a Diktat / Lecture Note
+# Membuat Diktat / Catatan Kuliah
 
-## Goal
-Build structured lecture notes from a topic while keeping outcomes, concept sequence, examples, exercises, and validation aligned.
+## Tujuan
+Susun catatan kuliah terstruktur dari suatu topik dengan menjaga keselarasan capaian pembelajaran, urutan konsep, contoh, latihan, dan validasi.
 
-Open this project in OpenCode Desktop, start a session, and enter the command below. You can provide the details in ordinary language; no terminal workflow is required.
+Buka proyek ini di OpenCode Desktop, mulai sesi, dan masukkan command di bawah. Anda dapat memberikan detail dalam bahasa biasa; tidak diperlukan alur kerja terminal.
 
-## Try it
+## Coba
 
 ```text
 /create-diktat
@@ -14,12 +14,12 @@ Audience: second-year Engineering Physics
 Duration: 2 x 50 minutes
 ```
 
-## Workflow
-1. `learning-objectives` defines measurable targets.
-2. `lecture-notes` builds the chapter structure and content.
-3. `scientific-validation` audits equations, assumptions, and claims.
+## Alur kerja
+1. `learning-objectives` mendefinisikan target yang terukur.
+2. `lecture-notes` membangun struktur dan isi bab.
+3. `scientific-validation` mengaudit persamaan, asumsi, dan klaim.
 
-## Expected learning
-You should be able to inspect the Skill and Agent involved, run the task in OpenCode, critique the result, and adapt the workflow for your own course.
+## Pembelajaran yang diharapkan
+Anda seharusnya dapat memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasil, dan menyesuaikan alur kerja untuk mata kuliah Anda sendiri.
 
-See `example-output.md` for a compact example.
+Lihat `example-output.md` untuk contoh ringkas.

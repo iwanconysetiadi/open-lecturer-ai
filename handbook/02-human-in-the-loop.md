@@ -1,3 +1,3 @@
-# Human in the Loop
+# Manusia dalam Proses
 
-AI can draft, transform, compare, calculate, and critique. The lecturer remains responsible for course alignment, grading policy, student privacy, scientific truth, and publication. Open Lecturer AI therefore treats validation and lecturer review as part of the workflow, not an optional afterthought.
+AI dapat menyusun draf, mengubah, membandingkan, menghitung, dan mengkritik. Dosen tetap bertanggung jawab atas keselarasan mata kuliah, kebijakan penilaian, privasi mahasiswa, kebenaran ilmiah, dan publikasi. Karena itu, Open Lecturer AI memperlakukan validasi dan tinjauan dosen sebagai bagian dari alur kerja, bukan tambahan opsional.

@@ -1,9 +1,9 @@
-# Academic Quality Rules
+# Aturan Mutu Akademik
 
-- Trace claims to provided sources when the task is source-based.
-- Flag uncertain claims.
-- Do not fabricate references.
-- Use SI units by default for scientific examples unless another convention is stated.
-- For assessment, check alignment to intended learning outcomes and cognitive level.
-- For teaching material, include prerequisite assumptions and likely misconceptions when useful.
-- For research analysis, distinguish observation, calculation, interpretation, and speculation.
+- Lacak klaim ke sumber yang disediakan saat tugas berbasis sumber.
+- Tandai klaim yang tidak pasti.
+- Jangan mengarang referensi.
+- Gunakan satuan SI secara default untuk contoh ilmiah kecuali dinyatakan konvensi lain.
+- Untuk asesmen, periksa keselarasan dengan capaian pembelajaran yang dituju dan tingkat kognitif.
+- Untuk materi pengajaran, sertakan asumsi prasyarat dan kesalahpahaman yang mungkin muncul bila berguna.
+- Untuk analisis penelitian, bedakan observasi, perhitungan, interpretasi, dan spekulasi.

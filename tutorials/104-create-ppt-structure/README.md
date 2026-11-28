@@ -1,11 +1,11 @@
-# Create a PPT Structure
+# Membuat Struktur PPT
 
-## Goal
-Design a pedagogical slide narrative before making visual slides.
+## Tujuan
+Rancang narasi slide pedagogis sebelum membuat slide visual.
 
-Open this project in OpenCode Desktop, start a session, and enter the command below. Include the course outcomes, audience, and available class time to guide the structure.
+Buka proyek ini di OpenCode Desktop, mulai sesi, dan masukkan command di bawah. Sertakan capaian mata kuliah, audiens, dan waktu kelas yang tersedia untuk memandu struktur.
 
-## Try it
+## Coba
 
 ```text
 /create-ppt-structure
@@ -14,13 +14,13 @@ Audience: second-year engineering students
 Duration: 100 minutes
 ```
 
-## Workflow
-1. Define learning objectives.
-2. Use `ppt-structure`.
-3. Allocate one instructional purpose per slide.
-4. Add concept checks and visual opportunities.
+## Alur kerja
+1. Definisikan tujuan pembelajaran.
+2. Gunakan `ppt-structure`.
+3. Alokasikan satu tujuan instruksional per slide.
+4. Tambahkan pemeriksaan konsep dan peluang visual.
 
-## Expected learning
-You should be able to inspect the Skill and Agent involved, run the task in OpenCode, critique the result, and adapt the workflow for your own course.
+## Pembelajaran yang diharapkan
+Anda seharusnya dapat memeriksa Skill dan Agent yang terlibat, menjalankan tugas di OpenCode, mengkritik hasil, dan menyesuaikan alur kerja untuk mata kuliah Anda sendiri.
 
-See `example-output.md` for a compact example.
+Lihat `example-output.md` untuk contoh ringkas.

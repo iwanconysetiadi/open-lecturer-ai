@@ -1,10 +1,10 @@
 # Roadmap
 
 ## v0.1
-Teaching workflows, research workflows, 10 core Skills, 6 agents, runnable project validation.
+Alur kerja pengajaran, alur kerja riset, 10 Skill inti, 6 agent, validasi proyek yang dapat dijalankan.
 
 ## v0.2
-RAG tutorial, local-model examples, more datasets, benchmark suite, and a compact workflow-provenance format. Document how users can record input boundaries, workflow/model identifiers, assumptions, validation, and lecturer review.
+Tutorial RAG, contoh model lokal, lebih banyak dataset, rangkaian benchmark, dan format provenans alur kerja yang ringkas. Dokumentasikan bagaimana pengguna dapat mencatat batas masukan, pengenal alur kerja/model, asumsi, validasi, dan tinjauan dosen.
 
 ## v0.3
-Course digital twin, stronger research provenance, multi-agent review patterns, community templates, and broader automated checks for references between project components and tutorial completeness.
+Digital twin mata kuliah, provenans riset yang lebih kuat, pola tinjauan multi-agent, template komunitas, dan pemeriksaan otomatis yang lebih luas untuk referensi antar-komponen proyek serta kelengkapan tutorial.

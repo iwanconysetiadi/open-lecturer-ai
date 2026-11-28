@@ -1,45 +1,45 @@
-﻿# Example output: Wave Interference
+﻿# Contoh keluaran: Interferensi Gelombang
 
-**Illustrative teaching draft.** Check equations, conventions, and level against the course sources before use.
+**Draf pengajaran ilustratif.** Periksa persamaan, konvensi, dan level terhadap sumber mata kuliah sebelum digunakan.
 
-## Audience and scope
+## Audiens dan cakupan
 
-Second-year engineering physics; two 50-minute meetings. Assumes familiarity with sinusoidal waves, phase, and basic algebra. The worked example below uses ideal monochromatic waves in the same medium.
+Fisika teknik tahun kedua; dua pertemuan 50 menit. Mengasumsikan keakraban dengan gelombang sinusoidal, fase, dan aljabar dasar. Contoh yang dikerjakan di bawah menggunakan gelombang monokromatik ideal dalam medium yang sama.
 
-## Learning outcomes
+## Capaian pembelajaran
 
-By the end, students should be able to:
+Pada akhirnya, mahasiswa seharusnya mampu:
 
-1. Derive the resultant intensity for two coherent waves from superposition.
-2. Relate phase difference to constructive and destructive interference.
-3. Apply the phase condition to a thin-film situation after stating the reflection-phase assumptions.
+1. Menurunkan intensitas resultan untuk dua gelombang koheren dari superposisi.
+2. Menghubungkan beda fase dengan interferensi konstruktif dan destruktif.
+3. Menerapkan syarat fase pada situasi lapisan tipis setelah menyatakan asumsi fase refleksi.
 
-## Concept sequence
+## Urutan konsep
 
-1. Observe alternating bright and dark regions; ask what adds at each point.
-2. Represent two waves with amplitudes and phase difference.
-3. Add the fields, then connect average intensity to squared amplitude.
-4. Identify maxima and minima from the phase term.
-5. Transfer the phase reasoning to a thin film and identify where boundary conditions matter.
+1. Amati daerah terang dan gelap yang berselang-seling; tanyakan apa yang bertambah di setiap titik.
+2. Nyatakan dua gelombang dengan amplitudo dan beda fase.
+3. Jumlahkan medan, lalu hubungkan intensitas rata-rata dengan amplitudo kuadrat.
+4. Identifikasi maksimum dan minimum dari suku fase.
+5. Pindahkan penalaran fase ke lapisan tipis dan identifikasi di mana syarat batas berperan.
 
-## Core relation
+## Relasi inti
 
-For two coherent waves of the same frequency with intensities `I1` and `I2`, phase difference `delta`, and consistent phase convention:
+Untuk dua gelombang koheren dengan frekuensi sama dengan intensitas `I1` dan `I2`, beda fase `delta`, dan konvensi fase yang konsisten:
 
 `I = I1 + I2 + 2 sqrt(I1 I2) cos(delta)`
 
-For equal intensities `I0`, this becomes `I = 2 I0 (1 + cos(delta))`. The maximum is `4 I0` when `delta = 2 m pi`; the minimum is zero when `delta = (2m+1) pi`. These ideal results assume stable phase relation and compatible polarization.
+Untuk intensitas sama `I0`, ini menjadi `I = 2 I0 (1 + cos(delta))`. Nilai maksimum adalah `4 I0` ketika `delta = 2 m pi`; nilai minimum nol ketika `delta = (2m+1) pi`. Hasil ideal ini mengasumsikan relasi fase yang stabil dan polarisasi yang sesuai.
 
-## Worked example
+## Contoh yang dikerjakan
 
-Two equal-intensity coherent beams have phase difference `delta = pi/3`. Then `I = 2 I0 (1 + 1/2) = 3 I0`. Ask students to predict the result first, then explain why the intensity is not the arithmetic sum `2 I0`.
+Dua berkas koheren dengan intensitas sama memiliki beda fase `delta = pi/3`. Maka `I = 2 I0 (1 + 1/2) = 3 I0`. Minta mahasiswa memprediksi hasilnya terlebih dahulu, lalu menjelaskan mengapa intensitasnya bukan jumlah aritmetika `2 I0`.
 
-## Check for understanding
+## Pemeriksaan pemahaman
 
-If the phase difference drifts rapidly during measurement, which term in the expression averages toward zero, and what intensity remains? Students should distinguish instantaneous field addition from time-averaged measured intensity.
+Jika beda fase berubah cepat selama pengukuran, suku mana dalam ekspresi yang rata-rata menuju nol, dan intensitas apa yang tersisa? Mahasiswa seharusnya membedakan penjumlahan medan sesaat dari intensitas terukur yang dirata-ratakan terhadap waktu.
 
-## Lecturer review
+## Tinjauan dosen
 
-- Verify the field-to-intensity derivation and the course's phase convention.
-- Add a course-approved thin-film example with refractive indices and boundary conditions.
-- Check that exercises match the intended mathematical level and available class time.
+- Verifikasi penurunan dari medan ke intensitas dan konvensi fase mata kuliah.
+- Tambahkan contoh lapisan tipis yang disetujui mata kuliah dengan indeks bias dan syarat batas.
+- Periksa bahwa latihan sesuai dengan level matematika yang dituju dan waktu kelas yang tersedia.

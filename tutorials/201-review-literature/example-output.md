@@ -1,25 +1,25 @@
-﻿# Example output: Evidence Matrix and Synthesis
+﻿# Contoh keluaran: Matriks Bukti dan Sintesis
 
-**Teaching demonstration only:** the rows below summarize two fictional, deliberately generic source notes. They are not real papers or citations and must not be used as research evidence. A real review must replace them with verified source records.
+**Hanya demonstrasi pengajaran:** baris di bawah merangkum dua catatan sumber fiktif yang sengaja dibuat generik. Ini bukan artikel atau sitasi nyata dan tidak boleh digunakan sebagai bukti penelitian. Tinjauan yang sebenarnya harus menggantinya dengan catatan sumber terverifikasi.
 
-## Evidence matrix
+## Matriks bukti
 
-| Source note | Mechanism | Measurand | Setup/sample | Reported evidence | Limitation in supplied note | Relevance |
+| Catatan sumber | Mekanisme | Besaran terukur | Setup/sampel | Bukti yang dilaporkan | Keterbatasan pada catatan yang disediakan | Relevansi |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1 (fictional note) | Fiber Bragg grating | Strain | Bonded sensor on a lab beam | Signal changes with applied load | Temperature cross-sensitivity not quantified | Structural monitoring; requires compensation plan |
-| T2 (fictional note) | Interferometric fiber sensor | Displacement | Bench-top vibration test | Phase responds to motion | Field deployment and long-term stability not described | Dynamic monitoring; deployment evidence is missing |
+| T1 (catatan fiktif) | Fiber Bragg grating | Regangan | Sensor yang direkatkan pada balok laboratorium | Sinyal berubah sesuai beban yang diberikan | Sensitivitas silang suhu tidak terkuantifikasi | Pemantauan struktur; memerlukan rencana kompensasi |
+| T2 (catatan fiktif) | Sensor serat interferometrik | Perpindahan | Uji getaran di atas meja | Fase merespons gerakan | Penerapan lapangan dan stabilitas jangka panjang tidak dijelaskan | Pemantauan dinamis; bukti penerapan belum ada |
 
-## Bounded synthesis
+## Sintesis terbatas
 
-Both fictional notes illustrate optical transduction for structural measurements, but their evidence cannot establish comparative performance. T1 describes a load test and leaves temperature effects unresolved; T2 describes a bench vibration test but does not establish field stability. The notes therefore suggest questions for a real review—environmental cross-sensitivity, calibration, deployment duration, and comparable performance metrics—not a defensible claim that either method is superior.
+Kedua catatan fiktif menggambarkan transduksi optik untuk pengukuran struktural, tetapi buktinya tidak dapat menetapkan kinerja komparatif. T1 menjelaskan uji beban dan membiarkan efek suhu belum terselesaikan; T2 menjelaskan uji getaran di atas meja tetapi tidak menetapkan stabilitas lapangan. Dengan demikian, catatan tersebut menyarankan pertanyaan untuk tinjauan nyata—sensitivitas silang lingkungan, kalibrasi, durasi penerapan, dan metrik kinerja yang sebanding—bukan klaim yang dapat dipertahankan bahwa salah satu metode lebih unggul.
 
-## Evidence gaps to resolve in a real review
+## Kesenjangan bukti yang harus diselesaikan dalam tinjauan nyata
 
-- Obtain full papers and verify bibliographic metadata.
-- Extract sample size, sensor geometry, calibration method, uncertainty, and test conditions.
-- Compare performance only where measurands and conditions are sufficiently comparable.
-- Treat an unreported result as missing information, not proof that the effect is absent.
+- Dapatkan artikel teks lengkap dan verifikasi metadata bibliografis.
+- Ekstrak ukuran sampel, geometri sensor, metode kalibrasi, ketidakpastian, dan kondisi pengujian.
+- Bandingkan kinerja hanya jika besaran terukur dan kondisinya cukup sebanding.
+- Perlakukan hasil yang tidak dilaporkan sebagai informasi yang hilang, bukan bukti bahwa efeknya tidak ada.
 
-## Lecturer/researcher review
+## Tinjauan dosen/peneliti
 
-Replace all fictional notes with papers retrieved from an appropriate scholarly source. Check every claim against the full text and preserve the actual inclusion boundary.
+Ganti semua catatan fiktif dengan artikel yang diambil dari sumber ilmiah yang sesuai. Periksa setiap klaim terhadap teks lengkap dan pertahankan batas inklusi yang sebenarnya.
