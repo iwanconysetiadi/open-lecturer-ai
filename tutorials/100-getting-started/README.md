@@ -2,6 +2,10 @@
 
 Ikuti panduan ini satu kali untuk membuka proyek dan mencoba prompt pertama. Anda tidak perlu memakai Git atau terminal.
 
+## Mengapa OpenCode?
+
+Dalam satu aplikasi, Anda dapat memilih berbagai model AI. Beberapa pilihan tersedia gratis, jadi Anda bisa mencoba tanpa langsung membayar model. Daftar dan batas model gratis dapat berubah. Periksa `/models` dan ketentuan penyedia; gratis tidak selalu berarti materi Anda boleh dikirim dengan aman.
+
 ## Yang diperlukan
 
 - Komputer dengan Windows, macOS, atau Linux.

@@ -4,6 +4,10 @@
 
 Open Lecturer AI berjalan di dalam [OpenCode Desktop](https://opencode.ai/desktop). Ini bukan aplikasi chat terpisah. Anda membuka folder proyek ini di OpenCode, lalu meminta bantuan lewat contoh prompt.
 
+## Mengapa menggunakan OpenCode?
+
+Anda bisa memilih dari berbagai model AI dalam satu aplikasi. Ada juga pilihan model gratis, sehingga dosen dapat mencoba alur kerja tanpa langsung membeli model berbayar. Pilihan gratis, batas pemakaian, dan ketersediaannya dapat berubah; lihat daftar `/models` di aplikasi. Ketentuan privasi juga berbeda antarpenyedia, jadi model gratis belum tentu cocok untuk bahan rahasia. Baca [informasi model](https://opencode.ai/docs/models) dan [daftar model Console](https://opencode.ai/docs/console/models/).
+
 ## Mulai di sini
 
 1. **Pasang OpenCode Desktop.** Unduh dari [situs OpenCode](https://opencode.ai/desktop) dan buka aplikasinya.

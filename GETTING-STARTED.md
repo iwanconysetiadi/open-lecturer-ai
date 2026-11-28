@@ -2,6 +2,10 @@
 
 Ikuti empat langkah ini untuk mencoba satu tugas. Anda tidak perlu mengikuti semua tutorial atau memakai terminal.
 
+## Mengapa OpenCode?
+
+OpenCode memberi Anda pilihan berbagai model AI dari satu aplikasi, termasuk beberapa opsi gratis. Ini memudahkan Anda mencoba sebelum memilih model berbayar. Opsi gratis dan batasnya bisa berubah, dan aturan penggunaan data berbeda antarpenyedia. Periksa daftar `/models` serta [ketentuan model](https://opencode.ai/docs/models) sebelum mengirim materi kuliah.
+
 ## 1. Pasang OpenCode Desktop
 
 Unduh aplikasi dari [situs OpenCode](https://opencode.ai/desktop) dan buka.
