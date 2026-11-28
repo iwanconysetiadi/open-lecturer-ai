@@ -25,6 +25,7 @@ Jika belum pernah memakai proyek ini, mulai dari [Memulai dengan OpenCode](100-g
 - [Meninjau literatur](201-review-literature/README.md)
 - [Menganalisis data](202-analyze-data/README.md)
 - [Memvalidasi keluaran akademik](203-validate-academic-output/README.md)
+- [Memeriksa tulisan generik dan berulang](204-review-ai-slop/README.md)
 
 ## Menyiapkan dan mengembangkan proyek
 

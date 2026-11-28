@@ -30,7 +30,7 @@ Langkah bergambar dan bantuan jika macet ada di [Tutorial Memulai](tutorials/100
 
 - **Bahan kuliah:** [diktat](tutorials/101-create-diktat/README.md), [ringkasan](tutorials/102-summarize-material/README.md), atau [struktur presentasi](tutorials/104-create-ppt-structure/README.md).
 - **Penilaian:** [tugas](tutorials/103-create-assignment/README.md), [kuis](tutorials/106-create-quiz/README.md), atau [RPS](tutorials/105-create-rps/README.md).
-- **Praktikum dan riset:** [panduan praktikum](tutorials/107-create-lab-report/README.md), [tinjauan literatur](tutorials/201-review-literature/README.md), [analisis data](tutorials/202-analyze-data/README.md), atau [pemeriksaan draf](tutorials/203-validate-academic-output/README.md).
+- **Praktikum, riset, dan penyuntingan:** [panduan praktikum](tutorials/107-create-lab-report/README.md), [tinjauan literatur](tutorials/201-review-literature/README.md), [analisis data](tutorials/202-analyze-data/README.md), [pemeriksaan draf](tutorials/203-validate-academic-output/README.md), atau [tinjauan tulisan generik dan berulang](tutorials/204-review-ai-slop/README.md).
 - **Hasil siap dibagikan:** [ekspor PDF](tutorials/301-export-latex-pdf/README.md).
 
 Anda cukup memilih satu tutorial yang sesuai kebutuhan. Tidak perlu mempelajari semua bagian proyek.
