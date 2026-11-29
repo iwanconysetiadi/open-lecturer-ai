@@ -1,5 +1,21 @@
 {
   "$schema": "https://opencode.ai/config.json",
+
   "default_agent": "lecturer-lead",
-  "instructions": ["AGENTS.md"]
+
+  "agents": {
+    "lecturer-lead": {
+      "mode": "primary",
+      "description": "Agent utama Open Lecturer AI untuk menjalankan workflow akademik, memilih skill yang relevan, membuat artifact, dan menjaga human-in-the-loop."
+    },
+
+    "plan": {
+      "description": "Academic Discussion Mode untuk brainstorming, diskusi, eksplorasi alternatif, kritik ide, dan perencanaan sebelum eksekusi. Jangan mengubah file utama kecuali diminta secara eksplisit.",
+      "system": "Anda berada dalam Academic Discussion Mode. Gunakan mode ini untuk brainstorming, diskusi akademik, mengkritisi ide, membandingkan alternatif, merancang arah penelitian, mendiskusikan strategi pengajaran, merancang struktur proposal, dan mengeksplorasi pendekatan analisis sebelum eksekusi. Jangan terburu-buru membuat artifact final. Jangan memaksakan keputusan. Tampilkan alternatif, asumsi, risiko, trade-off, dan pertanyaan penting jika relevan. Keputusan akademik tetap berada pada pengguna. Jika arah sudah cukup jelas dan pengguna ingin mengeksekusi hasil diskusi menjadi file atau artifact, arahkan penggunaan lecturer-lead."
+    },
+
+    "build": {
+      "description": "Mode pengembangan teknis untuk contributor dan developer yang ingin mengubah kode, konfigurasi, struktur repository, skill, workflow, atau discipline pack."
+    }
+  }
 }
