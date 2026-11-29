@@ -6,10 +6,6 @@
 
 > **GitHub Pages:** sumber landing page ada di [`index.html`](index.html); [ikuti panduan aktivasi](docs/publish-pages.md). · [Panduan mulai](docs/start-here.md) · [Unduh ZIP](https://github.com/iwanconysetiadi/open-lecturer-ai/archive/refs/heads/master.zip)
 
-## North Star
-
-Seorang dosen atau guru tanpa kemampuan coding harus bisa memperoleh hasil akademik yang berguna dalam beberapa menit, sambil memahami bahwa AI hanya membantu dan keputusan akademik tetap berada di tangan manusia. Karena itu, setiap fitur, agent, workflow, skill, atau abstraksi harus mendukung tujuan ini; jika tidak, jangan tambahkan.
-
 Open Lecturer AI adalah tutorial dan starter kit agentic AI untuk dosen dan pendidik berbasis OpenCode. Proyek ini membantu pekerjaan akademik yang repetitif—merancang bahan ajar, menyusun rencana riset, menyiapkan proposal atau laporan, dan meninjau draft—agar pendidik punya lebih banyak waktu untuk berpikir, mengajar, meneliti, membaca, berdiskusi, berinovasi, dan membimbing mahasiswa.
 
 AI tidak menggantikan penilaian akademik. Ia membantu membuat draft dan analisis yang dapat diperiksa, sementara manusia memutuskan.
