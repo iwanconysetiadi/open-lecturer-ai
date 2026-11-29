@@ -1,20 +1,17 @@
-__pycache__/
-.venv/
-.env
-*.pyc
-.DS_Store
+# Local project state and generated academic drafts
+PROJECT.md
+workspace/**
+!workspace/README.md
 
-*.aux
-*.log
-*.fls
-*.fdb_latexmk
-*.out
-*.synctex.gz
-*.toc
-*.lof
-*.lot
-*.bbl
-*.bcf
-*.blg
-*.run.xml
-main.pdf
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Common editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

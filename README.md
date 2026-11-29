@@ -1,47 +1,98 @@
 # Open Lecturer AI
 
-**Alat bantu terbuka untuk membuat draf bahan ajar, asesmen, dan materi riset dengan AI—lalu memeriksanya sebelum digunakan.** Dirancang untuk dosen. Anda bisa mencobanya tanpa menulis kode.
+**Human-led. AI-assisted. Open by design.**
 
-Open Lecturer AI dijalankan di aplikasi [OpenCode Desktop](https://opencode.ai/desktop). Anggap OpenCode sebagai ruang kerja, dan proyek ini sebagai kumpulan contoh serta panduan yang Anda gunakan di dalamnya.
+*Automate the repetitive. Preserve the intellectual.*
 
-## Mulai dalam beberapa langkah
+## North Star
 
-1. **Pasang OpenCode Desktop** dari [situs resminya](https://opencode.ai/desktop).
-2. **Unduh proyek ini.** Di halaman GitHub, pilih **Code → Download ZIP**, lalu ekstrak berkasnya. [Unduh ZIP langsung](https://github.com/iwanconysetiadi/open-lecturer-ai/archive/refs/heads/master.zip). Anda tidak perlu memasang Git.
-3. **Buka folder proyek** yang sudah diekstrak di OpenCode Desktop.
-4. **Pilih model.** Di kolom percakapan, ketik `/models`, lalu pilih model bertanda **Free** jika tersedia. Untuk pilihan lain, ikuti [panduan koneksi GPT, Claude, atau Gemini](tutorials/108-connect-models/README.md). Model gratis dapat memiliki kuota dan aturan privasi yang berbeda.
-5. **Ketik permintaan Anda** di kolom percakapan. Contoh, salin ini dan tempelkan bahan kuliah Anda di bagian bawah:
+Seorang dosen atau guru tanpa kemampuan coding harus bisa memperoleh hasil akademik yang berguna dalam beberapa menit, sambil memahami bahwa AI hanya membantu dan keputusan akademik tetap berada di tangan manusia. Karena itu, setiap fitur, agent, workflow, skill, atau abstraksi harus mendukung tujuan ini; jika tidak, jangan tambahkan.
 
-   ```text
-   Ringkas bahan kuliah berikut untuk mahasiswa tahun kedua dalam bahasa Indonesia.
-   Batasi ringkasan menjadi 5 poin. Pertahankan konsep dan persamaan penting.
-   Jangan menambah sumber atau fakta yang tidak ada di bahan. Tandai bagian
-   yang perlu saya periksa.
+Open Lecturer AI adalah tutorial dan starter kit agentic AI untuk dosen dan pendidik berbasis OpenCode. Proyek ini membantu pekerjaan akademik yang repetitif—merancang bahan ajar, menyusun rencana riset, menyiapkan proposal atau laporan, dan meninjau draft—agar pendidik punya lebih banyak waktu untuk berpikir, mengajar, meneliti, membaca, berdiskusi, berinovasi, dan membimbing mahasiswa.
 
-   BAHAN KULIAH:
-   [tempel bahan di sini]
-   ```
+AI tidak menggantikan penilaian akademik. Ia membantu membuat draft dan analisis yang dapat diperiksa, sementara manusia memutuskan.
 
-Jika perlu bantuan langkah demi langkah, ikuti [Tutorial Memulai](tutorials/100-getting-started/README.md).
+## Mengapa workflow, bukan hanya chat?
 
-## Pilih tugas
+Chat dapat menghasilkan teks, tetapi pekerjaan akademik juga memerlukan tujuan yang jelas, bukti yang dapat dilacak, checkpoint, revisi, dan artifact yang dapat digunakan kembali. Starter ini menyimpan keputusan dan hasil dalam file agar workflow lebih mudah diulang dan diaudit.
 
-- **Menyiapkan bahan kuliah:** [diktat](tutorials/101-create-diktat/README.md), [ringkasan](tutorials/102-summarize-material/README.md), [presentasi](tutorials/104-create-ppt-structure/README.md), atau [RPS](tutorials/105-create-rps/README.md).
-- **Menyusun penilaian:** [tugas](tutorials/103-create-assignment/README.md) atau [kuis](tutorials/106-create-quiz/README.md).
-- **Membantu praktikum dan riset:** [laporan praktikum](tutorials/107-create-lab-report/README.md), [tinjauan literatur](tutorials/201-review-literature/README.md), atau [analisis data](tutorials/202-analyze-data/README.md).
-- **Membuat dokumen PDF:** coba [satu prompt menjadi PDF LaTeX](tutorials/303-latex-thermodynamics/README.md) dan lihat [contoh PDF gas ideal](examples/latex/ideal-gas-handout/build/contoh-produksi.pdf).
+```text
+Prompt → command → skill → workflow → agent → human checkpoint → artifact
+```
 
-Pilih satu tugas yang sesuai. Anda tidak perlu mempelajari semua panduan untuk mulai.
+Tidak setiap tugas memerlukan semua tahap. Tugas sederhana cukup dijawab langsung atau memakai satu skill; tugas kompleks berjalan bertahap dengan persetujuan manusia.
 
-## Sebelum memakai hasilnya
+## Prinsip
 
-- Periksa fakta, persamaan, dan angka dengan bahan sumber.
-- Jangan masukkan data mahasiswa atau dokumen rahasia kecuali aturan institusi dan penyedia mengizinkannya.
-- Sesuaikan hasil dengan kebutuhan mata kuliah dan tinjau sendiri sebelum dibagikan atau dinilai.
+- **Human-led:** AI boleh membantu menyusun, menganalisis, menyarankan, dan mengkritik. Pendidik menyetujui, menafsirkan, menilai, menyimpulkan, dan memublikasikan.
+- **Free-first:** OpenCode gratis/open-source menjadi fondasi. Provider dan model bersifat pilihan; model lokal dapat digunakan bila sesuai. Ketersediaan layanan gratis dapat berubah.
+- **Provider-agnostic:** konfigurasi starter tidak mengunci provider maupun model.
+- **Evidence-grounded:** referensi, DOI, data, dan hasil tidak boleh dikarang.
+- **Token-efficient:** gunakan konteks minimum yang cukup, skill sesuai kebutuhan, dan simpan state penting dalam file.
 
-## Panduan lainnya
+## Quick start — tanpa coding
 
-- [Semua tutorial](tutorials/README.md)
-- [Panduan model gratis dan hemat token](tutorials/108-connect-models/README.md)
-- [Peta folder Skill](tutorials/304-skill-map/README.md) — untuk yang ingin tahu kemampuan khusus di proyek.
-- [Peta berkas proyek](PROJECT-MAP.md) dan [panduan kontributor](CONTRIBUTING.md)
+Anda tidak perlu tahu cara membuat program untuk mencoba starter ini. Kita akan memasang OpenCode, membuka folder proyek, lalu mengetik satu permintaan.
+
+1. Pasang [OpenCode](https://opencode.ai) mengikuti panduannya. Tidak perlu OpenCode Go atau akun berbayar tertentu.
+2. **Cara paling mudah:** di halaman repository GitHub, klik **Code → Download ZIP**, lalu ekstrak file ZIP. Buka folder `open-lecturer-ai` hasil ekstraksi.
+3. Buka PowerShell di Windows: tekan tombol Windows, ketik `PowerShell`, lalu pilih aplikasinya. Di Mac/Linux, buka aplikasi Terminal.
+4. Ketik `cd ` (termasuk spasi), seret folder `open-lecturer-ai` ke jendela terminal, lalu tekan Enter. `cd` berarti berpindah ke folder tersebut.
+5. Di jendela yang sama ketik `opencode`, lalu tekan Enter. Pilih model/provider yang tersedia bagi Anda; biaya dan syaratnya bergantung pada pilihan itu.
+6. Setelah layar percakapan OpenCode terbuka, ketik `/teach Topik: Interferensi Gelombang, Jenjang: S1, Durasi: 100 menit.`
+
+**Untuk pengguna lanjut:** repository dapat diambil dengan `git clone <URL-repository>`. Panduan dengan langkah dan bantuan error umum ada di [`docs/01-mulai-di-sini.md`](docs/01-mulai-di-sini.md). Demo ada di [`examples/teaching/interferensi/README.md`](examples/teaching/interferensi/README.md).
+
+## Command
+
+| Command | Kegunaan |
+| --- | --- |
+| `/teach` | Menyusun tujuan, urutan konsep, outline, aktivitas, dan asesmen ringan. |
+| `/research` | Memperjelas topik, pertanyaan, asumsi, dan rencana riset berbasis bukti. |
+| `/proposal` | Menyusun proposal bertahap dengan checkpoint sebelum metode dan draft. |
+| `/report` | Menyusun laporan dari bukti dan hasil yang benar-benar tersedia. |
+| `/review` | Memberi kritik konstruktif atas artifact akademik. |
+
+Gunakan command sebagai titik mulai; agent memilih skill yang relevan. Jangan mulai dari output besar seperti puluhan slide sebelum struktur disetujui.
+
+## Contoh
+
+```text
+/teach Topik: Interferensi Gelombang, Jenjang: S1, Durasi: 100 menit.
+```
+
+Contoh workflow dan artifact singkat tersedia di `examples/teaching/interferensi/`. File `PROJECT.md` menyimpan tujuan, asumsi, bukti, keputusan, dan tindakan berikutnya agar pekerjaan bisa dilanjutkan tanpa mengandalkan riwayat chat.
+
+## Struktur repository
+
+- `.opencode/agents/` — satu agent utama, `lecturer-lead`.
+- `.opencode/commands/` — lima pintu masuk workflow.
+- `.opencode/skills/` — tiga kemampuan yang dimuat sesuai kebutuhan.
+- `docs/` — tutorial berurutan dari free-first hingga membuat workflow.
+- `policies/` — batas kendali manusia dan klasifikasi bukti.
+- `templates/` — template state proyek.
+- `examples/` — demo akademik ringkas.
+- `workspace/` — tempat kerja pengguna, bukan sumber kebijakan.
+
+## Jalur belajar
+
+**Pakai dulu:** ikuti Quick Start dan coba `/teach`. **Pahami cara kerja:** baca tutorial command, skill, dan workflow. **Modifikasi jika perlu:** lanjut ke panduan membuat skill/workflow dan kontribusi. Anda tidak perlu mengerti struktur internal untuk mencoba.
+
+Urutan dokumentasi lengkap dimulai dari `docs/00-prinsip-free-first.md`, lalu `docs/01-mulai-di-sini.md` dan tutorial berikutnya. Bangun pemahaman dari command dan skill sebelum mempertimbangkan agent tambahan.
+
+## Roadmap
+
+- **v0.1:** starter, tutorial dasar, lima command, tiga skill, satu demo pengajaran.
+- **v0.2:** contoh assessment, RPS, slide, dan workflow literatur.
+- **v0.3:** analisis data, proposal lengkap, laporan, dan paket disiplin.
+- **v1.0:** rilis publik stabil setelah pola penggunaan dan dokumentasi ditinjau.
+
+Tahap berikutnya adalah rencana, bukan fitur yang termasuk starter ini. Lihat [`docs/09-roadmap.md`](docs/09-roadmap.md).
+
+## Kontribusi
+
+Kontribusi kecil sangat berguna: perbaikan dokumentasi, skill, workflow, contoh, paket disiplin, atau bug fix. Baca [`CONTRIBUTING.md`](CONTRIBUTING.md) dan [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+
+## Catatan akademik
+
+Starter ini membantu menyusun pekerjaan, bukan menjamin kebenaran ilmiah atau kepatuhan pada aturan institusi. Periksa sumber, data, metode, privasi, dan kebijakan akademik setempat. Manusia bertanggung jawab atas penilaian, kesimpulan, dan publikasi.
