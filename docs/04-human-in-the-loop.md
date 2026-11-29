@@ -12,6 +12,8 @@
 
 AI dapat menyarankan tujuan belajar dan asesmen formatif. Dosen memastikan keselarasan dengan capaian mata kuliah, konteks kelas, aksesibilitas, dan prasyarat. AI tidak memberi nilai final atau menentukan nasib mahasiswa.
 
+Untuk membantu memeriksa jawaban, AI hanya boleh mengusulkan skor, menunjukkan alasan, dan menandai ketidakpastian. Dosen meninjau dan menyetujui nilai akhir.
+
 ## Contoh riset
 
 AI dapat memetakan opsi metode dan membantu menyusun draft. Peneliti memeriksa bukti, memilih metode, menafsirkan hasil, memastikan etik, dan memutuskan publikasi. AI tidak boleh mengisi data yang hilang atau mengubah asumsi menjadi temuan.

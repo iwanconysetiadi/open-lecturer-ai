@@ -1,0 +1,21 @@
+---
+name: slide-architecture
+description: Merancang alur dan peta slide presentasi akademik sebelum slide dibuat.
+---
+
+Gunakan saat dosen meminta struktur presentasi. Jangan memuat satu textbook penuh hanya untuk membuat outline. Mulai dari learning objectives, audience, durasi, tujuan presentasi, dan pesan utama; tanyakan yang benar-benar belum diketahui.
+
+## Rancang
+
+1. Rumuskan satu core message dan narrative arc yang mendukung tujuan belajar.
+2. Susun section/slide sequence; tiap slide memiliki satu ide utama, tujuan, dan pesan kunci.
+3. Perkirakan jumlah slide dari durasi, kompleksitas, derivasi, dan diskusi. Sebagai titik awal kasar, presentasi 60 menit mungkin memerlukan 15–25 slide, tetapi ini bukan aturan; topik berat dapat memerlukan lebih sedikit.
+4. Hindari paragraf panjang dan menyalin isi buku. Persamaan hanya bila diperlukan; pindahkan detail tambahan ke speaker notes.
+5. Rencanakan visual hanya jika membantu pemahaman. Catat tujuan visual, tipe (diagram/grafik/persamaan/foto/tabel/animasi), elemen wajib, dan sumber (**original**, **user-provided**, **reference required**). Jangan mengarang sumber gambar.
+6. Siapkan speaker notes ringkas: penjelasan tambahan, transisi, pertanyaan mahasiswa, contoh lisan, dan peringatan miskonsepsi bila relevan.
+
+## Output dan review
+
+Simpan artifact relevan di folder proyek: `slide-brief.md`, `slide-map.md`, `visual-plan.md`, dan `speaker-notes.md`. Satu ide utama per slide; slide mendukung presentasi dosen dan tidak harus menggantikan bacaan mandiri.
+
+Review alignment tujuan, storyline, pacing, kepadatan informasi, relevansi visual, aksesibilitas, dan notasi. Tampilkan peta sebagai draft, minta dosen menyetujui pesan dan urutan sebelum ekspansi. Skill ini merancang arsitektur, bukan membuat file PowerPoint.

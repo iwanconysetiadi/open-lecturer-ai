@@ -13,4 +13,4 @@ Workflow tidak menjamin jawaban benar. Ia membuat langkah, bukti, dan keputusan 
 
 Contoh alur: topik dan batasan → tujuan belajar → konsep inti → outline 100 menit → contoh/aktivitas → review → persetujuan dosen → pengembangan materi. Checkpoint mencegah sistem mengembangkan materi panjang berdasarkan tujuan yang belum disepakati.
 
-Hasil yang berguna bukan panjangnya percakapan, tetapi artifact seperti `learning-objectives.md` atau `outline.md` yang bisa diedit dan digunakan kembali.
+Hasil yang berguna bukan panjangnya percakapan, tetapi artifact seperti `learning-objectives.md` atau `lesson-outline.md` yang bisa diedit dan digunakan kembali.

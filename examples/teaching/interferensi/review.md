@@ -3,7 +3,7 @@
 ## Strengths
 
 - Tujuan menggunakan tindakan yang dapat diamati.
-- Urutan bergerak dari pemantik dan prasyarat menuju latihan dan umpan balik.
+- Urutan konsep bergerak dari prasyarat menuju latihan dan aplikasi.
 - Alokasi waktu berjumlah 100 menit.
 - Exit ticket diposisikan sebagai umpan balik, bukan penilaian final otomatis.
 
@@ -16,14 +16,15 @@
 ## Critical issues
 
 - Dosen perlu memeriksa konsep dan konsistensi istilah dengan bahan ajar/kurikulum sebelum digunakan.
-- Tanpa capaian mata kuliah dan prasyarat yang diketahui, keselarasan kurikuler belum dapat dinilai.
+- Tanpa capaian mata kuliah dan prasyarat resmi, keselarasan kurikuler belum dapat dinilai.
+- Rumus/model contoh kuantitatif belum dicocokkan dengan sumber kuliah.
 
 ## Recommended revision
 
 1. Isi prasyarat, capaian mata kuliah, dan sumber yang dipakai di `PROJECT.md`.
-2. Minta dosen memeriksa learning objectives.
-3. Setelah disetujui, tambahkan satu contoh yang sesuai dengan level matematika kelas.
-4. Uji alokasi waktu dengan ukuran kelas dan metode mengajar yang sebenarnya.
+2. Minta dosen memeriksa tujuan dan level matematika.
+3. Verifikasi model/rumus contoh terhadap sumber yang dipilih.
+4. Uji alokasi waktu dan aktivitas dengan ukuran kelas serta metode mengajar sebenarnya.
 
 ## Evidence status
 

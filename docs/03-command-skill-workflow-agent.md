@@ -14,3 +14,7 @@ Bayangkan pekerjaan menyiapkan kuliah sebagai layanan di kantor:
 Command tidak selalu berarti workflow rumit. Untuk tugas sederhana, jawab langsung. Skill digunakan saat keahlian sempit dapat dipakai ulang. Workflow membantu pekerjaan menengah/kompleks. Agent hanya berguna bila perlu mengarahkan beberapa langkah; starter cukup dengan satu agent.
 
 Contoh: command `/teach` mengarahkan `lecturer-lead` menggunakan skill tujuan belajar, lalu menyusun outline. Dosen memeriksa dan menyetujui tujuan sebelum meminta artifact yang lebih besar. Semua komponen berupa file terbuka yang dapat dipelajari dan diubah.
+
+Untuk membuat asesmen, `/assess` menghubungkan tujuan belajar ke blueprint, soal, solusi, dan rubrik yang relevan; permintaan bank soal memakai blueprint dan metadata sederhana. Dosen memeriksa paket sebelum digunakan; nilai akhir tetap keputusan dosen.
+
+`/teach` juga dapat diarahkan ke arsitektur slide, sedangkan `/export` menyiapkan satu target format dari source yang dipilih. Markdown tetap source utama; DOCX/PDF perlu pemeriksaan visual jika konverter tersedia.
