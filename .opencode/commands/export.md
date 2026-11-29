@@ -12,14 +12,14 @@ Jika sumber belum jelas, tanyakan hanya file sumber. Jika tujuan PDF sudah jelas
 Pertahankan isi akademik, data, citation, persamaan, tabel, figur/caption, dan referensi. Jangan menulis ulang klaim ilmiah saat menata dokumen. Jika sumbernya Markdown, pertahankan file itu dan buat `.tex` sebagai source layout; jangan menggantinya.
 
 - `.tex`: source LaTeX yang dapat diedit; buat `main.tex` dan struktur tambahan hanya bila panjang/kebutuhan naskah memerlukannya.
-- Untuk buku, diktat, atau naskah panjang, gunakan template **ModernBasicBook**: https://github.com/mkeet/BookTemplates/tree/main/ModernBasicBook. Ikuti struktur kelas dan paket template; jangan menggantinya dengan layout artikel generik.
-- `.pdf`: compile dari `.tex` memakai engine yang kompatibel dengan template dan paketnya. ModernBasicBook memakai kelas dan paket LaTeX klasik; periksa petunjuk upstream dan tool yang tersedia sebelum memilih engine. Jangan memaksa XeLaTeX/LuaLaTeX jika tidak kompatibel.
+- Gunakan format contoh di `examples/export/main.tex`: `article` A4 11 pt, Bahasa Indonesia, margin sekitar 2,5 cm, halaman judul dengan ringkasan dan metadata, daftar isi, header/footer, serta struktur section. Sesuaikan bagian yang tidak relevan dan jangan mengarang metadata atau ringkasan.
+- `.pdf`: compile dari `.tex` memakai engine yang kompatibel dengan paket dokumen. Format contoh menggunakan `inputenc`, `fontenc`, dan `lmodern`, sehingga periksa ketersediaan `pdflatex` dan paket sebelum compile. Jika source atau template pengguna menentukan engine lain, ikuti kompatibilitasnya.
 - `.docx`: hanya jika diminta; bukan jalur default untuk membuat PDF.
 - `.md`: pertahankan source Markdown jika itu file sumber.
 
 Jangan memasang dependency atau mengirim dokumen ke layanan eksternal tanpa diminta. Jika engine/paket yang dibutuhkan tidak tersedia, buat atau pertahankan `.tex` bila diminta dan jelaskan langkah compile yang bisa dilakukan; jangan mengaku PDF sudah dibuat.
 
-ModernBasicBook berlisensi CC BY-NC-SA 3.0. Pertahankan atribusi dan ketentuan lisensinya jika file template digunakan atau dimodifikasi. Naskah pengguna tetap milik pengguna.
+Jika pengguna secara khusus meminta template eksternal seperti ModernBasicBook, ikuti lisensi dan atribusi template tersebut. Naskah pengguna tetap milik pengguna.
 
 Jika PDF dapat dirender, lakukan visual QA: cek overflow, persamaan, tabel, figur/caption, heading, halaman kosong, nomor halaman, bibliografi, dan keterbacaan. Compile sukses tidak menjamin layout benar. Jangan menyebut jumlah halaman sebelum memeriksa PDF hasil render.
 

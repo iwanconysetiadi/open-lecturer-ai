@@ -16,9 +16,11 @@ Pertahankan isi, heading, tabel, metadata, citation, caption/figure references, 
 - **Markdown (`.md`):** pertahankan source yang sudah diberikan pengguna; jangan menimpanya saat membuat versi LaTeX.
 - **DOCX (`.docx`):** buat hanya bila diminta, terutama saat pengguna perlu mengedit melalui pengolah kata.
 
-Untuk buku, diktat, dan naskah panjang, gunakan template [ModernBasicBook](https://github.com/mkeet/BookTemplates/tree/main/ModernBasicBook) sebagai layout awal. Pertahankan susunan book/chapter dan paket yang disediakan template; jangan menggantinya dengan kelas artikel generik. Template ini berlisensi CC BY-NC-SA 3.0. Pertahankan atribusi dan ketentuan lisensinya jika file template digunakan atau dimodifikasi. Isi naskah pengguna tetap milik pengguna.
+Gunakan gaya contoh di `examples/export/main.tex` sebagai format awal: `article` A4 11 pt, Bahasa Indonesia, margin sekitar 2,5 cm, halaman judul berisi ringkasan dan metadata, daftar isi, header/footer, dan bagian bernomor. Cocokkan dengan struktur sumber; jangan memaksakan bagian yang tidak diperlukan. Isi metadata hanya dari sumber pengguna, dan pertahankan placeholder `[INFORMASI DIPERLUKAN]` bila datanya belum ada. Untuk buku yang memang memerlukan kelas khusus, ikuti template yang diberikan pengguna.
 
-Periksa engine LaTeX dan paket yang tersedia sebelum compile. Pilih engine yang kompatibel dengan template dan dokumen; jangan mengutamakan XeLaTeX/LuaLaTeX secara otomatis bila template bergantung pada paket/font klasik. Jangan memasang dependency atau mengirim dokumen ke layanan eksternal tanpa diminta. Jika engine/paket tidak tersedia, siapkan `.tex` bila diminta dan berikan cara compile paling sederhana; jangan mengklaim PDF telah dibuat.
+Periksa engine LaTeX dan paket yang tersedia sebelum compile. Format contoh memakai `inputenc`, `fontenc`, dan `lmodern`; gunakan `pdflatex` bila tersedia dan sesuai. Jika template atau isi dokumen memerlukan engine lain, pilih yang kompatibel. Jangan memasang dependency atau mengirim dokumen ke layanan eksternal tanpa diminta. Jika engine/paket tidak tersedia, siapkan `.tex` bila diminta dan berikan cara compile paling sederhana; jangan mengklaim PDF telah dibuat.
+
+Jika pengguna meminta template eksternal seperti ModernBasicBook, ikuti lisensi dan atribusinya. Isi naskah pengguna tetap milik pengguna.
 
 ## Visual QA
 

@@ -1,39 +1,120 @@
-% Gunakan bersama file ModernBasicBook upstream, termasuk modernsimple.cls
-% dan uarial.sty. Lihat README.md di folder ini untuk instruksi penyiapan.
-\documentclass[12pt,a4paper]{modernsimple}
+\documentclass[11pt,a4paper]{article}
 
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage[indonesian]{babel}
-\usepackage{natbib}
-\usepackage{amsmath}
-\usepackage[hidelinks]{hyperref}
-\title{Catatan Kuliah: Superposisi}
-\author{Contoh draft}
-\date{}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,patterns,positioning,calc}
+\usepackage{hyperref}
+
+\geometry{margin=2.5cm, top=2.6cm, bottom=2.6cm}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue,
+  citecolor=blue,
+  pdftitle={Catatan Kuliah: Superposisi},
+  pdfsubject={Materi Ajar}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Catatan Kuliah}
+\fancyhead[R]{\small Superposisi}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1.2em}
+
+\newcommand{\E}{\mathbf{E}}
+\newcommand{\B}{\mathbf{B}}
+\newcommand{\kvec}{\mathbf{k}}
+\newcommand{\rvec}{\mathbf{r}}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
 
 \begin{document}
-\frontmatter
-\maketitle
-\tableofcontents
 
-\chapter*{Status}
-\addcontentsline{toc}{chapter}{Status}
+%======================================================================
+% HALAMAN JUDUL
+% Ganti placeholder dengan metadata yang diberikan pengguna.
+%======================================================================
+\begin{titlepage}
+\thispagestyle{empty}
+\centering
+
+\vspace*{1.5cm}
+
+{\small\scshape Materi Ajar}
+
+\vspace{1.5cm}
+
+\rule{\linewidth}{0.8pt}\\[0.8cm]
+{\LARGE\bfseries Catatan Kuliah: Superposisi}\\[0.5cm]
+{\Large [SUBJUDUL OPSIONAL]}\\[0.8cm]
+\rule{\linewidth}{0.8pt}
+
+\vspace{1.2cm}
+
+\begin{abstract}
+\noindent
+[RINGKASAN DIPERLUKAN: isi hanya jika ringkasan tersedia atau diminta.]
+\end{abstract}
+
+\vspace{0.6cm}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Mata kuliah & [INFORMASI DIPERLUKAN] \\
+Topik & Superposisi \\
+Prasyarat & [INFORMASI DIPERLUKAN] \\
+Sasaran & [INFORMASI DIPERLUKAN] \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vfill
+
+{\small [NAMA PENULIS / INSTITUSI]}
+
+\end{titlepage}
+
+%======================================================================
+\tableofcontents
+\newpage
+
+%======================================================================
+\section{Status Dokumen}
 Contoh draft untuk demonstrasi format.
 
-\mainmatter
-\chapter{Superposisi}
-\section{Gagasan utama}
-Dalam model superposisi linear, simpangan resultan pada suatu titik diperoleh dengan menjumlahkan simpangan masing-masing gelombang pada titik dan waktu yang sama.
+%======================================================================
+\section{Gagasan Utama}
+Dalam model superposisi linear, simpangan resultan pada suatu titik diperoleh
+dengan menjumlahkan simpangan masing-masing gelombang pada titik dan waktu
+yang sama.
 
-\section{Persamaan ilustratif}
+%======================================================================
+\section{Persamaan Ilustratif}
 Jika simpangan sesaat adalah $y_1$ dan $y_2$, maka:
-\[
+\begin{equation}
   y_{\mathrm{resultan}} = y_1 + y_2
-\]
-Persamaan ini adalah notasi umum untuk contoh format; batas berlakunya bergantung pada model fisika yang digunakan dalam perkuliahan.
+\end{equation}
+Persamaan ini adalah notasi umum untuk contoh format; batas berlakunya
+bergantung pada model fisika yang digunakan dalam perkuliahan.
 
-\backmatter
-\chapter*{Referensi}
-\addcontentsline{toc}{chapter}{Referensi}
+%======================================================================
+\section{Referensi}
 \textbf{[REFERENSI DIPERLUKAN: tambahkan rujukan mata kuliah yang telah diverifikasi.]}
 
 \end{document}

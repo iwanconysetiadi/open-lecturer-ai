@@ -14,9 +14,9 @@ Pertahankan isi dan referensinya. Buat source .tex lalu compile menjadi PDF dari
 Simpan kedua file final (.tex dan .pdf) di final/ dan periksa layout PDF.
 ```
 
-Untuk buku, diktat, dan naskah panjang, `/export` memakai [ModernBasicBook](https://github.com/mkeet/BookTemplates/tree/main/ModernBasicBook) sebagai layout awal. Template memakai kelas `modernsimple` dan struktur book/chapter. Gunakan engine yang kompatibel dengan paket dan font upstream; jangan mengganti kelasnya atau memaksakan XeLaTeX/LuaLaTeX tanpa memeriksa kompatibilitasnya. Engine serta paket harus tersedia; starter tidak memasang dependency. Jika compile tidak dapat dilakukan, source `.tex` tetap dapat disiapkan bila diminta, dan keterbatasan dijelaskan tanpa mengklaim PDF telah dibuat.
+Sebagai format awal, `/export` mengikuti `examples/export/main.tex`: dokumen `article` A4 11 pt berbahasa Indonesia, halaman judul dengan ringkasan dan metadata, daftar isi, header/footer, serta section bernomor. Sesuaikan dengan struktur naskah dan gunakan placeholder bila metadata belum tersedia. Template khusus dari pengguna tetap menjadi acuan bila diberikan.
 
-ModernBasicBook dilisensikan CC BY-NC-SA 3.0. Pertahankan atribusi dan ketentuan lisensinya jika file template digunakan atau dimodifikasi. Naskah pengguna tetap milik pengguna.
+Contoh memakai `inputenc`, `fontenc`, dan `lmodern`, sehingga `pdflatex` dapat digunakan bila tersedia dan kompatibel. Periksa engine dan paket sebelum compile; jangan memasang dependency tanpa diminta. Jika compile tidak dapat dilakukan, siapkan `.tex` bila diminta dan jelaskan keterbatasannya tanpa mengklaim PDF telah dibuat. Untuk template eksternal seperti ModernBasicBook, ikuti lisensi dan atribusinya.
 
 ## Pilih hasil yang diperlukan
 
