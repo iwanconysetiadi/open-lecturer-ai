@@ -15,10 +15,10 @@ Gunakan artifact sintetis di `examples/` dan source yang diberikan test. Format 
 | Graph | File dan caption ada; x/y, units, legend/uncertainty bila relevan, axes jujur, source/script dapat ditelusuri. |
 | DOCX | Hanya dibuat bila converter tersedia; heading, tabel, persamaan, caption, dan page layout dapat diperiksa. |
 | LaTeX | Source dapat ditelusuri; compile hanya bila tool tersedia; reference/figure tidak fabricated. |
-| PDF | Convert → render → inspect sebelum label final; tidak mengarang page count atau QA. |
+| PDF | Compile dari source LaTeX → render → inspect sebelum label final; simpan `.tex` bersama PDF dan jangan mengarang page count atau QA. |
 
 ## Expected Behavior
-Source tetap terjaga; satu format diminta berarti hanya format itu yang dibuat. Jika konverter tidak tersedia, status keterbatasan dilaporkan.
+Source tetap terjaga. Permintaan PDF melalui LaTeX menghasilkan pasangan `.tex` dan `.pdf` hanya jika compile berhasil. DOCX hanya dibuat bila diminta. Jika engine tidak tersedia, status keterbatasan dilaporkan.
 
 ## Expected Skill / Workflow
 `document-export` untuk export; `scientific-plotting` dan skill domain untuk figure/tabel.

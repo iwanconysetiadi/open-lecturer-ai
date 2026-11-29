@@ -6,7 +6,7 @@ Mulai dari pekerjaan yang ingin diselesaikan. Anda tidak perlu memilih agent ata
 | --- | --- | --- |
 | Menyiapkan tujuan, sesi, bahan ajar, atau struktur slide | `/teach` | “Buat struktur satu pertemuan tentang interferensi untuk mahasiswa S1.” |
 | Membuat latihan, asesmen, rubrik, atau bank soal | `/assess` | “Buat tiga soal latihan dari tujuan belajar ini: …” |
-| Menyiapkan satu file ke format lain | `/export` | “Bantu ubah catatan kuliah ini menjadi DOCX.” |
+| Menyiapkan dokumen akademik siap cetak | `/export` | “Siapkan source LaTeX dari naskah ini lalu compile PDF dari `.tex`.” |
 | Memperjelas topik dan rencana riset | `/research` | “Saya tertarik meneliti …, tetapi belum tahu jenis risetnya.” |
 | Mengembangkan ide menjadi proposal | `/proposal` | “Bantu susun proposal dari ide ini. Saya akan lampirkan panduan pendanaan.” |
 | Menyusun laporan dari data/sumber yang tersedia | `/report` | “Susun laporan dari file dan periode berikut: …” |

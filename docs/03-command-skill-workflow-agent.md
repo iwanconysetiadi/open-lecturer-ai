@@ -17,6 +17,6 @@ Contoh: command `/teach` mengarahkan `lecturer-lead` menggunakan skill tujuan be
 
 Untuk membuat asesmen, `/assess` menghubungkan tujuan belajar ke blueprint, soal, solusi, dan rubrik yang relevan; permintaan bank soal memakai blueprint dan metadata sederhana. Dosen memeriksa paket sebelum digunakan; nilai akhir tetap keputusan dosen.
 
-`/teach` juga dapat diarahkan ke arsitektur slide, sedangkan `/export` menyiapkan satu target format dari source yang dipilih. Markdown tetap source utama; DOCX/PDF perlu pemeriksaan visual jika konverter tersedia.
+`/teach` juga dapat diarahkan ke arsitektur slide. Untuk dokumen akademik siap cetak, `/export` memakai source LaTeX dan mengompilasi PDF dari `.tex`; DOCX hanya dibuat jika diminta. Markdown sumber tetap dipertahankan bila tersedia, dan PDF diperiksa secara visual bila dapat dirender.
 
 Untuk riset, proposal, laporan, dan review, command tetap memakai satu `lecturer-lead` yang memilih skill secara modular. Workflow panjang dimulai dari scope, menampilkan checkpoint manusia sebelum keputusan penting, dan menyimpan state/evidence di artifact.

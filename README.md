@@ -63,7 +63,7 @@ Permintaan natural-language adalah cara utama. Anda dapat memakai command ini se
 | --- | --- |
 | `/teach` | Merancang sesi, bahan ajar, atau arsitektur slide dengan checkpoint dosen. |
 | `/assess` | Membuat draft asesmen atau bank soal dengan blueprint, kunci, rubrik, dan review. |
-| `/export` | Menyiapkan satu artifact terpilih ke Markdown, LaTeX, DOCX, atau PDF. |
+| `/export` | Menyiapkan source LaTeX dan PDF hasil compile; DOCX hanya bila diminta. |
 | `/research` | Menyusun rencana riset dari framing hingga desain dan analisis, dengan checkpoint peneliti. |
 | `/proposal` | Menyusun proposal bertahap dari call/problem hingga work plan dan review. |
 | `/report` | Menyusun laporan dengan jejak evidence dan pemisahan hasil, temuan, interpretasi. |
@@ -100,7 +100,7 @@ Buat 5 soal konseptual tentang hukum Newton beserta rubrik singkat.
 
 Lihat demo teaching dan paket asesmen mini di `examples/assessment/interferensi/`. Kunci jawaban disimpan terpisah dari file soal.
 
-Untuk permintaan struktur presentasi, `/teach` menggunakan alur slide tersendiri. Lihat contoh ringkas di `examples/teaching/slides-interferensi/`. Permintaan bank soal dapat memakai `/assess`; contoh publiknya ada di `examples/assessment/question-bank-interferensi/`. Bahan yang akan diekspor tetap bersumber dari Markdown; lihat `examples/export/` dan tutorial ekspor.
+Untuk permintaan struktur presentasi, `/teach` menggunakan alur slide tersendiri. Lihat contoh ringkas di `examples/teaching/slides-interferensi/`. Permintaan bank soal dapat memakai `/assess`; contoh publiknya ada di `examples/assessment/question-bank-interferensi/`. Untuk dokumen akademik siap cetak, `/export` menyiapkan source LaTeX dan mengompilasi PDF dari `.tex`; lihat `examples/export/` dan tutorial ekspor.
 
 ## File hasil dan kelanjutan project
 

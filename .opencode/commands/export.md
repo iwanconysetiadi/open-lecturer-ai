@@ -1,19 +1,26 @@
 ---
-description: Siapkan artifact terpilih untuk Markdown, LaTeX, DOCX, atau PDF.
+description: Siapkan source LaTeX dan hasil PDF akademik yang dapat diperiksa.
 agent: lecturer-lead
 ---
 
-Bantu menyiapkan ekspor artifact ini: $ARGUMENTS
+Bantu menyiapkan dokumen dari artifact ini: $ARGUMENTS
 
-Gunakan skill `document-export`. Jika sumber atau format target sudah jelas, jangan tanyakan ulang. Jika belum, tanyakan hanya sumber file dan satu format yang diinginkan (`.md`, `.tex`, `.docx`, atau `.pdf`). Jangan membuat semua format sekaligus.
+Gunakan skill `document-export`. Untuk PDF akademik, gunakan alur LaTeX: siapkan `.tex`, lalu compile `.pdf` dari file tersebut. Jangan memakai Word/DOCX sebagai perantara. Simpan `.tex` agar layout tetap dapat diedit dan PDF dapat dibuat ulang. DOCX hanya dibuat jika diminta secara eksplisit.
 
-Markdown adalah source utama yang mudah diedit. Periksa struktur, heading, tabel, persamaan, figur/caption, dan referensi tanpa menulis ulang isi ilmiah. Konversi hanya jika tool yang diperlukan sudah tersedia; jangan memasang dependency atau mengirim dokumen ke layanan eksternal tanpa diminta. Jika konverter tidak tersedia, berikan langkah paling sederhana yang tersedia dan jangan mengaku file telah dibuat.
+Jika sumber belum jelas, tanyakan hanya file sumber. Jika tujuan PDF sudah jelas, jangan tanyakan format ulang. Jika target masih belum jelas, tanyakan apakah pengguna ingin source `.tex`, PDF hasil compile dari LaTeX, atau keduanya. Jangan membuat DOCX atau format lain tanpa diminta.
 
-- `.md`: pertahankan source Markdown.
-- `.tex`: siapkan source LaTeX dan file referensi hanya jika memang dibutuhkan.
-- `.docx`: target dokumen yang akan diedit pengguna non-teknis.
-- `.pdf`: buat sebagai format distribusi dari source terpilih.
+Pertahankan isi akademik, data, citation, persamaan, tabel, figur/caption, dan referensi. Jangan menulis ulang klaim ilmiah saat menata dokumen. Jika sumbernya Markdown, pertahankan file itu dan buat `.tex` sebagai source layout; jangan menggantinya.
 
-Setelah konversi, lakukan visual QA jika ada cara merender/melihat hasil: periksa overflow, persamaan, tabel, figur, heading, halaman kosong, nomor halaman, referensi, dan keterbacaan. Konversi sukses tidak menjamin layout baik. Jangan menyebut page count aktual sebelum dokumen dirender.
+- `.tex`: source LaTeX yang dapat diedit; buat `main.tex` dan struktur tambahan hanya bila panjang/kebutuhan naskah memerlukannya.
+- Untuk buku, diktat, atau naskah panjang, gunakan template **ModernBasicBook**: https://github.com/mkeet/BookTemplates/tree/main/ModernBasicBook. Ikuti struktur kelas dan paket template; jangan menggantinya dengan layout artikel generik.
+- `.pdf`: compile dari `.tex` memakai engine yang kompatibel dengan template dan paketnya. ModernBasicBook memakai kelas dan paket LaTeX klasik; periksa petunjuk upstream dan tool yang tersedia sebelum memilih engine. Jangan memaksa XeLaTeX/LuaLaTeX jika tidak kompatibel.
+- `.docx`: hanya jika diminta; bukan jalur default untuk membuat PDF.
+- `.md`: pertahankan source Markdown jika itu file sumber.
 
-Simpan hanya format yang diminta ke `workspace/<nama-project>/final/` dan pertahankan source Markdown. Tampilkan file yang dibuat, format, metode/tool yang digunakan, hal yang belum terverifikasi, dan minta manusia memeriksa artifact akhir sebelum dibagikan atau dipublikasikan.
+Jangan memasang dependency atau mengirim dokumen ke layanan eksternal tanpa diminta. Jika engine/paket yang dibutuhkan tidak tersedia, buat atau pertahankan `.tex` bila diminta dan jelaskan langkah compile yang bisa dilakukan; jangan mengaku PDF sudah dibuat.
+
+ModernBasicBook berlisensi CC BY-NC-SA 3.0. Pertahankan atribusi dan ketentuan lisensinya jika file template digunakan atau dimodifikasi. Naskah pengguna tetap milik pengguna.
+
+Jika PDF dapat dirender, lakukan visual QA: cek overflow, persamaan, tabel, figur/caption, heading, halaman kosong, nomor halaman, bibliografi, dan keterbacaan. Compile sukses tidak menjamin layout benar. Jangan menyebut jumlah halaman sebelum memeriksa PDF hasil render.
+
+Simpan file final yang diminta di `workspace/<nama-project>/final/`. Untuk permintaan PDF melalui LaTeX, simpan `.tex` sumber bersama `.pdf` hasil compile. Tampilkan file yang dibuat, engine/metode yang benar-benar digunakan, hal yang belum terverifikasi, dan minta manusia memeriksa artifact sebelum dibagikan atau dipublikasikan.

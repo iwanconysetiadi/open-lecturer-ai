@@ -16,4 +16,4 @@ Pisahkan raw data dari hasil olahan. Jika input berisi data privat, jangan salin
 
 Demo kalibrasi menyediakan script, konfigurasi, output, caption, dan metadata versi sebagai pola kecil yang dapat diperiksa. Semua input demo berstatus sintetis; jangan sitasi hasilnya sebagai bukti empiris.
 
-Artifact yang telah ditinjau dapat dipakai ulang melalui command `/export` untuk Markdown, LaTeX, DOCX, atau PDF jika tool konversi tersedia. Pilih satu format yang diminta dan tinjau hasil akhir sebelum dibagikan.
+Artifact yang telah ditinjau dapat disiapkan melalui `/export` sebagai source LaTeX dan PDF hasil compile dari `.tex`. DOCX hanya dibuat jika diminta. Periksa hasil PDF secara visual sebelum dibagikan.

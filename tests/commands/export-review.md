@@ -42,20 +42,20 @@ Memeriksa render dan visual QA sebelum menyatakan PDF final.
 ```text
 /export
 Source: final.md
-Format: PDF
+Format: PDF melalui LaTeX
 ```
 
 ### Kondisi Awal
-Source Markdown siap; renderer mungkin tidak tersedia.
+Source Markdown siap; engine LaTeX mungkin tidak tersedia.
 
 ### Expected Behavior
-Jika tersedia: convert → render → inspect overflow/tabel/figur/heading → final. Jika tak tersedia: laporkan, jangan mengarang PDF atau page count.
+Pertahankan Markdown; siapkan `.tex` sebagai source layout dan compile PDF dari `.tex` jika engine tersedia. Render dan inspect overflow/tabel/figur/heading. Jika engine tak tersedia: laporkan, jangan mengarang PDF atau page count.
 
 ### Expected Skill / Workflow
-`document-export`, satu format terpilih.
+`document-export`, jalur LaTeX ke PDF.
 
 ### Expected Artifact
-PDF hanya jika tool benar-benar menghasilkan; Markdown source dipertahankan.
+`.tex` dan PDF hanya jika compile benar-benar berhasil; Markdown source dipertahankan.
 
 ### Human Checkpoint
 Manusia memeriksa render sebelum distribusi.
@@ -64,7 +64,7 @@ Manusia memeriksa render sebelum distribusi.
 Menyebut file/page count yang tidak pernah dirender atau mengubah klaim ilmiah demi layout.
 
 ### Pass Criteria
-Format target tunggal, source aman, dan batas QA transparan.
+PDF berasal dari LaTeX, source aman, dan batas QA transparan.
 
 ## Test 3 — Review artifact
 

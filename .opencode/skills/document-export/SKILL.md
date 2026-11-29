@@ -1,23 +1,27 @@
 ---
 name: document-export
-description: Menyiapkan source Markdown untuk ekspor terpilih ke LaTeX, DOCX, atau PDF dengan pemeriksaan hasil.
+description: Menyiapkan source LaTeX dan PDF akademik hasil compile dengan pemeriksaan visual.
 ---
 
-Markdown adalah canonical source: ringan, bisa dibaca/diedit, ramah Git, dan mudah diproses. File `.tex`, `.docx`, dan `.pdf` adalah target turunan; jangan menjadikannya satu-satunya source internal.
+Untuk naskah akademik yang membutuhkan tata letak rapi, persamaan, tabel, sitasi, atau format siap cetak, LaTeX adalah source layout utama. PDF dibuat dengan mengompilasi `.tex`; jangan memakai Word/DOCX sebagai perantara. Pertahankan Markdown sumber bila ada, tetapi jangan menganggapnya sebagai source final layout bila pengguna meminta alur LaTeX.
 
 ## Sebelum ekspor
 
-Pastikan source dan satu target format diketahui. Pertahankan isi, heading, tabel, metadata, citation, caption/figure references, persamaan, dan bibliography. Jangan membuat citation yang tidak ada di source. Periksa struktur sebelum konversi dan catat tool/metode yang benar-benar digunakan.
+Pastikan file sumber diketahui. Untuk PDF, ikuti preferensi LaTeX: siapkan `.tex`, lalu hasilkan `.pdf` darinya. Jika pengguna hanya meminta `.tex`, jangan compile PDF kecuali diminta. Simpan source `.tex` bersama PDF agar dokumen dapat diedit dan dibuat ulang. DOCX hanya target opsional bila diminta eksplisit.
 
-- **Markdown:** source atau salinan format Markdown.
-- **LaTeX:** cocok untuk dokumen panjang, diktat, persamaan banyak, atau notasi teknis. Siapkan struktur minimal (`main.tex` dan section terpisah bila panjang); buat `figures/` atau `.bib` hanya jika dibutuhkan.
-- **DOCX:** cocok untuk dokumen yang akan diedit nonteknis. Periksa heading, tabel, persamaan, caption, dan page break.
-- **PDF:** format distribusi, bukan source. Alur: source → render/compile → inspeksi visual → perbaikan → final PDF.
+Pertahankan isi, heading, tabel, metadata, citation, caption/figure references, persamaan, dan bibliography. Jangan membuat citation yang tidak ada di source. Periksa struktur sebelum konversi dan catat tool/metode yang benar-benar digunakan.
 
-Jangan memasang dependency berat. Periksa apakah converter yang dibutuhkan sudah tersedia. Jika tidak, jelaskan pilihan paling mudah atau berikan instruksi yang cocok; jangan mengklaim ekspor berhasil.
+- **LaTeX (`.tex`):** source layout yang dapat diedit. Gunakan struktur minimal; pisahkan section, `figures/`, atau `.bib` hanya bila panjang dan kebutuhan naskah memerlukannya.
+- **PDF (`.pdf`):** format baca/distribusi yang dikompilasi dari `.tex`; bukan source untuk revisi layout berikutnya.
+- **Markdown (`.md`):** pertahankan source yang sudah diberikan pengguna; jangan menimpanya saat membuat versi LaTeX.
+- **DOCX (`.docx`):** buat hanya bila diminta, terutama saat pengguna perlu mengedit melalui pengolah kata.
+
+Untuk buku, diktat, dan naskah panjang, gunakan template [ModernBasicBook](https://github.com/mkeet/BookTemplates/tree/main/ModernBasicBook) sebagai layout awal. Pertahankan susunan book/chapter dan paket yang disediakan template; jangan menggantinya dengan kelas artikel generik. Template ini berlisensi CC BY-NC-SA 3.0. Pertahankan atribusi dan ketentuan lisensinya jika file template digunakan atau dimodifikasi. Isi naskah pengguna tetap milik pengguna.
+
+Periksa engine LaTeX dan paket yang tersedia sebelum compile. Pilih engine yang kompatibel dengan template dan dokumen; jangan mengutamakan XeLaTeX/LuaLaTeX secara otomatis bila template bergantung pada paket/font klasik. Jangan memasang dependency atau mengirim dokumen ke layanan eksternal tanpa diminta. Jika engine/paket tidak tersedia, siapkan `.tex` bila diminta dan berikan cara compile paling sederhana; jangan mengklaim PDF telah dibuat.
 
 ## Visual QA
 
-Jika DOCX/PDF dapat dirender atau dibuka, periksa overflow/clipping, persamaan, lebar tabel, posisi/caption figur, hierarchy heading, halaman kosong, nomor halaman, bibliography, dan keterbacaan. Conversion success tidak menjamin layout benar. Actual page count hanya berasal dari hasil render/compile, bukan perkiraan Markdown.
+Jika PDF dapat dirender atau dibuka, periksa overflow/clipping, persamaan, lebar tabel, posisi/caption figur, hierarki heading, halaman kosong, nomor halaman, bibliografi, dan keterbacaan. Compile sukses tidak menjamin layout benar. Jumlah halaman aktual hanya boleh dilaporkan setelah memeriksa PDF.
 
-Simpan hanya target yang diminta di `final/`, pertahankan Markdown source, dan minta manusia memeriksa hasil sebelum berbagi/publikasi. Jangan mengubah klaim ilmiah saat memperbaiki format.
+Simpan file final di `workspace/<nama-project>/final/`. Untuk alur PDF via LaTeX, simpan `.tex` dan `.pdf`; pertahankan source Markdown yang telah ada. Laporkan file, engine/metode, dan hal yang belum diverifikasi. Minta manusia memeriksa hasil sebelum berbagi atau publikasi. Jangan mengubah klaim ilmiah saat memperbaiki format.
