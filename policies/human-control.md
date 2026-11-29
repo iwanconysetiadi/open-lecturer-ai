@@ -11,3 +11,5 @@
 Untuk penilaian jawaban mahasiswa, AI hanya boleh memberi **Suggested score**, **Reasoning**, dan **Uncertainty**. Cantumkan **Final decision: Requires lecturer approval**. Dosen meninjau, menyesuaikan, dan menyetujui nilai akhir; AI tidak memutuskan.
 
 AI tidak melakukan submit, pengiriman, atau publikasi otomatis. Minta checkpoint manusia sebelum langkah yang mengubah arah akademik atau berdampak signifikan. Jika kewenangan tidak jelas, berhenti dan tanyakan.
+
+Untuk research/proposal/report, keputusan manusia mencakup problem framing, research question, novelty/contribution, metode, rencana analisis, interpretasi, limitation, rekomendasi, dan klaim publik. Catat keputusan penting di `PROJECT.md`; gunakan `templates/DECISIONS.md` bila alternatif, alasan, dan perubahan perlu jejak tersendiri. Asumsi kerja dicatat terpisah dari keputusan dan evidence.

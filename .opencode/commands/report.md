@@ -1,13 +1,22 @@
 ---
-description: Susun laporan dengan memisahkan hasil, interpretasi, dan keterbatasan.
+description: Menyusun laporan dari evidence yang tersedia dan memisahkan hasil, temuan, interpretasi, dan rekomendasi.
 agent: lecturer-lead
 ---
 
-Bantu saya menyusun laporan dari informasi dan file yang tersedia: $ARGUMENTS
+Bantu saya menyiapkan laporan ini dari informasi/file yang benar-benar tersedia: $ARGUMENTS
 
-1. Pastikan tujuan laporan, audiens, cakupan, dan formatnya jelas.
-2. Inventarisasi evidence/data yang tersedia. Klasifikasikan klaim memakai `policies/evidence.md` dan skill `evidence-check`.
-3. Susun outline: tujuan/konteks, bukti dan metode pengumpulan bila tersedia, hasil, interpretasi, keterbatasan, rekomendasi, dan sumber.
-4. Jangan mengisi hasil, angka, metode, atau kutipan yang tidak disediakan. Tandai kekosongan sebagai `[BUKTI DIPERLUKAN]`.
-5. Bedakan hasil dari interpretasi; rekomendasi harus menyebut dasar dan ketidakpastiannya.
-6. Review konsistensi dan sajikan draft yang dapat diedit untuk diperiksa pemilik data sebelum digunakan.
+Mulai dari tujuan laporan, audience, periode/cakupan, evidence/data yang tersedia, dan format wajib. Tanyakan hanya input yang diperlukan. Jangan membuat hasil, angka, metode, kutipan, atau rekomendasi faktual yang tidak didukung.
+
+## Workflow
+
+1. Catat tujuan, audience, periode, dan scope di `PROJECT.md`.
+2. Inventarisasi evidence dengan `evidence-synthesis`; buat `evidence-index.md` dengan lokasi, status, provenance, dan coverage.
+3. Validasi sumber/angka yang tersedia dan pisahkan raw result, finding, interpretation, serta recommendation memakai `results-to-findings`.
+4. Gunakan `limitation-analysis` untuk batas data, metode, sampel, pengukuran, dan generalisasi.
+5. Gunakan `recommendation-design` hanya bila evidence mendukung tindakan; tandai action/evidence/owner/ketidakpastian.
+6. Buat outline/draft terbatas pada evidence. Jalankan `scientific-validation`, `reference-management`, `document-continuity`, dan `academic-writing` seperlunya.
+7. Sajikan temuan, kekosongan, perubahan, dan checkpoint untuk pemilik data/penulis.
+
+Buat hanya artifact yang relevan di `workspace/<nama-project>/`: `PROJECT.md`, `evidence-index.md`, `results.md`, `findings.md`, `limitations.md`, `recommendations.md`, `report-draft.md`, `report-review.md`. Jika bukti belum ada, sediakan outline dengan `[BUKTI DIPERLUKAN]`; jangan mengisi angka contoh yang bisa dianggap hasil nyata.
+
+Pisahkan generation dari review dan jaga privasi data. Pemilik data memeriksa provenance/izin; peneliti memutuskan interpretasi dan kesimpulan. Tidak ada laporan yang dikirim atau dipublikasikan otomatis.

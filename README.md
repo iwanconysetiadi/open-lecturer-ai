@@ -50,12 +50,26 @@ Anda tidak perlu tahu cara membuat program untuk mencoba starter ini. Kita akan 
 | `/teach` | Merancang sesi, bahan ajar, atau arsitektur slide dengan checkpoint dosen. |
 | `/assess` | Membuat draft asesmen atau bank soal dengan blueprint, kunci, rubrik, dan review. |
 | `/export` | Menyiapkan satu artifact terpilih ke Markdown, LaTeX, DOCX, atau PDF. |
-| `/research` | Memperjelas topik, pertanyaan, asumsi, dan rencana riset berbasis bukti. |
-| `/proposal` | Menyusun proposal bertahap dengan checkpoint sebelum metode dan draft. |
-| `/report` | Menyusun laporan dari bukti dan hasil yang benar-benar tersedia. |
-| `/review` | Memberi kritik konstruktif atas artifact akademik. |
+| `/research` | Menyusun rencana riset dari framing hingga desain dan analisis, dengan checkpoint peneliti. |
+| `/proposal` | Menyusun proposal bertahap dari call/problem hingga work plan dan review. |
+| `/report` | Menyusun laporan dengan jejak evidence dan pemisahan hasil, temuan, interpretasi. |
+| `/review` | Meninjau proposal, metodologi, manuscript, report, interpretasi data, atau bahan ajar. |
 
 Gunakan command sebagai titik mulai; agent memilih skill yang relevan. Jangan mulai dari output besar seperti puluhan slide sebelum struktur disetujui.
+
+Panduan fase research, proposal, report, scientific validation, dan reference management ada di [`docs/18-workflow-research.md`](docs/18-workflow-research.md) sampai [`docs/24-reference-management.md`](docs/24-reference-management.md). Command lanjutan meminta input seperlunya dan menyimpan keputusan/evidence di `PROJECT.md`; pengguna tidak perlu memahami skill internal.
+
+Contoh awal penggunaan `/research`:
+
+```text
+/research
+Topik: sensor serat optik untuk pemantauan kualitas air
+Tujuan awal: bantu saya memilih pertanyaan yang bisa diteliti
+Jenis riset: belum tahu
+Data/sumber yang tersedia: belum ada
+```
+
+Sistem akan membantu memperjelas konteks dan kebutuhan bukti; Anda tidak perlu tahu istilah metode atau skill internal sebelum mulai.
 
 ## Contoh
 
@@ -82,7 +96,7 @@ Untuk permintaan struktur presentasi, `/teach` menggunakan alur slide tersendiri
 
 - `.opencode/agents/` — satu agent utama, `lecturer-lead`.
 - `.opencode/commands/` — tujuh command akademik; `/teach`, `/assess`, dan `/export` menjadi workflow utama fase ini.
-- `.opencode/skills/` — kemampuan teaching/assessment yang dipilih sesuai kebutuhan.
+- `.opencode/skills/` — kemampuan teaching, research, proposal, report, dan review yang dipilih sesuai kebutuhan.
 - `docs/` — tutorial berurutan dari free-first hingga membuat workflow.
 - `policies/` — batas kendali manusia dan klasifikasi bukti.
 - `templates/` — template state proyek.
@@ -93,16 +107,7 @@ Untuk permintaan struktur presentasi, `/teach` menggunakan alur slide tersendiri
 
 **Pakai dulu:** ikuti Quick Start dan coba `/teach`. **Pahami cara kerja:** baca tutorial command, skill, dan workflow. **Modifikasi jika perlu:** lanjut ke panduan membuat skill/workflow dan kontribusi. Anda tidak perlu mengerti struktur internal untuk mencoba.
 
-Urutan dokumentasi lengkap dimulai dari `docs/00-prinsip-free-first.md`, lalu `docs/01-mulai-di-sini.md` dan tutorial berikutnya. Panduan teaching, asesmen, slide, bank soal, serta ekspor ada di `docs/10-workflow-teaching.md` sampai `docs/17-export-docx-pdf-latex.md`. Bangun pemahaman dari command dan skill sebelum mempertimbangkan agent tambahan.
-
-## Roadmap
-
-- **v0.1:** starter dan tutorial dasar.
-- **v0.2:** workflow teaching dan assessment mencakup sesi, bahan ajar, arsitektur slide, bank soal, dan ekspor terpilih; termasuk demo Interferensi.
-- **v0.3:** belum ditetapkan; kebutuhan berikutnya perlu dipilih berdasarkan masukan pengguna.
-- **v1.0:** rilis publik stabil setelah pola penggunaan dan dokumentasi ditinjau.
-
-Tahap berikutnya adalah rencana, bukan fitur yang termasuk starter ini. Lihat [`docs/09-roadmap.md`](docs/09-roadmap.md).
+Urutan dokumentasi dimulai dari `docs/00-prinsip-free-first.md` dan `docs/01-mulai-di-sini.md`; panduan memilih command ada di `docs/09-memilih-workflow.md`. Panduan teaching, asesmen, slide, bank soal, serta ekspor ada di `docs/10-workflow-teaching.md` sampai `docs/17-export-docx-pdf-latex.md`; panduan research dan report ada di `docs/18-workflow-research.md` sampai `docs/24-reference-management.md`. Bangun pemahaman dari command dan skill sebelum mempertimbangkan agent tambahan.
 
 ## Kontribusi
 

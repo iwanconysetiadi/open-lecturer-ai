@@ -1,5 +1,6 @@
 # Local project state and generated academic drafts
 PROJECT.md
+!templates/PROJECT.md
 workspace/**
 !workspace/README.md
 

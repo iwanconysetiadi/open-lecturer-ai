@@ -12,4 +12,6 @@ Salin `templates/PROJECT.md` ke folder kerja, lalu isi:
 - **Evidence/sumber:** file, data, atau rujukan yang benar-benar tersedia.
 - **Next action:** satu langkah berikutnya.
 
+Untuk proyek research/proposal/report, template juga menyediakan pertanyaan riset, metode, evidence tersedia/hilang, risiko, keputusan pending, dan status. Gunakan `templates/DECISIONS.md` atau `templates/ASSUMPTIONS.md` hanya ketika daftar penting mulai perlu dilacak; jangan membuat ledger untuk keputusan kecil.
+
 Simpan ringkas dan perbarui saat keputusan berubah. Jangan menaruh rahasia, kredensial, atau data sensitif ke file yang akan dibagikan. `PROJECT.md` membantu hemat konteks; ia tidak menggantikan sumber primer atau review manusia.
