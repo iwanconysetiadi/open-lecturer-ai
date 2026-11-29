@@ -54,8 +54,15 @@ Anda tidak perlu tahu cara membuat program untuk mencoba starter ini. Kita akan 
 | `/proposal` | Menyusun proposal bertahap dari call/problem hingga work plan dan review. |
 | `/report` | Menyusun laporan dengan jejak evidence dan pemisahan hasil, temuan, interpretasi. |
 | `/review` | Meninjau proposal, metodologi, manuscript, report, interpretasi data, atau bahan ajar. |
+| `/analyze` | Menginspeksi, memvalidasi, lalu menganalisis data dengan checkpoint metode dan perubahan. |
+| `/plot` | Merancang grafik ilmiah, caption, dan provenance data. |
+| `/fit` | Merencanakan curve fitting beserta asumsi dan diagnostics. |
+| `/uncertainty` | Menyusun atau menghitung ketidakpastian pengukuran dari input yang tersedia. |
+| `/simulate` | Merancang atau menjalankan simulasi numerik dengan benchmark dan pemeriksaan. |
 
 Gunakan command sebagai titik mulai; agent memilih skill yang relevan. Jangan mulai dari output besar seperti puluhan slide sebelum struktur disetujui.
+
+Panduan analisis, komputasi ilmiah, grafik, curve fitting, uncertainty, dan reproducibility tersedia di [`docs/25-data-analysis.md`](docs/25-data-analysis.md) sampai [`docs/30-reproducible-analysis.md`). Coba [demo analisis kalibrasi sintetis](examples/data-analysis/calibration/README.md) dan [contoh grafik ilmiah](examples/scientific-graphs/README.md); keduanya bukan data atau hasil eksperimen.
 
 Panduan fase research, proposal, report, scientific validation, dan reference management ada di [`docs/18-workflow-research.md`](docs/18-workflow-research.md) sampai [`docs/24-reference-management.md`](docs/24-reference-management.md). Command lanjutan meminta input seperlunya dan menyimpan keputusan/evidence di `PROJECT.md`; pengguna tidak perlu memahami skill internal.
 
@@ -95,8 +102,8 @@ Untuk permintaan struktur presentasi, `/teach` menggunakan alur slide tersendiri
 ## Struktur repository
 
 - `.opencode/agents/` — satu agent utama, `lecturer-lead`.
-- `.opencode/commands/` — tujuh command akademik; `/teach`, `/assess`, dan `/export` menjadi workflow utama fase ini.
-- `.opencode/skills/` — kemampuan teaching, research, proposal, report, dan review yang dipilih sesuai kebutuhan.
+- `.opencode/commands/` — dua belas command akademik untuk teaching, assessment, research, pelaporan, review, analisis data, dan komputasi ilmiah.
+- `.opencode/skills/` — kemampuan teaching, research, proposal, report, review, analisis, dan komputasi ilmiah yang dipilih sesuai kebutuhan.
 - `docs/` — tutorial berurutan dari free-first hingga membuat workflow.
 - `policies/` — batas kendali manusia dan klasifikasi bukti.
 - `templates/` — template state proyek.
@@ -108,6 +115,8 @@ Untuk permintaan struktur presentasi, `/teach` menggunakan alur slide tersendiri
 **Pakai dulu:** ikuti Quick Start dan coba `/teach`. **Pahami cara kerja:** baca tutorial command, skill, dan workflow. **Modifikasi jika perlu:** lanjut ke panduan membuat skill/workflow dan kontribusi. Anda tidak perlu mengerti struktur internal untuk mencoba.
 
 Urutan dokumentasi dimulai dari `docs/00-prinsip-free-first.md` dan `docs/01-mulai-di-sini.md`; panduan memilih command ada di `docs/09-memilih-workflow.md`. Panduan teaching, asesmen, slide, bank soal, serta ekspor ada di `docs/10-workflow-teaching.md` sampai `docs/17-export-docx-pdf-latex.md`; panduan research dan report ada di `docs/18-workflow-research.md` sampai `docs/24-reference-management.md`. Bangun pemahaman dari command dan skill sebelum mempertimbangkan agent tambahan.
+
+Untuk analisis data dan scientific computing, lanjutkan dari `docs/25-data-analysis.md`; setiap panduan baru membahas grafik, fitting, uncertainty, dan analisis yang dapat diulang.
 
 ## Kontribusi
 

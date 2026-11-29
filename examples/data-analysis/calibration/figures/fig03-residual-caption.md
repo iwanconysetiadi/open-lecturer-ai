@@ -1,0 +1,1 @@
+**Figure 3.** Residuals of five synthetic calibration-level means from the weighted linear fit. Small level count limits diagnostic power; inspect pattern rather than treating this plot as proof of model validity.

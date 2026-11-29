@@ -1,0 +1,35 @@
+{
+  "input": "sample-data.csv",
+  "input_status": "synthetic illustration only",
+  "input_rows": 15,
+  "grouped_levels": 5,
+  "method": "weighted nonlinear least squares via scipy.optimize.curve_fit; linear function",
+  "weighting": "inverse combined standard uncertainty squared of group means",
+  "units": {
+    "x": "mg/L",
+    "y": "V"
+  },
+  "configuration": {
+    "data_status": "synthetic illustration only",
+    "x_column": "concentration_mg_L",
+    "x_unit": "mg/L",
+    "y_column": "output_voltage_V",
+    "y_unit": "V",
+    "fit_model": "linear: voltage = intercept + slope * concentration",
+    "fit_rationale": "Preselected only to demonstrate a simple calibration workflow; not selected by maximizing R-squared.",
+    "instrument_resolution_voltage_V": 0.001,
+    "type_b_distribution": "rectangular",
+    "assume_type_a_type_b_independent": true,
+    "coverage_factor_k": 2.0,
+    "random_seed": null
+  },
+  "software": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "raw_data_modified": false,
+  "random_seed": null
+}

@@ -1,0 +1,1 @@
+**Figure 4.** Synthetic illustrative time-series created only to demonstrate axis labeling and chronological plotting. Source: `examples/scientific-graphs/sample-timeseries.csv`; no trend test or scientific interpretation is performed.

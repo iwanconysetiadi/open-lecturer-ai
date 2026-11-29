@@ -1,0 +1,1 @@
+**Figure 2.** Synthetic group means with expanded uncertainty (k=2). Combined standard uncertainty is the root-sum-square of Type A standard uncertainty of the mean and rectangular Type B resolution uncertainty, assuming independence. This assumption and resolution are illustrative configuration values, not instrument specifications.

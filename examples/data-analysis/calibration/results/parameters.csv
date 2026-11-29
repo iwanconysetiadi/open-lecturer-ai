@@ -1,0 +1,3 @@
+parameter,estimate,standard_uncertainty,expanded_uncertainty_k,unit
+intercept,0.100661,0.00079699,0.00159398,V
+slope,0.0999872,0.000198849,0.000397698,V per mg/L

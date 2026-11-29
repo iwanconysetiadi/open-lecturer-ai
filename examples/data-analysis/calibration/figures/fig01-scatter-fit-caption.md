@@ -1,0 +1,1 @@
+**Figure 1.** Synthetic illustrative calibration points and preselected linear fit. Source: `sample-data.csv`; script: `analysis.py`; fit uses weighted level means, while points show all replicates. The relationship is not empirical sensor evidence and should not be extrapolated.
