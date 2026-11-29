@@ -1,114 +1,45 @@
 # Project
 
-Isi yang diketahui saja. Pertahankan ringkas agar pekerjaan mudah dilanjutkan.
+Isi seperlunya agar pekerjaan panjang mudah dilanjutkan. Jangan mengisi bagian yang belum diketahui dengan tebakan.
 
-## Judul
+## Project
 
-[INFORMASI DIPERLUKAN]
+[Nama atau jenis pekerjaan]
 
-## Jenis
+## Goal
 
-Teaching / Teaching Material / Research / Proposal / Report / Review
-
-## Tujuan
-
-[INFORMASI DIPERLUKAN]
+[Hasil yang ingin dicapai]
 
 ## Audience
 
-[INFORMASI DIPERLUKAN]
+[Siapa yang akan memakai hasil]
 
-## Status
+## Current Stage
 
-Ide / Outline / Draft / Review / Disetujui
+[Ide / outline / draft / review / selesai]
 
-## Keputusan yang Sudah Disetujui
+## Approved Decisions
 
-- [Isi keputusan manusia yang sudah dikonfirmasi.]
+- [Keputusan yang telah disetujui manusia]
 
-## Asumsi
+## Pending Decisions
 
-- [ASUMSI] ...
+- [Keputusan yang masih menunggu manusia; hapus bagian ini jika kosong]
 
-## Informasi yang Masih Dibutuhkan
+## Current Artifact
 
-- [INFORMASI DIPERLUKAN] ...
+- [File utama dan statusnya, atau BELUM ADA]
 
-## Evidence / Sources
+## Next Step
 
-- [Tuliskan file/sumber/data yang benar-benar tersedia; jika belum ada: BELUM ADA.]
+- [Satu langkah berikutnya]
 
-## Output yang Diharapkan
+## Optional Context
 
-[INFORMASI DIPERLUKAN]
+Tambahkan hanya bila dibutuhkan:
 
-## Detail Bahan Ajar (Opsional)
+- Assumptions: `[ASUMSI] ...`
+- Evidence/sources: file atau sumber yang benar-benar tersedia; tandai `[BUKTI DIPERLUKAN]` bila ada kekosongan penting.
+- Risk, method, or review status: tautkan ke file khusus seperti `DECISIONS.md`, `ASSUMPTIONS.md`, atau catatan review jika daftar mulai panjang.
 
-Isi hanya untuk handout, modul, diktat, bab/buku ajar, lecture notes, atau panduan praktikum.
-
-### Jenis materi, mata kuliah, dan outcomes
-
-[Kosongkan jika tidak relevan.]
-
-### Target scope dan struktur bab
-
-[Tautkan ke outline jika sudah ada.]
-
-### Planned length / page budget
-
-[ASUMSI] Rencana kasar, bukan jumlah halaman aktual.
-
-### Notation / terminology conventions
-
-[Tulis hanya bila proyek memerlukannya.]
-
-### Writing status dan review status
-
-- Bagian yang sedang ditulis:
-- Scientific review:
-- Pedagogical review:
-- Continuity review:
-
-### Next section
-
-[Bagian berikutnya; kosongkan untuk proyek biasa.]
-
-## Next Action
-
-[Satu langkah berikutnya yang disetujui.]
-
-## State Riset / Proposal / Report (Opsional)
-
-Isi hanya bagian yang relevan, lalu tautkan artifact rinci. Gunakan untuk melanjutkan kerja tanpa memuat ulang riwayat chat.
-
-### Research / Reporting Goal
-
-[Tujuan riset atau tujuan laporan; tandai `[INFORMASI DIPERLUKAN]` jika belum jelas.]
-
-### Research Questions
-
-- [Pertanyaan yang sedang dipertimbangkan dan status keputusan manusia.]
-
-### Method
-
-[Metode yang disetujui atau opsi yang masih terbuka; jangan menyebut opsi sebagai keputusan.]
-
-### Evidence Available
-
-- [Sumber/data yang benar-benar tersedia dan lokasinya.]
-
-### Evidence Missing
-
-- [BUKTI DIPERLUKAN] ...
-
-### Key Risks
-
-- [Risiko metodologis, etik, keselamatan, akses, atau timeline yang perlu ditinjau.]
-
-### Current Status
-
-Idea / Framing / Questions / Evidence Map / Human Checkpoint / Design / Analysis Plan / Draft / Review / Approved by Human
-
-### Human Decisions Pending
-
-- [Keputusan yang harus dibuat peneliti/pemilik data.]
+Jangan simpan kredensial atau data sensitif. Perbarui hanya bagian yang berubah.

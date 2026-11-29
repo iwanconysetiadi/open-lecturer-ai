@@ -11,7 +11,7 @@ Scientific computing berarti memakai kode untuk menerapkan perhitungan numerik s
 - Simpan script, konfigurasi, versi perangkat lunak, dan hasil terpilih.
 - Periksa diagnostics, batas numerik, dan kesesuaian hasil dengan konteks ilmiah.
 
-Gunakan `/analyze` untuk data, `/fit` untuk curve fitting, dan `/simulate` untuk model numerik atau simulasi. Satu tugas sederhana tidak memerlukan seluruh alur.
+Gunakan `/analyze` untuk analisis data. Untuk curve fitting atau simulasi, cukup jelaskan permintaannya dengan bahasa biasa; Lecturer Lead memilih skill yang relevan. Satu tugas sederhana tidak memerlukan seluruh alur.
 
 ## Reproducibility dan keamanan
 

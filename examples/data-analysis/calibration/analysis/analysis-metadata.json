@@ -3,8 +3,10 @@
   "input_status": "synthetic illustration only",
   "input_rows": 15,
   "grouped_levels": 5,
-  "method": "weighted nonlinear least squares via scipy.optimize.curve_fit; linear function",
-  "weighting": "inverse combined standard uncertainty squared of group means",
+  "method": "weighted least squares via scipy.optimize.curve_fit; preselected linear function",
+  "fit_target": "concentration_level_means",
+  "weighting": "inverse_combined_standard_uncertainty_squared",
+  "type_b_assumption": "rectangular interval width is shared across replicates and is not divided by sqrt(n)",
   "units": {
     "x": "mg/L",
     "y": "V"
@@ -17,8 +19,11 @@
     "y_unit": "V",
     "fit_model": "linear: voltage = intercept + slope * concentration",
     "fit_rationale": "Preselected only to demonstrate a simple calibration workflow; not selected by maximizing R-squared.",
-    "instrument_resolution_voltage_V": 0.001,
+    "fit_target": "concentration_level_means",
+    "weighting": "inverse_combined_standard_uncertainty_squared",
+    "type_b_rectangular_width_voltage_V": 0.001,
     "type_b_distribution": "rectangular",
+    "type_b_shared_across_replicates": true,
     "assume_type_a_type_b_independent": true,
     "coverage_factor_k": 2.0,
     "random_seed": null

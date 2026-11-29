@@ -49,6 +49,16 @@ def write_caption(output_dir: Path, filename: str, content: str) -> None:
 
 def main() -> None:
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    if config.get("fit_model") != "linear: voltage = intercept + slope * concentration":
+        raise SystemExit("Model pada config tidak didukung oleh script demo ini.")
+    if config.get("fit_target") != "concentration_level_means":
+        raise SystemExit("fit_target tidak didukung; demo hanya mem-fit mean per level konsentrasi.")
+    if config.get("weighting") != "inverse_combined_standard_uncertainty_squared":
+        raise SystemExit("Aturan weighting pada config tidak didukung oleh script demo ini.")
+    if config.get("type_b_distribution") != "rectangular":
+        raise SystemExit("Demo hanya mendukung Type B rectangular.")
+    if config.get("type_b_shared_across_replicates") is not True:
+        raise SystemExit("Demo mengasumsikan Type B shared antar-replikasi; perbarui script sebelum mengubah asumsi.")
     df = pd.read_csv(DATA_PATH)
     required = {"concentration_mg_L", "replicate", "output_voltage_V"}
     missing_columns = required.difference(df.columns)
@@ -69,12 +79,12 @@ def main() -> None:
     if (group["n"] < 2).any():
         raise SystemExit("Setiap level perlu setidaknya dua replikasi untuk Type A demo.")
 
-    resolution = float(config["instrument_resolution_voltage_V"])
+    type_b_width = float(config["type_b_rectangular_width_voltage_V"])
     coverage_factor = float(config["coverage_factor_k"])
-    if resolution <= 0 or coverage_factor <= 0:
-        raise SystemExit("Resolution dan coverage factor harus positif.")
+    if type_b_width <= 0 or coverage_factor <= 0:
+        raise SystemExit("Lebar interval Type B dan coverage factor harus positif.")
     group["type_a_standard_uncertainty_V"] = group["sd"] / np.sqrt(group["n"])
-    group["type_b_standard_uncertainty_V"] = resolution / np.sqrt(12.0)
+    group["type_b_standard_uncertainty_V"] = type_b_width / np.sqrt(12.0)
     group["combined_standard_uncertainty_V"] = np.sqrt(
         group["type_a_standard_uncertainty_V"] ** 2
         + group["type_b_standard_uncertainty_V"] ** 2
@@ -113,14 +123,14 @@ def main() -> None:
                 "parameter": "intercept",
                 "estimate": intercept,
                 "standard_uncertainty": float(parameter_se[0]),
-                "expanded_uncertainty_k": coverage_factor * float(parameter_se[0]),
+                "expanded_uncertainty": coverage_factor * float(parameter_se[0]),
                 "unit": "V",
             },
             {
                 "parameter": "slope",
                 "estimate": slope,
                 "standard_uncertainty": float(parameter_se[1]),
-                "expanded_uncertainty_k": coverage_factor * float(parameter_se[1]),
+                "expanded_uncertainty": coverage_factor * float(parameter_se[1]),
                 "unit": "V per mg/L",
             },
         ]
@@ -131,8 +141,10 @@ def main() -> None:
         "input_status": config["data_status"],
         "input_rows": int(len(df)),
         "grouped_levels": int(len(group)),
-        "method": "weighted nonlinear least squares via scipy.optimize.curve_fit; linear function",
-        "weighting": "inverse combined standard uncertainty squared of group means",
+        "method": "weighted least squares via scipy.optimize.curve_fit; preselected linear function",
+        "fit_target": config["fit_target"],
+        "weighting": config["weighting"],
+        "type_b_assumption": "rectangular interval width is shared across replicates and is not divided by sqrt(n)",
         "units": {"x": config["x_unit"], "y": config["y_unit"]},
         "configuration": config,
         "software": {
@@ -153,7 +165,10 @@ def main() -> None:
     plt.rcParams.update({"font.size": 10, "axes.grid": True, "grid.alpha": 0.25})
 
     fig, ax = plt.subplots(figsize=(6.4, 4.2))
-    ax.scatter(df["concentration_mg_L"], df["output_voltage_V"], label="Synthetic replicates", alpha=0.75)
+    ax.scatter(
+        df["concentration_mg_L"], df["output_voltage_V"],
+        label="Synthetic replicates", alpha=0.75, s=4, zorder=3,
+    )
     ax.plot(x_line, model_line, color="black", label="Preselected linear model")
     ax.set(xlabel="Concentration (mg/L)", ylabel="Output voltage (V)", title="Illustrative calibration: data and fit")
     ax.legend()
@@ -164,19 +179,26 @@ def main() -> None:
         "**Figure 1.** Synthetic illustrative calibration points and preselected linear fit. Source: `sample-data.csv`; script: `analysis.py`; fit uses weighted level means, while points show all replicates. The relationship is not empirical sensor evidence and should not be extrapolated.",
     )
 
-    fig, ax = plt.subplots(figsize=(6.4, 4.2))
-    ax.errorbar(
-        x, y, yerr=group["expanded_uncertainty_V"], fmt="o", capsize=4,
-        label=f"Mean ± expanded uncertainty (k={coverage_factor:g})",
+    fig, (ax, ax_u) = plt.subplots(
+        2, 1, figsize=(6.4, 6.0), sharex=True,
+        gridspec_kw={"height_ratios": [3, 1.4]},
     )
+    ax.scatter(x, y, label="Level means", zorder=3)
     ax.plot(x_line, model_line, color="black", label="Preselected linear model")
-    ax.set(xlabel="Concentration (mg/L)", ylabel="Mean output voltage (V)", title="Synthetic calibration with uncertainty")
+    ax.set(ylabel="Mean output voltage (V)", title="Synthetic calibration and expanded uncertainty")
     ax.legend()
+    ax_u.bar(x, group["expanded_uncertainty_V"], width=0.8, color="#3b6ea8")
+    ax_u.set(
+        xlabel="Concentration (mg/L)",
+        ylabel="Expanded uncertainty U (V)",
+        title=f"U at each level (illustrative k={coverage_factor:g})",
+    )
+    ax_u.set_ylim(bottom=0)
     save_figure(fig, FIGURES_DIR, "fig02-errorbar")
     write_caption(
         FIGURES_DIR,
         "fig02-errorbar",
-        f"**Figure 2.** Synthetic group means with expanded uncertainty (k={coverage_factor:g}). Combined standard uncertainty is the root-sum-square of Type A standard uncertainty of the mean and rectangular Type B resolution uncertainty, assuming independence. This assumption and resolution are illustrative configuration values, not instrument specifications.",
+        f"**Figure 2.** Upper panel: synthetic calibration-level means and the preselected linear fit. Lower panel: expanded uncertainty U for each level on a separate scale so its magnitude is visible. U = k·u_c with illustrative k={coverage_factor:g}; u_c combines Type A standard uncertainty of the mean and a shared rectangular Type B component. The configured rectangular interval width is {type_b_width:g} V, so u_B = width/√12; it is not divided by √n. These are synthetic assumptions, not instrument specifications.",
     )
 
     fig, ax = plt.subplots(figsize=(6.4, 4.2))
@@ -206,24 +228,32 @@ def main() -> None:
                 "**Figure 4.** Synthetic illustrative time-series created only to demonstrate axis labeling and chronological plotting. Source: `examples/scientific-graphs/sample-timeseries.csv`; no trend test or scientific interpretation is performed.",
             )
 
+    min_replicates = int(group["n"].min())
+    max_replicates = int(group["n"].max())
+    replicate_summary = (
+        f"{min_replicates} replicates per level"
+        if min_replicates == max_replicates
+        else f"{min_replicates}–{max_replicates} replicates per level"
+    )
+
     results = f"""# Calibration Demo Results
 
 **Data status:** Synthetic illustration only; not measured sensor data.
 
 ## Data and method
 
-- Input: `sample-data.csv` ({len(df)} rows, {len(group)} concentration levels, {int(group['n'].min())}–{int(group['n'].max())} replicates per level).
+- Input: `sample-data.csv` ({len(df)} rows, {len(group)} concentration levels, {replicate_summary}).
 - Validation: required columns present; no missing values in used columns; concentration/replicate keys unique; all demo voltages nonnegative. Raw file was not modified.
-- Fit: weighted linear model `voltage = intercept + slope × concentration` fitted to level means with weights from combined standard uncertainty.
+- Fit: preselected weighted linear model `voltage = intercept + slope × concentration`, fitted to concentration-level means with inverse combined variance weights.
 - Type A: standard deviation of repeated readings divided by square root of replicate count.
-- Type B: rectangular distribution using configured synthetic resolution {resolution:g} V; combined with Type A assuming independence.
+- Type B: configured rectangular interval width {type_b_width:g} V; `u_B = width/√12`. This shared Type B component is not divided by √n when replicates are averaged. Combined with Type A assuming independence. All values are illustrative, not instrument specifications.
 - Expanded uncertainty uses illustrative k={coverage_factor:g}. This k is not a claim of a universally valid coverage probability.
 
 ## Fit output
 
 - Intercept: {intercept:.4f} V; standard uncertainty {parameter_se[0]:.2g} V.
 - Slope: {slope:.4f} V per mg/L; standard uncertainty {parameter_se[1]:.2g} V per mg/L.
-- R² (descriptive): {r_squared:.5f}.
+- R² (descriptive): {r_squared:.7f}.
 - Reduced chi-square (diagnostic): {reduced_chi_square:.3g} with {degrees_freedom} degrees of freedom.
 - Residuals: see `figures/fig03-residual.png`; five levels are insufficient to establish general model validity.
 

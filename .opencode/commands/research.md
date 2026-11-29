@@ -7,6 +7,8 @@ Bantu saya memperjelas dan merencanakan riset ini: $ARGUMENTS
 
 ## Mulai dengan scope yang ringan
 
+Untuk pertanyaan sempit seperti meminta research gap tanpa memberi sumber, jawab paling banyak sekitar 120 kata: nyatakan bahwa gap belum dapat divalidasi, sebutkan evidence minimum yang dibutuhkan, dan tawarkan satu langkah berikutnya. Jangan membuat daftar kandidat gap spekulatif, pendahuluan panjang, atau disclaimer berulang.
+
 Jika konteks belum tersedia, minta dalam bahasa sederhana: **Topik**, **tujuan awal**, **jenis riset (jika tahu)**, dan **data/sumber yang sudah tersedia**. Maksimal ajukan tiga pertanyaan penting sekaligus. Jika pengguna tidak tahu jenis risetnya, bantu membandingkan kemungkinan. Simpan state ringkas di `workspace/<nama-project>/PROJECT.md`.
 
 ## Alur kerja

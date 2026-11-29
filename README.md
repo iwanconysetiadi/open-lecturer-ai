@@ -4,6 +4,8 @@
 
 *Automate the repetitive. Preserve the intellectual.*
 
+> **GitHub Pages:** sumber landing page ada di [`index.html`](index.html); [ikuti panduan aktivasi](docs/publish-pages.md). · [Panduan mulai](docs/start-here.md) · [Unduh ZIP](https://github.com/iwanconysetiadi/open-lecturer-ai/archive/refs/heads/master.zip)
+
 ## North Star
 
 Seorang dosen atau guru tanpa kemampuan coding harus bisa memperoleh hasil akademik yang berguna dalam beberapa menit, sambil memahami bahwa AI hanya membantu dan keputusan akademik tetap berada di tangan manusia. Karena itu, setiap fitur, agent, workflow, skill, atau abstraksi harus mendukung tujuan ini; jika tidak, jangan tambahkan.
@@ -12,15 +14,15 @@ Open Lecturer AI adalah tutorial dan starter kit agentic AI untuk dosen dan pend
 
 AI tidak menggantikan penilaian akademik. Ia membantu membuat draft dan analisis yang dapat diperiksa, sementara manusia memutuskan.
 
-## Mengapa workflow, bukan hanya chat?
+## Mulai dengan percakapan biasa
 
-Chat dapat menghasilkan teks, tetapi pekerjaan akademik juga memerlukan tujuan yang jelas, bukti yang dapat dilacak, checkpoint, revisi, dan artifact yang dapat digunakan kembali. Starter ini menyimpan keputusan dan hasil dalam file agar workflow lebih mudah diulang dan diaudit.
+Tulis kebutuhan dengan bahasa sehari-hari. Anda tidak perlu menghafal command, skill, atau workflow. Open Lecturer AI memilih alur sekecil mungkin: tugas kecil dijawab langsung; pekerjaan panjang bisa disimpan dan dilanjutkan.
 
 ```text
-Prompt → command → skill → workflow → agent → human checkpoint → artifact
+OpenCode Desktop → buka root repository → mulai percakapan → jawaban atau artifact yang dapat ditinjau
 ```
 
-Tidak setiap tugas memerlukan semua tahap. Tugas sederhana cukup dijawab langsung atau memakai satu skill; tugas kompleks berjalan bertahap dengan persetujuan manusia.
+OpenCode Desktop adalah aplikasinya. Repository ini menyediakan kemampuan akademik di dalamnya; tidak perlu memasang aplikasi Open Lecturer AI terpisah.
 
 ## Prinsip
 
@@ -30,20 +32,32 @@ Tidak setiap tugas memerlukan semua tahap. Tugas sederhana cukup dijawab langsun
 - **Evidence-grounded:** referensi, DOI, data, dan hasil tidak boleh dikarang.
 - **Token-efficient:** gunakan konteks minimum yang cukup, skill sesuai kebutuhan, dan simpan state penting dalam file.
 
-## Quick start — tanpa coding
+## Quick start — OpenCode Desktop, tanpa terminal
 
-Anda tidak perlu tahu cara membuat program untuk mencoba starter ini. Kita akan memasang OpenCode, membuka folder proyek, lalu mengetik satu permintaan.
+Anda tidak perlu bisa coding, memasang Git, atau membuka terminal untuk mulai.
 
-1. Pasang [OpenCode](https://opencode.ai) mengikuti panduannya. Tidak perlu OpenCode Go atau akun berbayar tertentu.
-2. **Cara paling mudah:** di halaman repository GitHub, klik **Code → Download ZIP**, lalu ekstrak file ZIP. Buka folder `open-lecturer-ai` hasil ekstraksi.
-3. Buka PowerShell di Windows: tekan tombol Windows, ketik `PowerShell`, lalu pilih aplikasinya. Di Mac/Linux, buka aplikasi Terminal.
-4. Ketik `cd ` (termasuk spasi), seret folder `open-lecturer-ai` ke jendela terminal, lalu tekan Enter. `cd` berarti berpindah ke folder tersebut.
-5. Di jendela yang sama ketik `opencode`, lalu tekan Enter. Pilih model/provider yang tersedia bagi Anda; biaya dan syaratnya bergantung pada pilihan itu.
-6. Setelah layar percakapan OpenCode terbuka, ketik `/teach Topik: Interferensi Gelombang, Jenjang: S1, Durasi: 100 menit.`
+1. Pasang [OpenCode Desktop](https://opencode.ai/download) dan buka aplikasinya.
+2. Unduh repository ini sebagai ZIP dari GitHub, lalu ekstrak.
+3. Di OpenCode Desktop, pilih **Open folder** atau pilihan setara. Buka folder `open-lecturer-ai` yang berisi `README.md`, `AGENTS.md`, `opencode.jsonc`, dan `.opencode/`.
+4. Mulai sesi baru. Pilih **Lecturer Lead** untuk bekerja atau **Plan** untuk berdiskusi.
+5. Ketik permintaan biasa, misalnya: `Buat rancangan kuliah 100 menit tentang interferensi untuk mahasiswa S1.`
 
-**Untuk pengguna lanjut:** repository dapat diambil dengan `git clone <URL-repository>`. Panduan dengan langkah dan bantuan error umum ada di [`docs/01-mulai-di-sini.md`](docs/01-mulai-di-sini.md). Demo ada di [`examples/teaching/interferensi/README.md`](examples/teaching/interferensi/README.md).
+OpenCode memerlukan koneksi/model AI yang tersedia bagi Anda. Open Lecturer AI tidak mewajibkan provider berbayar atau model tertentu. Pilihan gratis/lokal dapat digunakan bila tersedia dan sesuai kebutuhan.
 
-## Command
+Panduan pemula: [`docs/start-here.md`](docs/start-here.md). Contoh bahan ajar: [`examples/teaching/interferensi/README.md`](examples/teaching/interferensi/README.md).
+
+## Plan atau Lecturer Lead?
+
+| Pilihan | Gunakan untuk |
+| --- | --- |
+| **Plan** | Diskusikan ide, bandingkan pilihan, kritik rencana, dan tentukan arah sebelum bekerja. |
+| **Lecturer Lead** | Minta Open Lecturer AI membuat, menganalisis, atau merevisi pekerjaan akademik. Ini pilihan utama dan default project. |
+
+Pengguna cukup memakai Plan atau Lecturer Lead.
+
+## Shortcut (opsional)
+
+Permintaan natural-language adalah cara utama. Anda dapat memakai command ini sebagai shortcut.
 
 | Command | Kegunaan |
 | --- | --- |
@@ -55,73 +69,64 @@ Anda tidak perlu tahu cara membuat program untuk mencoba starter ini. Kita akan 
 | `/report` | Menyusun laporan dengan jejak evidence dan pemisahan hasil, temuan, interpretasi. |
 | `/review` | Meninjau proposal, metodologi, manuscript, report, interpretasi data, atau bahan ajar. |
 | `/analyze` | Menginspeksi, memvalidasi, lalu menganalisis data dengan checkpoint metode dan perubahan. |
-| `/plot` | Merancang grafik ilmiah, caption, dan provenance data. |
-| `/fit` | Merencanakan curve fitting beserta asumsi dan diagnostics. |
-| `/uncertainty` | Menyusun atau menghitung ketidakpastian pengukuran dari input yang tersedia. |
-| `/simulate` | Merancang atau menjalankan simulasi numerik dengan benchmark dan pemeriksaan. |
 
-Gunakan command sebagai titik mulai; agent memilih skill yang relevan. Jangan mulai dari output besar seperti puluhan slide sebelum struktur disetujui.
+Grafik, fitting, uncertainty, dan simulasi tetap dapat diminta dengan bahasa biasa; Lecturer Lead memilih kemampuan yang sesuai. Untuk pekerjaan besar, mulai dengan struktur dan setujui arahnya sebelum ekspansi.
 
 Panduan analisis, komputasi ilmiah, grafik, curve fitting, uncertainty, dan reproducibility tersedia di [`docs/25-data-analysis.md`](docs/25-data-analysis.md) sampai [`docs/30-reproducible-analysis.md`). Coba [demo analisis kalibrasi sintetis](examples/data-analysis/calibration/README.md) dan [contoh grafik ilmiah](examples/scientific-graphs/README.md); keduanya bukan data atau hasil eksperimen.
 
-Panduan fase research, proposal, report, scientific validation, dan reference management ada di [`docs/18-workflow-research.md`](docs/18-workflow-research.md) sampai [`docs/24-reference-management.md`](docs/24-reference-management.md). Command lanjutan meminta input seperlunya dan menyimpan keputusan/evidence di `PROJECT.md`; pengguna tidak perlu memahami skill internal.
+Panduan fase research, proposal, report, scientific validation, dan reference management ada di [`docs/18-workflow-research.md`](docs/18-workflow-research.md) sampai [`docs/24-reference-management.md`](docs/24-reference-management.md). Sampaikan tugas dengan bahasa biasa; Lecturer Lead akan meminta informasi yang benar-benar diperlukan dan menyimpan keputusan/evidence di `PROJECT.md` untuk pekerjaan yang berlanjut.
 
-Contoh awal penggunaan `/research`:
+Contoh permintaan research:
 
 ```text
-/research
-Topik: sensor serat optik untuk pemantauan kualitas air
-Tujuan awal: bantu saya memilih pertanyaan yang bisa diteliti
-Jenis riset: belum tahu
-Data/sumber yang tersedia: belum ada
+Bantu saya mempersempit ide penelitian tentang penggunaan AI oleh mahasiswa.
 ```
 
-Sistem akan membantu memperjelas konteks dan kebutuhan bukti; Anda tidak perlu tahu istilah metode atau skill internal sebelum mulai.
+Sistem akan membantu memperjelas konteks dan kebutuhan bukti. Anda tidak perlu tahu istilah metode atau skill internal.
 
 ## Contoh
 
 ```text
-/teach Topik: Interferensi Gelombang, Jenjang: S1, Durasi: 100 menit.
+Buat rancangan kuliah 100 menit tentang interferensi untuk mahasiswa S1.
 ```
 
 Contoh workflow dan artifact singkat tersedia di `examples/teaching/interferensi/`. File `PROJECT.md` menyimpan tujuan, asumsi, bukti, keputusan, dan tindakan berikutnya agar pekerjaan bisa dilanjutkan tanpa mengandalkan riwayat chat.
 
-Contoh `/assess`:
+Contoh asesmen:
 
 ```text
-/assess
-Tujuan belajar: menjelaskan interferensi konstruktif dan destruktif
-Tujuan asesmen: latihan formatif
-Format: pilihan ganda, soal hitung, jawaban singkat
+Buat 5 soal konseptual tentang hukum Newton beserta rubrik singkat.
 ```
 
 Lihat demo teaching dan paket asesmen mini di `examples/assessment/interferensi/`. Kunci jawaban disimpan terpisah dari file soal.
 
 Untuk permintaan struktur presentasi, `/teach` menggunakan alur slide tersendiri. Lihat contoh ringkas di `examples/teaching/slides-interferensi/`. Permintaan bank soal dapat memakai `/assess`; contoh publiknya ada di `examples/assessment/question-bank-interferensi/`. Bahan yang akan diekspor tetap bersumber dari Markdown; lihat `examples/export/` dan tutorial ekspor.
 
-## Struktur repository
+## File hasil dan kelanjutan project
 
-- `.opencode/agents/` — satu agent utama, `lecturer-lead`.
-- `.opencode/commands/` — dua belas command akademik untuk teaching, assessment, research, pelaporan, review, analisis data, dan komputasi ilmiah.
-- `.opencode/skills/` — kemampuan teaching, research, proposal, report, review, analisis, dan komputasi ilmiah yang dipilih sesuai kebutuhan.
-- `docs/` — tutorial berurutan dari free-first hingga membuat workflow.
-- `policies/` — batas kendali manusia dan klasifikasi bukti.
-- `templates/` — template state proyek.
-- `examples/` — demo akademik ringkas.
-- `workspace/` — tempat kerja pengguna, bukan sumber kebijakan.
+Jawaban pendek biasanya cukup di chat. Untuk hasil yang ingin disimpan atau dilanjutkan, minta dibuatkan file. Artifact pengguna disimpan di `workspace/<nama-project>/`; folder `workspace/` diabaikan Git agar draft lokal tidak ikut terunggah.
 
-## Jalur belajar
+Untuk pekerjaan panjang, `PROJECT.md` menyimpan tujuan, audiens, keputusan yang disetujui, artifact saat ini, dan langkah berikutnya. Gunakan hanya bila pekerjaan perlu dilanjutkan; task kecil tidak membutuhkan project state.
 
-**Pakai dulu:** ikuti Quick Start dan coba `/teach`. **Pahami cara kerja:** baca tutorial command, skill, dan workflow. **Modifikasi jika perlu:** lanjut ke panduan membuat skill/workflow dan kontribusi. Anda tidak perlu mengerti struktur internal untuk mencoba.
+Mulai dari [`docs/start-here.md`](docs/start-here.md), lalu buka panduan yang sesuai, misalnya [`docs/25-data-analysis.md`](docs/25-data-analysis.md) atau [`docs/18-workflow-research.md`](docs/18-workflow-research.md).
 
-Urutan dokumentasi dimulai dari `docs/00-prinsip-free-first.md` dan `docs/01-mulai-di-sini.md`; panduan memilih command ada di `docs/09-memilih-workflow.md`. Panduan teaching, asesmen, slide, bank soal, serta ekspor ada di `docs/10-workflow-teaching.md` sampai `docs/17-export-docx-pdf-latex.md`; panduan research dan report ada di `docs/18-workflow-research.md` sampai `docs/24-reference-management.md`. Bangun pemahaman dari command dan skill sebelum mempertimbangkan agent tambahan.
-
-Untuk analisis data dan scientific computing, lanjutkan dari `docs/25-data-analysis.md`; setiap panduan baru membahas grafik, fitting, uncertainty, dan analisis yang dapat diulang.
+Jika OpenCode masih memakai perilaku lama, lihat [`docs/troubleshooting/configuration.md`](docs/troubleshooting/configuration.md). Maintainer dapat memakai [`docs/release-checklist.md`](docs/release-checklist.md).
 
 ## Kontribusi
 
-Kontribusi kecil sangat berguna: perbaikan dokumentasi, skill, workflow, contoh, paket disiplin, atau bug fix. Baca [`CONTRIBUTING.md`](CONTRIBUTING.md) dan [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+Kontribusi kecil sangat berguna: perbaikan dokumentasi, skill, workflow, contoh, atau bug fix. Baca [`CONTRIBUTING.md`](CONTRIBUTING.md) dan [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
-## Catatan akademik
+## Kendali dan batas
 
-Starter ini membantu menyusun pekerjaan, bukan menjamin kebenaran ilmiah atau kepatuhan pada aturan institusi. Periksa sumber, data, metode, privasi, dan kebijakan akademik setempat. Manusia bertanggung jawab atas penilaian, kesimpulan, dan publikasi.
+AI membantu menyusun dan menganalisis; dosen/peneliti tetap meninjau, merevisi, memutuskan nilai, metode, kesimpulan, dan publikasi. Referensi, data, dan hasil tidak boleh dikarang. Periksa privasi dan kebijakan institusi sebelum membagikan bahan akademik.
+
+## Struktur repository
+
+- `.opencode/agents/` — Lecturer Lead.
+- `.opencode/commands/` — delapan shortcut akademik opsional.
+- `.opencode/skills/` — capability yang dipilih sesuai kebutuhan.
+- `docs/` — panduan pengguna dan maintainer.
+- `policies/` — kendali manusia dan evidence.
+- `templates/` — template project ringkas.
+- `examples/` — contoh akademik, termasuk data sintetis.
+- `workspace/` — draft dan artifact pengguna.

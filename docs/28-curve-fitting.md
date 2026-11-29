@@ -6,7 +6,7 @@ Curve fitting memperkirakan parameter model dari data. Kecocokan numerik bukan b
 
 Nyatakan variabel respons dan prediktor, unit, desain replikasi, rentang data, tujuan fit, alasan bentuk model, dan asumsi error. Plot data terlebih dahulu. Pertimbangkan apakah error bar, bobot, batas parameter, atau struktur replikasi diperlukan. Jangan memilih model semata-mata dari R².
 
-Gunakan `/fit` untuk mendiskusikan model kandidat dan kebutuhan input. Sebelum fitting utama, konfirmasi pilihan model, bobot, pembatasan, serta perlakuan data dengan peneliti.
+Minta curve fitting dengan bahasa biasa, lalu diskusikan model kandidat dan kebutuhan input. Sebelum fitting utama, konfirmasi pilihan model, bobot, pembatasan, serta perlakuan data dengan peneliti.
 
 ## Setelah fit
 

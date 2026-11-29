@@ -2,16 +2,15 @@
 
 Panduan ini membantu dosen atau guru memulai analisis tanpa perlu menulis kode. Mulai dari pertanyaan yang ingin dijawab dan file data yang tersedia. AI dapat memeriksa dan menghitung; peneliti tetap memilih metode, menilai asumsi, dan menyetujui interpretasi.
 
-## Mulai dengan `/analyze`
+## Mulai dengan bahasa biasa
 
-Berikan tujuan sederhana, misalnya:
+Jelaskan pertanyaan dan file yang tersedia, misalnya:
 
 ```text
-/analyze
-File: workspace/kelas-survei.csv
-Tujuan: ringkas jawaban mahasiswa untuk tiap pertanyaan
-Konteks: survei kelas, satu baris per mahasiswa
+Tolong ringkas jawaban untuk tiap pertanyaan di workspace/kelas-survei.csv. Ini survei kelas, satu baris per mahasiswa.
 ```
+
+`/analyze` tersedia sebagai shortcut opsional.
 
 Jika tujuan atau desain data belum jelas, AI seharusnya bertanya atau menandai informasi yang diperlukan, bukan menebak.
 

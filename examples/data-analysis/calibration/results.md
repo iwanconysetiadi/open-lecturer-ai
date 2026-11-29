@@ -4,18 +4,18 @@
 
 ## Data and method
 
-- Input: `sample-data.csv` (15 rows, 5 concentration levels, 3–3 replicates per level).
+- Input: `sample-data.csv` (15 rows, 5 concentration levels, 3 replicates per level).
 - Validation: required columns present; no missing values in used columns; concentration/replicate keys unique; all demo voltages nonnegative. Raw file was not modified.
-- Fit: weighted linear model `voltage = intercept + slope × concentration` fitted to level means with weights from combined standard uncertainty.
+- Fit: preselected weighted linear model `voltage = intercept + slope × concentration`, fitted to concentration-level means with inverse combined variance weights.
 - Type A: standard deviation of repeated readings divided by square root of replicate count.
-- Type B: rectangular distribution using configured synthetic resolution 0.001 V; combined with Type A assuming independence.
+- Type B: configured rectangular interval width 0.001 V; `u_B = width/√12`. This shared Type B component is not divided by √n when replicates are averaged. Combined with Type A assuming independence. All values are illustrative, not instrument specifications.
 - Expanded uncertainty uses illustrative k=2. This k is not a claim of a universally valid coverage probability.
 
 ## Fit output
 
 - Intercept: 0.1007 V; standard uncertainty 0.0008 V.
 - Slope: 0.1000 V per mg/L; standard uncertainty 0.0002 V per mg/L.
-- R² (descriptive): 1.00000.
+- R² (descriptive): 0.9999992.
 - Reduced chi-square (diagnostic): 0.064 with 3 degrees of freedom.
 - Residuals: see `figures/fig03-residual.png`; five levels are insufficient to establish general model validity.
 

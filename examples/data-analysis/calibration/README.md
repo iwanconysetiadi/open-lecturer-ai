@@ -13,6 +13,6 @@ Jika modul belum ada, minta bantuan administrator atau gunakan lingkungan Python
 
 ## Interpretasi batas
 
-Model linear sudah ditetapkan untuk demonstrasi kalibrasi sederhana dan tidak dipilih karena R² tertinggi. Fit memakai rata-rata per konsentrasi, dibobot oleh combined standard uncertainty yang dihitung dari replikasi dan resolution sintetis pada `analysis/config.json`. R² dan reduced chi-square hanya ringkasan diagnostics; lima level kalibrasi terlalu sedikit untuk klaim inferensial atau generalisasi sensor.
+Model linear sudah ditetapkan untuk demonstrasi kalibrasi sederhana dan tidak dipilih karena R² tertinggi. Fit memakai mean per konsentrasi dengan weighting dan target yang tercatat dalam `analysis/config.json`. Lebar interval rectangular Type B dan asumsi bahwa komponen tersebut shared antar-replikasi juga dicatat di config; keduanya hanya asumsi sintetis, bukan spesifikasi alat. R² dan reduced chi-square hanya ringkasan diagnostics; lima level kalibrasi terlalu sedikit untuk klaim inferensial atau generalisasi sensor.
 
 Raw CSV tidak ditulis ulang. Output dapat dihapus dan dibentuk ulang dengan menjalankan script. Grafik contoh time-series dibuat dari dataset sintetis terpisah di `examples/scientific-graphs/`.

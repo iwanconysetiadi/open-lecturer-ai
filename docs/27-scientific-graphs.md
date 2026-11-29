@@ -12,7 +12,7 @@ Grafik membantu pembaca memeriksa pola dan variasi. Pilih bentuk grafik berdasar
 | Kecocokan model | Residual plot disertai pemeriksaan diagnostics lain |
 | Estimasi dengan ketidakpastian | Error bar dengan definisi interval dan metode yang dicantumkan |
 
-Gunakan `/plot` untuk menyusun spesifikasi grafik dan meminta persetujuan sebelum transformasi atau agregasi yang mengubah data. Sertakan judul yang informatif, label sumbu, unit, legenda seperlunya, sumber data, dan caption.
+Minta grafik dengan bahasa biasa. Lecturer Lead menggunakan skill plotting untuk menyusun grafik dan meminta persetujuan sebelum transformasi atau agregasi yang mengubah data. Sertakan judul informatif, label sumbu, unit, legenda seperlunya, sumber data, dan caption.
 
 ## Caption dan keluaran
 

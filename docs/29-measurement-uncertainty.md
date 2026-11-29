@@ -9,7 +9,7 @@ Angka hasil pengukuran perlu disertai pemahaman tentang variasi dan sumber ketid
 - **Combined:** penggabungan kontribusi berdasarkan model pengukuran dan asumsi yang dinyatakan.
 - **Expanded:** combined uncertainty dikalikan faktor cakupan yang harus dilaporkan beserta dasar pemilihannya.
 
-Gunakan `/uncertainty` untuk menginventarisasi input, sumber uncertainty, unit, ketergantungan, dan informasi yang masih diperlukan. Konfirmasi model pengukuran, distribusi, korelasi, serta faktor cakupan bersama manusia. Jangan mengarang resolusi instrumen atau menganggap nilai ilustrasi sebagai spesifikasi alat.
+Minta bantuan uncertainty dengan bahasa biasa untuk menginventarisasi input, sumber uncertainty, unit, ketergantungan, dan informasi yang masih diperlukan. Konfirmasi model pengukuran, distribusi, korelasi, serta faktor cakupan bersama manusia. Jangan mengarang resolusi instrumen atau menganggap nilai ilustrasi sebagai spesifikasi alat.
 
 ## Pelaporan
 

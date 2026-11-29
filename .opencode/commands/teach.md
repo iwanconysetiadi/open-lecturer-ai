@@ -7,6 +7,8 @@ Bantu saya dengan pekerjaan teaching berikut: $ARGUMENTS
 
 ## Pilih jenis pekerjaan
 
+Untuk tugas sederhana, keluarkan hanya hasil yang diminta dalam bentuk ringkas. Jangan menambahkan nama mata kuliah, jumlah sesi, durasi, prasyarat, atau lesson plan yang tidak diberikan. Tandai asumsi hanya jika memang diperlukan untuk menjawab.
+
 Jangan menganggap semua permintaan sebagai lesson plan. Jika maksud pengguna sudah jelas, langsung gunakan alur yang cocok. Jika belum jelas, tanyakan dengan bahasa sederhana:
 
 ```text
