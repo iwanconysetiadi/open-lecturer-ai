@@ -1,25 +1,106 @@
 ---
 name: scientific-review
-description: Meninjau klaim, persamaan, asumsi, satuan, bukti, dan batasan secara terpisah dari penulisan.
+description: Menelaah naskah ilmiah atau membandingkan beberapa paper secara kritis, menelusuri bukti dan keterbatasannya, lalu merumuskan sintesis serta kandidat research gap yang dibatasi oleh korpus.
 ---
 
-## Standar mutu lintas skill
-Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+## Tujuan dan mode
 
-Lakukan review terpisah dari generation. Gunakan sumber/dataset yang diberikan dan baca hanya bagian yang relevan. Review terbatas pada informasi yang tersedia; jangan mengklaim verifikasi eksternal jika sumber tidak diperiksa.
+Lakukan review terpisah dari generation. Pilih mode sesuai permintaan:
 
-Periksa:
+- **Review satu naskah:** audit klaim, bukti, metode, analisis, interpretasi, struktur argumen, dan keterbatasan naskah yang diberikan.
+- **Review komparatif beberapa paper:** bangun profil tiap studi, sintesis persamaan/perbedaan/konflik, lalu petakan kandidat gap yang benar-benar didukung sumber. Untuk ekstraksi lintas-paper, lanjutkan dengan `literature-mapping`; untuk menilai kandidat gap, lanjutkan dengan `research-gap-analysis`.
 
-- akurasi klaim dan kesesuaian dengan sumber;
-- persamaan, definisi simbol, langkah derivasi, kondisi berlaku;
-- asumsi, unit/dimensi, angka, dan interpretasi;
-- bukti untuk klaim faktual/empiris;
-- keterbatasan, ketidakpastian, dan klaim yang terlalu luas.
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Sesuaikan kedalaman dengan pertanyaan, disiplin, jenis bukti, audiens, dan keluaran. Jangan mengubah klaim penulis saat meninjaunya.
 
-Catat lokasi, masalah, alasan, dan tindakan yang disarankan. Gunakan `[REFERENSI DIPERLUKAN]` atau `[VERIFIKASI SUMBER DIPERLUKAN]` bila bukti kurang. Jangan mengarang referensi/DOI atau mengubah klaim penulis. Review ini bukan sertifikasi kebenaran; ahli bidang memutuskan.
+## Batas bukti dan sumber
 
-Nyatakan batas review (bagian, sumber, dan pemeriksaan yang benar-benar dilakukan). Prioritaskan masalah yang mengubah kesimpulan atau reprodusibilitas; bedakan kesalahan yang dapat dipastikan, risiko yang perlu ditinjau, dan saran opsional. Jangan memberi satu label “valid” pada keseluruhan naskah.
+1. Inventarisasi setiap sumber: ID stabil (P1, P2, ...), judul/penulis/tahun sebagaimana tersedia, DOI atau URL bila tercantum, versi, file, dan bagian yang benar-benar dapat dibaca. Jangan melengkapi metadata dengan tebakan.
+2. Untuk URL yang diberikan, akses hanya melalui alat penelusuran yang tersedia dan dalam cakupan permintaan. Catat apakah yang terbaca berupa teks penuh, preprint, abstrak saja, metadata, atau tautan yang gagal diakses. Jangan mengklaim membaca teks penuh bila hanya abstrak/metadata yang tersedia. Jangan mencoba melewati paywall atau kontrol akses.
+3. Bedakan temuan yang dilaporkan penulis, keterbatasan yang mereka akui, hasil pemeriksaan reviewer, inferensi reviewer, dan rekomendasi. Tandai interpretasi dengan bahasa yang sesuai; gunakan `[BUKTI DIPERLUKAN]`, `[REFERENSI DIPERLUKAN]`, atau `[TIDAK DAPAT DINILAI DARI SUMBER TERSEDIA]` bila perlu.
+4. Dukung kritik substantif dengan lokasi spesifik—halaman, bagian, tabel, figur, persamaan, atau kutipan pendek yang cukup untuk menemukan bukti. Jika nomor halaman tidak tersedia, gunakan heading atau locator yang dapat ditemukan.
+5. Empat paper yang diberikan adalah korpus yang ditentukan pengguna, bukan otomatis tinjauan sistematis, sampel representatif, atau bukti bahwa pencarian literatur telah lengkap. Nyatakan korpus dan tanggal/cakupan pencarian jika pencarian tambahan benar-benar dilakukan.
 
-## Batas dan hasil
+Jika tautan gagal, isi tidak lengkap, versi paper berbeda, atau identitas sumber ambigu dan hal itu mengubah penilaian, laporkan hambatannya. Lanjutkan bagian yang masih dapat dinilai; jangan mengisi kekosongan dengan asumsi tersembunyi.
 
-Jika bukti atau konteks disiplin tidak cukup, tandai bagian itu tidak dapat dinilai, bukan lolos review. Keluaran: scope review, temuan berlokasi beserta dasar dan prioritas, tindakan yang disarankan, serta batas pemeriksaan.
+## Review komparatif beberapa paper
+
+### 1. Tetapkan pertanyaan dan cakupan
+
+Nyatakan topik/pertanyaan pembanding, jumlah sumber yang diterima, kriteria inklusi yang diminta pengguna, batas waktu/disiplin, serta jenis keluaran. Bila pertanyaan tidak diberikan, tetapkan tujuan minimal berdasarkan permintaan dan tandai sebagai `[ASUMSI]`; tanyakan hanya jika pilihan tersebut mengubah analisis secara material.
+
+### 2. Buat register dan matriks ekstraksi
+
+Untuk setiap paper, ekstrak hanya yang tersedia dan relevan:
+
+| Dimensi | Isi yang dicatat |
+|---|---|
+| Fokus | masalah, tujuan/RQ, kontribusi yang diklaim |
+| Landasan | teori/konsep dan definisi konstruk |
+| Desain | pendekatan, desain, unit analisis, periode |
+| Konteks/data | populasi/sampel, lokasi, ukuran, seleksi, sumber data |
+| Pengukuran/prosedur | instrumen, operasionalisasi, perlakuan/protokol |
+| Analisis | metode analisis dan asumsi penting yang dinyatakan |
+| Hasil | hasil relevan dan locator sumber; jangan menyamakan signifikansi statistik dengan kepentingan praktis |
+| Batas | keterbatasan penulis dan risiko tambahan yang terlihat dari desain/bukti |
+| Akses | full text, bagian tertentu, abstrak, metadata, atau tidak tersedia |
+
+Gunakan `NR` (tidak dilaporkan/terlihat pada sumber yang dibaca) alih-alih menyimpulkan bahwa informasi tersebut tidak ada dalam versi penuh. Catat halaman/bagian untuk temuan utama. Jangan membandingkan ukuran efek atau mutu metodologis secara langsung jika konstruk, desain, populasi, atau metriknya tidak sebanding.
+
+### 3. Tinjau tiap studi sesuai desainnya
+
+Periksa keselarasan pertanyaan–desain–data–analisis–kesimpulan. Muat [panduan penilaian metode](references/method-appraisal.md) hanya untuk jenis desain yang ada dalam korpus; pilih pertanyaan yang relevan dan jangan memperlakukan daftar itu sebagai checklist wajib atau dasar skor universal.
+
+Periksa klaim terhadap bukti yang dikutip, definisi/operasionalisasi, unit/dimensi dan persamaan bila relevan, alternatif penjelasan, generalisasi, konflik kepentingan yang dinyatakan, serta reproduktibilitas yang dapat dinilai dari materi. Jangan menyebut aspek tidak dilaporkan sebagai bukti bahwa prosedur tidak dilakukan.
+
+### 4. Sintesis lintas-paper
+
+Kelompokkan hasil berdasarkan tema atau pertanyaan, bukan urutan ringkasan abstrak. Nyatakan:
+
+- pola yang konsisten beserta paper dan locator pendukung;
+- perbedaan desain/konteks yang dapat menjelaskan hasil berbeda;
+- hasil yang bertentangan, termasuk bukti yang melemahkan narasi dominan;
+- area yang hanya didukung satu paper atau bukti akses terbatas;
+- batas perbandingan karena definisi, ukuran, sampel, periode, atau metode tidak sepadan.
+
+Jangan meratakan perbedaan atau menyimpulkan konsensus dari kesamaan kata kunci. Jangan melakukan meta-analisis, penilaian risiko bias formal, atau klaim kausal komparatif tanpa data dan metode yang memadai.
+
+Saat membandingkan studi, bedakan **perbedaan hasil** dari **perbedaan pertanyaan/desain/konteks**. Jangan anggap hasil berlawanan sebagai kontradiksi langsung sebelum memeriksa definisi konstruk, populasi, pembanding, periode, ukuran hasil, dan ketidakpastian. Jika faktor-faktor tersebut tidak dapat direkonsiliasi, laporkan sebagai hasil yang belum dapat dibandingkan.
+
+### 4a. Periksa hubungan klaim dan sitasi
+
+Untuk klaim inti yang penting bagi review atau gap, cocokkan sitasi dengan isi sumber primer yang tersedia. Pastikan sumber memang mendukung klaim, populasi/konteks dan batasannya sesuai, serta klaim sekunder tidak disajikan seolah telah diverifikasi dari studi asli. Jika teks penuh sumber sitiran tidak tersedia, tandai verifikasi sitasi sebagai terbatas. Bedakan rujukan yang salah/tidak relevan dan rujukan yang hanya belum dapat diverifikasi.
+
+### 5. Turunkan kandidat research gap dengan hati-hati
+
+Untuk setiap kandidat, tuliskan: **pernyataan terbatas**, **jenis gap** (empiris, metodologis, teoretis, kontekstual, pengukuran, bukti bertentangan, implementasi, atau validasi), **apa yang ditunjukkan korpus**, **apa yang belum dijawab**, **paper/locator pendukung**, **bukti tandingan**, **batas korpus**, **tingkat dukungan**, dan **pencarian/verifikasi berikutnya**.
+
+Sebut sebagai “gap dalam korpus yang ditinjau” atau “pertanyaan yang belum terjawab oleh sumber ini” jika hanya beberapa paper yang disediakan. Jangan menyatakan “belum pernah diteliti”, “pertama”, atau novelty bidang secara luas berdasarkan korpus kecil, abstrak saja, atau pencarian yang tidak terdokumentasi. Empat paper dapat membantu menemukan pola dan pertanyaan lanjutan, tetapi biasanya belum cukup untuk memastikan ketiadaan studi lain. Jika perluasan pencarian dibutuhkan, usulkan database/istilah/kriteria yang relevan sebagai rencana, bukan mengaku telah mencari.
+
+Gap bukan otomatis kelemahan paper. Nilai kepentingan, kebaruan, kelayakan, dan etika sebagai pertimbangan terpisah; jangan memilih topik atau menetapkan kesimpulan final bagi peneliti.
+
+## Hasil yang disarankan
+
+Sesuaikan panjang dengan kebutuhan. Untuk review empat paper atau lebih, hasil yang mudah diperiksa biasanya mencakup:
+
+1. **Ringkasan eksekutif**: pertanyaan review, pola utama, konflik/batas penting.
+2. **Register sumber dan batas akses**.
+3. **Matriks perbandingan** dengan dimensi yang relevan, bukan kolom kosong demi kelengkapan.
+4. **Catatan kritis per paper**: temuan berlokasi, alasan, prioritas/dampak, dan tindakan atau pertanyaan peninjauan.
+5. **Sintesis lintas-paper**: tema, konsistensi, konflik, dan keterbandingan.
+6. **Kandidat gap dan langkah verifikasi** dengan kekuatan bukti yang dibatasi korpus.
+7. **Batas review dan keputusan yang masih perlu dibuat peneliti**.
+
+Untuk permintaan peer-review terhadap satu naskah, adaptasikan ke format laporan: ringkasan kontribusi yang dinyatakan penulis; kontribusi dan cakupan yang dapat diverifikasi; major comments bernomor dengan bukti/lokasi dan alasan; minor comments; pertanyaan untuk editor bila diminta; serta rekomendasi editorial hanya jika pengguna meminta dan pedoman venue tersedia. Jangan meniru suara atau keputusan editor secara definitif, dan jangan mengarang kebijakan jurnal.
+
+Buat artifact `academic-review.md` atau file lain hanya bila diminta atau berguna untuk pekerjaan lanjutan. Jangan membuat seluruh paket file untuk permintaan ringkas.
+
+## Prioritas temuan dan kendali manusia
+
+Prioritaskan temuan berdasarkan dampaknya pada validitas, interpretasi, reprodusibilitas, atau kegunaan:
+
+- **Kritis**: berpotensi membatalkan kesimpulan inti atau menunjukkan masalah integritas yang memerlukan perhatian segera.
+- **Mayor**: melemahkan sebagian besar inferensi atau memerlukan analisis/penjelasan penting.
+- **Minor**: ketidakjelasan atau kekurangan terbatas yang tidak mengubah kesimpulan utama.
+- **Editorial/opsional**: saran untuk keterbacaan atau pekerjaan lanjutan.
+
+Jangan menyamakan prioritas dengan probabilitas kesalahan. Untuk tiap temuan, berikan lokasi, bukti, alasan, dampak, status kepastian (terverifikasi dari sumber / indikasi yang perlu klarifikasi / saran), dan tindakan yang disarankan. Tidak perlu membuat skor agregat atau label tunggal “valid/tidak valid”. Peneliti atau editor memutuskan penerimaan kritik, kepentingan gap, interpretasi, dan penggunaan review.

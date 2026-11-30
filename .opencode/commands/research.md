@@ -23,6 +23,13 @@ research interest → problem framing → research landscape → research questi
 
 Gunakan hanya skill yang dibutuhkan, berurutan:
 
+Untuk permintaan **review paper yang diberikan (termasuk beberapa paper atau tautan)**, gunakan jalur ini secara proporsional; jangan memulai seluruh workflow perencanaan riset jika pengguna hanya meminta review:
+
+- `scientific-review` menentukan scope, status akses sumber, dan kritik yang berlokasi.
+- Untuk perbandingan lintas paper, `literature-mapping` membuat matriks dan sintesis berbasis bukti.
+- `research-gap-analysis` merumuskan kandidat gap hanya setelah map cukup; batasi klaim pada korpus dan cakupan pencarian nyata.
+- Kembalikan temuan, locator, konflik, kandidat gap, batas akses/cakupan, dan pemeriksaan manusia yang masih diperlukan. Jika paper berasal dari tautan, jangan menyatakan teks penuh telah dibaca bila hanya abstrak/metadata yang tersedia.
+
 1. `research-framing` memisahkan topic, problem, phenomenon, context, dan pertanyaan.
 2. `literature-mapping` memetakan sumber yang benar-benar diberikan/diperiksa. Tanpa sumber, buat peta kebutuhan pencarian; jangan menulis literature review seolah penelusuran telah dilakukan.
 3. `research-question-design` mematangkan kandidat berdasarkan peta awal dan menilai fokus, keterjawaban, data, dan feasibility.
