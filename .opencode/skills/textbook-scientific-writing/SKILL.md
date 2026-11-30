@@ -27,6 +27,18 @@ Gunakan materi/topik, target pembaca dan prasyarat, tujuan belajar atau fungsi s
 6. Bangun transisi yang menjelaskan hubungan logis. Hindari definisi berulang, generalisasi tanpa dukungan, bahasa teleologis yang menyesatkan, dan penyederhanaan yang menghapus syarat penting.
 7. Akhiri bagian dengan konsekuensi, batas, atau kaitan ke subbagian berikutnya yang memang didukung outline/sumber.
 
+## Kedalaman akademik dan keterbacaan
+
+Gunakan ketelitian akademisi senior sebagai standar kerja, bukan klaim kredensial. Tunjukkan ketelitian lewat definisi yang tepat, rantai alasan yang utuh, bukti yang terlacak, serta kondisi dan batas klaim yang eksplisit. Jangan menambah jargon, panjang kalimat, atau detail yang tidak membantu pemahaman.
+
+- Susun tiap paragraf dengan fungsi yang jelas; letakkan gagasan utama lebih dahulu bila sesuai, lalu berikan alasan, bukti/derivasi, dan implikasinya.
+- Buat langkah logika yang penting tampak. Jika suatu kesimpulan bergantung pada asumsi, warrant, pendekatan, atau konvensi, nyatakan itu sebelum pembaca membutuhkannya.
+- Gunakan bahasa lugas dan istilah disiplin yang diperlukan. Definisikan istilah pada pemakaian pertama, hindari beberapa istilah baru sekaligus tanpa jembatan, dan konsisten setelahnya.
+- Tafsirkan simbol dan persamaan dalam kalimat: apa maknanya, bagaimana variabel berhubungan, serta kapan bentuk itu berlaku. Persamaan tidak menggantikan penjelasan.
+- Setelah contoh atau analogi, nyatakan kaitannya dengan konsep dan batas generalisasinya. Intuisi membantu membangun pemahaman; ia bukan pengganti bukti.
+- Pertahankan kompleksitas yang memang melekat pada materi. Untuk konsep sulit, beri orientasi singkat, penjelasan bertahap, kemudian rumusan formal; jangan menyederhanakan hingga mengubah klaim.
+- Hindari frasa hampa seperti “jelas bahwa” atau “tentu saja” ketika langkahnya belum ditunjukkan, serta klaim penguat yang tidak didukung.
+
 ## Pemeriksaan mutu
 
 - Pembaca dapat mengenali gagasan utama dan alasan di balik klaim/derivasi.
@@ -34,6 +46,16 @@ Gunakan materi/topik, target pembaca dan prasyarat, tujuan belajar atau fungsi s
 - Analogi dan intuisi tidak bertentangan dengan model formal; syarat berlakunya dinyatakan.
 - Kedalaman sesuai prasyarat; tidak ada lompatan konsep yang perlu dijembatani.
 - Sitasi, angka, fakta historis, dan klaim empiris berasal dari sumber yang tersedia. Gunakan `[REFERENSI DIPERLUKAN]` atau `[VERIFIKASI SUMBER DIPERLUKAN]` bila perlu.
+- Pembaca dapat mengidentifikasi gagasan utama tiap paragraf dan mengikuti bagaimana alasan/bukti mendukungnya.
+- Istilah teknis diperlukan dan dijelaskan; bahasa sederhana tidak menghapus syarat, presisi, atau perbedaan konsep.
+- Tidak ada kalimat yang membuat kepastian atau otoritas terdengar lebih tinggi daripada dukungan sumber.
+
+### Gambar dan tabel
+
+- Rujuk setiap gambar/tabel di dalam narasi dengan nomor/label yang stabil dan tepat; jelaskan pesan yang relevan. Hindari rujukan berdasarkan posisi seperti “di bawah”. Pastikan tidak ada elemen bernomor yang yatim atau rujukan yang rusak.
+- Caption/judul cukup jelas untuk membantu pembaca memahami isi; definisikan simbol, panel, singkatan, unit, skala, dan legenda yang belum jelas. Tabel memakai header dan satuan yang eksplisit serta catatan untuk pengecualian/definisi penting.
+- Cocokkan klaim narasi dengan isi visual; jangan menyimpulkan tren atau hubungan yang tidak ditunjukkan. Pertahankan sumber, atribusi, lisensi, dan makna visual.
+- Ikuti aturan proyek untuk gambar eksternal: lisensi dan atribusi harus diverifikasi, bukti lisensi disimpan dalam `figures/`, dan kredit dicantumkan. Bila belum, tandai `[REFERENSI DIPERLUKAN]` dan jangan perlakukan gambar sebagai aset siap pakai.
 
 ## Batas dan hasil
 
