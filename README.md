@@ -70,6 +70,78 @@ Permintaan natural-language adalah cara utama. Anda dapat memakai command ini se
 | `/review` | Meninjau proposal, metodologi, manuscript, report, interpretasi data, atau bahan ajar. |
 | `/analyze` | Menginspeksi, memvalidasi, lalu menganalisis data dengan checkpoint metode dan perubahan. |
 
+## Katalog 65 skill
+
+Skill adalah panduan kerja khusus yang dibaca sesuai kebutuhan; pengguna tidak perlu memilihnya satu per satu. Lecturer Lead memilih skill yang paling relevan untuk permintaan. Klik nama skill untuk membaca instruksi lengkapnya.
+
+| Skill | Area | Kegunaan |
+| --- | --- | --- |
+| [academic-style](.opencode/skills/academic-style/SKILL.md) | Penulisan | Memperbaiki keterbacaan, terminologi, dan nada akademik tanpa mengubah makna atau tingkat kepastian. |
+| [academic-writing](.opencode/skills/academic-writing/SKILL.md) | Penulisan | Mengarahkan penulisan atau revisi ke panduan yang sesuai sambil mempertahankan kekuatan klaim. |
+| [analysis-diagnostics](.opencode/skills/analysis-diagnostics/SKILL.md) | Analisis data | Memeriksa residual, pengamatan berpengaruh, konvergensi, sensitivitas, ketidakpastian, dan risiko overfit. |
+| [analysis-plan](.opencode/skills/analysis-plan/SKILL.md) | Analisis data | Menyusun rencana analisis sebelum melihat hasil dan memilih pendekatan sesuai jenis data serta pertanyaan. |
+| [assessment-blueprint](.opencode/skills/assessment-blueprint/SKILL.md) | Pengajaran & asesmen | Memetakan tujuan belajar ke bentuk soal, cakupan, bobot, jumlah, dan tingkat kesulitan. |
+| [assessment-review](.opencode/skills/assessment-review/SKILL.md) | Pengajaran & asesmen | Meninjau keselarasan, kejelasan, kesulitan, fairness, dan kelayakan asesmen. |
+| [beamer-presentation](.opencode/skills/beamer-presentation/SKILL.md) | Dokumen & presentasi | Membuat source presentasi akademik Beamer dan PDF dari peta slide yang disetujui. |
+| [budget-rationale](.opencode/skills/budget-rationale/SKILL.md) | Proposal & perencanaan | Memeriksa konsistensi kategori dan alasan anggaran dengan metode tanpa mengarang angka. |
+| [chapter-continuity](.opencode/skills/chapter-continuity/SKILL.md) | Buku ajar | Memeriksa konsistensi istilah, prasyarat, dan alur antarbagian atau bab yang dipilih. |
+| [chapter-outline](.opencode/skills/chapter-outline/SKILL.md) | Buku ajar | Menyusun kerangka bab yang siap dikembangkan bertahap dan sesuai pembaca. |
+| [claim-evidence-alignment](.opencode/skills/claim-evidence-alignment/SKILL.md) | Bukti & review | Memeriksa apakah cakupan dan kepastian klaim sebanding dengan bukti pendukung. |
+| [concept-sequencing](.opencode/skills/concept-sequencing/SKILL.md) | Pengajaran & asesmen | Mengurutkan konsep dari prasyarat menuju aplikasi dan memeriksa beban belajar/sesi. |
+| [concise-scientific-writing](.opencode/skills/concise-scientific-writing/SKILL.md) | Penulisan | Memadatkan tulisan ilmiah tanpa menghapus logika, atribusi, batas, atau ketidakpastian. |
+| [content-map](.opencode/skills/content-map/SKILL.md) | Pengajaran & asesmen | Membuat peta konsep yang menghubungkan prasyarat, konsep inti, dukungan, dan aplikasi. |
+| [curve-fitting](.opencode/skills/curve-fitting/SKILL.md) | Analisis data | Membandingkan model kurva berdasarkan alasan pemilihan, parameter, residual, ketidakpastian, dan risiko ekstrapolasi. |
+| [data-inspection](.opencode/skills/data-inspection/SKILL.md) | Analisis data | Memeriksa struktur dan pola data tanpa mengubah atau membersihkan data mentah. |
+| [data-validation](.opencode/skills/data-validation/SKILL.md) | Analisis data | Memeriksa kesesuaian struktur dan nilai data dengan kebutuhan analisis, beserta status yang dapat ditelusuri. |
+| [document-continuity](.opencode/skills/document-continuity/SKILL.md) | Dokumen & presentasi | Memeriksa konsistensi istilah, notasi, tujuan, metode, hasil, referensi, dan klaim lintas dokumen panjang. |
+| [document-export](.opencode/skills/document-export/SKILL.md) | Dokumen & presentasi | Menyiapkan source LaTeX dan PDF akademik hasil compile, termasuk pemeriksaan visual bila tersedia. |
+| [evidence-check](.opencode/skills/evidence-check/SKILL.md) | Bukti & review | Mengklasifikasikan klaim akademik dan menunjukkan bukti yang tersedia atau masih diperlukan. |
+| [evidence-synthesis](.opencode/skills/evidence-synthesis/SKILL.md) | Bukti & review | Menautkan klaim laporan ke evidence yang tersedia dan menandai kekosongan tanpa mengarang. |
+| [exercise-design](.opencode/skills/exercise-design/SKILL.md) | Pengajaran & asesmen | Membuat latihan secukupnya dengan variasi tujuan belajar dan tingkat tantangan. |
+| [experimental-design](.opencode/skills/experimental-design/SKILL.md) | Riset & proposal | Merancang eksperimen dengan kontrol, replikasi, kalibrasi, ketidakpastian, keselamatan, dan pencatatan data. |
+| [hypothesis-design](.opencode/skills/hypothesis-design/SKILL.md) | Riset & proposal | Merumuskan hipotesis atau prediksi yang dapat diuji dan membedakannya dari asumsi serta pertanyaan eksploratif. |
+| [learning-objectives](.opencode/skills/learning-objectives/SKILL.md) | Pengajaran & asesmen | Menyusun tujuan belajar yang spesifik, terukur, serta sesuai jenjang dan waktu. |
+| [lecture-notes-writing](.opencode/skills/lecture-notes-writing/SKILL.md) | Buku ajar | Menulis catatan kuliah yang ringkas dan praktis untuk dosen atau peserta kuliah. |
+| [lesson-outline](.opencode/skills/lesson-outline/SKILL.md) | Pengajaran & asesmen | Mengubah tujuan belajar menjadi kerangka sesi dengan alokasi waktu yang masuk akal. |
+| [limitation-analysis](.opencode/skills/limitation-analysis/SKILL.md) | Riset & proposal | Mengidentifikasi batas data, metode, sampel, pengukuran, dan generalisasi secara spesifik. |
+| [literature-mapping](.opencode/skills/literature-mapping/SKILL.md) | Riset & proposal | Memetakan tema, metode, konteks, temuan, konflik, dan keterbatasan dari sumber yang benar-benar diakses. |
+| [material-architecture](.opencode/skills/material-architecture/SKILL.md) | Pengajaran & asesmen | Merancang struktur bahan ajar menengah atau panjang sebelum penulisan dimulai. |
+| [measurement-uncertainty](.opencode/skills/measurement-uncertainty/SKILL.md) | Analisis data | Menghitung dan membedakan ketidakpastian pengukuran serta propagasinya dengan asumsi eksplisit. |
+| [methodology-audit](.opencode/skills/methodology-audit/SKILL.md) | Riset & proposal | Meninjau ancaman validitas, bias, asumsi statistik, reproduksibilitas, dan kelayakan desain. |
+| [methodology-design](.opencode/skills/methodology-design/SKILL.md) | Riset & proposal | Membandingkan pilihan desain penelitian berdasarkan pertanyaan, data, validitas, etika, dan kelayakan. |
+| [misconception-check](.opencode/skills/misconception-check/SKILL.md) | Pengajaran & asesmen | Mengantisipasi miskonsepsi untuk membantu dosen merancang intervensi pengajaran. |
+| [module-writing](.opencode/skills/module-writing/SKILL.md) | Buku ajar | Mengembangkan modul mandiri dengan tujuan, penjelasan, aktivitas, latihan, dan refleksi. |
+| [novelty-claim-review](.opencode/skills/novelty-claim-review/SKILL.md) | Riset & proposal | Menguji agar klaim kebaruan proposal tidak melampaui cakupan bukti literatur. |
+| [numerical-modeling](.opencode/skills/numerical-modeling/SKILL.md) | Analisis data | Membantu komputasi numerik dengan metode, error, konvergensi, stabilitas, dan benchmark yang dinyatakan. |
+| [pedagogical-review](.opencode/skills/pedagogical-review/SKILL.md) | Pengajaran & asesmen | Meninjau keselarasan tujuan, urutan materi, beban kognitif, dan kesesuaian audiens. |
+| [proposal-architecture](.opencode/skills/proposal-architecture/SKILL.md) | Riset & proposal | Menyusun kerangka proposal generik sambil membedakannya dari format institusi atau pendanaan tertentu. |
+| [proposal-review](.opencode/skills/proposal-review/SKILL.md) | Riset & proposal | Meninjau koherensi, signifikansi, kelayakan, metode, kebaruan, bukti, timeline, dan risiko proposal. |
+| [question-bank](.opencode/skills/question-bank/SKILL.md) | Pengajaran & asesmen | Membuat dan memelihara bank soal terstruktur tanpa memerlukan database. |
+| [question-design](.opencode/skills/question-design/SKILL.md) | Pengajaran & asesmen | Menyusun butir asesmen yang selaras dengan tujuan, jelas, dan dapat dijawab. |
+| [recommendation-design](.opencode/skills/recommendation-design/SKILL.md) | Bukti & review | Menyusun rekomendasi laporan yang dapat ditindaklanjuti, proporsional, dan terkait evidence. |
+| [reference-management](.opencode/skills/reference-management/SKILL.md) | Bukti & review | Mengaudit konsistensi sitasi, daftar pustaka, dan provenance tanpa membuat referensi. |
+| [research-framing](.opencode/skills/research-framing/SKILL.md) | Riset & proposal | Mengubah minat riset menjadi masalah, fenomena, konteks, dan fokus yang dapat diteliti tanpa mengklaim novelty. |
+| [research-gap-analysis](.opencode/skills/research-gap-analysis/SKILL.md) | Riset & proposal | Menguji kandidat gap berdasarkan peta literatur, bukti pendukung/tandingan, cakupan pencarian, dan relevansi. |
+| [research-question-design](.opencode/skills/research-question-design/SKILL.md) | Riset & proposal | Merancang dan meninjau pertanyaan riset agar fokus, dapat dijawab, dan sesuai bukti yang mungkin diperoleh. |
+| [result-interpretation](.opencode/skills/result-interpretation/SKILL.md) | Analisis data | Memisahkan observasi, hasil statistik/model, interpretasi, dan kesimpulan ilmiah. |
+| [results-to-findings](.opencode/skills/results-to-findings/SKILL.md) | Bukti & review | Memisahkan hasil mentah, temuan, interpretasi, dan rekomendasi dalam laporan. |
+| [revision](.opencode/skills/revision/SKILL.md) | Penulisan | Mengubah komentar reviewer atau daftar isu menjadi rencana dan revisi yang dapat dilacak. |
+| [rubric-design](.opencode/skills/rubric-design/SKILL.md) | Pengajaran & asesmen | Membuat draft rubrik sederhana dengan kriteria dan deskriptor yang dapat diamati. |
+| [scientific-argumentation](.opencode/skills/scientific-argumentation/SKILL.md) | Penulisan | Memperjelas argumen ilmiah dan hubungan antara alasan, evidence, warrant, dan batas klaim. |
+| [scientific-plotting](.opencode/skills/scientific-plotting/SKILL.md) | Analisis data | Merancang grafik ilmiah berdasarkan pertanyaan, data, satuan, ketidakpastian, dan keterlacakan. |
+| [scientific-python](.opencode/skills/scientific-python/SKILL.md) | Analisis data | Membuat script komputasi saintifik yang dapat dijalankan ulang tanpa mengubah data mentah. |
+| [scientific-review](.opencode/skills/scientific-review/SKILL.md) | Bukti & review | Mengkritisi naskah atau membandingkan beberapa paper, melacak bukti, dan merumuskan gap terbatas pada korpus. |
+| [scientific-validation](.opencode/skills/scientific-validation/SKILL.md) | Bukti & review | Mengaudit konsistensi klaim, persamaan, satuan, kondisi batas, evidence, dan kesimpulan tanpa sertifikasi mutlak. |
+| [section-structure](.opencode/skills/section-structure/SKILL.md) | Penulisan | Merancang urutan dan fungsi bagian tulisan akademik sesuai genre serta tujuan. |
+| [slide-architecture](.opencode/skills/slide-architecture/SKILL.md) | Dokumen & presentasi | Merancang alur dan peta slide presentasi akademik sebelum deck dibuat. |
+| [solution-check](.opencode/skills/solution-check/SKILL.md) | Pengajaran & asesmen | Memeriksa kunci/pembahasan, satuan, ambiguitas, dan kemungkinan jawaban alternatif. |
+| [statistical-analysis](.opencode/skills/statistical-analysis/SKILL.md) | Analisis data | Memilih analisis statistik berdasarkan pertanyaan, desain, tipe variabel, dan asumsi. |
+| [textbook-chapter-writing](.opencode/skills/textbook-chapter-writing/SKILL.md) | Buku ajar | Menulis draft bab buku atau diktat dengan alur konsep, rigor, dan konsistensi. |
+| [textbook-scientific-writing](.opencode/skills/textbook-scientific-writing/SKILL.md) | Buku ajar | Menulis atau menyunting penjelasan ilmiah buku ajar secara akurat, bertahap, dan mudah dipelajari. |
+| [timeline-design](.opencode/skills/timeline-design/SKILL.md) | Proposal & perencanaan | Menyusun timeline berdasarkan ketergantungan kegiatan, durasi, milestone, dan buffer. |
+| [worked-example](.opencode/skills/worked-example/SKILL.md) | Pengajaran & asesmen | Menyusun contoh terpandu yang menjelaskan alasan dan langkah, bukan hanya jawaban akhir. |
+| [work-package-design](.opencode/skills/work-package-design/SKILL.md) | Proposal & perencanaan | Mengubah objective proposal menjadi paket kerja dengan dependencies, output, milestone, dan risiko. |
+
 Grafik, fitting, uncertainty, dan simulasi tetap dapat diminta dengan bahasa biasa; Lecturer Lead memilih kemampuan yang sesuai. Untuk pekerjaan besar, mulai dengan struktur dan setujui arahnya sebelum ekspansi.
 
 Panduan analisis, komputasi ilmiah, grafik, curve fitting, uncertainty, dan reproducibility tersedia di [`docs/25-data-analysis.md`](docs/25-data-analysis.md) sampai [`docs/30-reproducible-analysis.md`). Coba [demo analisis kalibrasi sintetis](examples/data-analysis/calibration/README.md) dan [contoh grafik ilmiah](examples/scientific-graphs/README.md); keduanya bukan data atau hasil eksperimen.
