@@ -3,6 +3,9 @@ name: numerical-modeling
 description: Membantu komputasi numerik dasar dengan metode, error, convergence, stability, dan benchmark eksplisit.
 ---
 
+## Standar mutu lintas skill
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+
 ## Purpose
 Menyelesaikan model numerik sederhana secara dapat diperiksa, bukan membangun solver umum yang kompleks.
 

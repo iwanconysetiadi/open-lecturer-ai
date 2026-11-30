@@ -3,6 +3,9 @@ name: question-design
 description: Menyusun butir asesmen yang selaras, jelas, dan dapat dijawab.
 ---
 
+## Standar mutu lintas skill
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+
 Dukung pilihan ganda, jawaban singkat, esai, pemecahan masalah, dan studi kasus. Gunakan tujuan dan blueprint yang tersedia.
 
 ## Pemeriksaan tiap butir
@@ -15,3 +18,9 @@ Dukung pilihan ganda, jawaban singkat, esai, pemecahan masalah, dan studi kasus.
 6. Tulis kunci/pedoman jawaban terpisah dan periksa bahwa butir memang bisa dijawab.
 
 Butir adalah draft. Dosen memeriksa akurasi konten, fairness, dan kesesuaian dengan aturan asesmen institusi.
+
+Untuk pilihan ganda, hindari opsi saling tumpang tindih, “semua jawaban di atas”, pola kunci yang dapat ditebak, dan pengecoh yang salah karena typo/ketidakjelasan alih-alih miskonsepsi yang relevan. Untuk esai/terbuka, nyatakan ruang lingkup jawaban atau kriteria yang akan dinilai. Jangan menyebut soal terkalibrasi tanpa data uji coba.
+
+## Batas dan hasil
+
+Jika outcome, level, atau aturan asesmen tidak diketahui, buat draft bersyarat atau tanyakan hanya unsur yang menentukan kebenaran butir. Keluaran: butir dengan instruksi/data lengkap dan kunci/rubrik terpisah bila diminta, plus asumsi yang perlu divalidasi.

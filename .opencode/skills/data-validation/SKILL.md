@@ -3,6 +3,9 @@ name: data-validation
 description: Menilai apakah struktur dan nilai data sesuai permintaan analisis serta memberi status validasi yang dapat ditelusuri.
 ---
 
+## Standar mutu lintas skill
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+
 ## Purpose
 Membuat quality gate yang eksplisit tanpa mengubah raw data.
 

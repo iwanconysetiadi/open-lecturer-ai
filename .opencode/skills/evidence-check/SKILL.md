@@ -3,6 +3,9 @@ name: evidence-check
 description: Mengklasifikasikan klaim akademik dan menandai bukti yang belum tersedia.
 ---
 
+## Standar mutu lintas skill
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+
 Gunakan saat membuat atau meninjau klaim faktual, ilmiah, atau kuantitatif. Baca `policies/evidence.md` untuk label proyek.
 
 ## Periksa setiap klaim penting
@@ -19,3 +22,7 @@ Gunakan saat membuat atau meninjau klaim faktual, ilmiah, atau kuantitatif. Baca
 5. Jika bukti hilang, tandai `[BUKTI DIPERLUKAN]` atau `[REFERENSI DIPERLUKAN]`; tanyakan sumber kepada pengguna bila diperlukan.
 
 Jangan membuat paper, penulis, DOI, data, hasil eksperimen, kutipan, atau tautan. Jangan menaikkan status klaim hanya karena terdengar meyakinkan. Status VERIFIED berarti sumber yang dirujuk telah diperiksa, bukan bahwa semua interpretasinya pasti benar.
+
+## Batas dan hasil
+
+Jika klaim tidak dapat dipecah atau sumbernya tidak tersedia, tandai `UNKNOWN`/`REFERENCE REQUIRED` dan jangan mengisi celah dari ingatan. Keluaran: tabel klaim, status, sumber/lokasi, alasan, batas, dan bukti yang masih dibutuhkan.

@@ -3,6 +3,9 @@ name: learning-objectives
 description: Merumuskan tujuan belajar yang spesifik, terukur, dan sesuai level serta waktu.
 ---
 
+## Standar mutu lintas skill
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+
 Gunakan saat merancang atau meninjau tujuan pembelajaran. Jika memungkinkan, pastikan topik, level awal peserta, durasi, dan konteks mata kuliah diketahui. Tandai informasi yang belum tersedia.
 
 ## Langkah
@@ -19,3 +22,9 @@ Gunakan saat merancang atau meninjau tujuan pembelajaran. Jika memungkinkan, pas
 - **Lebih baik:** “Setelah menganalisis diagram dua sumber koheren, mahasiswa dapat memprediksi lokasi garis simpul dan perut serta menjelaskan alasannya.”
 
 Contoh ini adalah ilustrasi rancangan, bukan klaim tentang kurikulum tertentu. Minta dosen memeriksa prasyarat dan kesesuaian dengan capaian mata kuliah.
+
+Satu tujuan sebaiknya menyatakan satu performa utama yang dapat diamati; bila memuat beberapa tindakan, pastikan semuanya dapat dinilai dalam waktu yang sama. Bedakan kondisi pengerjaan dan kriteria keberhasilan dari aktivitas belajar. Jangan memaksakan angka target/ambang bila belum ditentukan dosen atau standar mata kuliah.
+
+## Batas dan hasil
+
+Jika level peserta, durasi, atau standar kurikulum tak diketahui, jangan mengklaim tujuan sudah terkalibrasi; tandai asumsi. Sajikan tujuan beserta outcome yang diukur dan aktivitas/asesmen yang dapat memberi bukti pencapaian.

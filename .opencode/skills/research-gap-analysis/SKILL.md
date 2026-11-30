@@ -3,6 +3,9 @@ name: research-gap-analysis
 description: Menguji kandidat gap riset berdasarkan bukti dan membedakan jenis gap tanpa klaim kosong.
 ---
 
+## Standar mutu lintas skill
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+
 ## Purpose
 Menilai apa yang belum dipahami atau belum teruji dalam korpus yang benar-benar dipetakan.
 

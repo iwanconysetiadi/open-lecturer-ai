@@ -3,6 +3,9 @@ name: literature-mapping
 description: Memetakan literatur yang benar-benar tersedia menurut tema, metode, konteks, temuan, konflik, dan keterbatasan.
 ---
 
+## Standar mutu lintas skill
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+
 ## Purpose
 Menyintesis lanskap sumber, bukan menghasilkan daftar paper atau klaim tanpa sumber.
 

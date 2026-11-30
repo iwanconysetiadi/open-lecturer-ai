@@ -3,6 +3,9 @@ name: scientific-validation
 description: Mengaudit konsistensi ilmiah, persamaan, unit, boundary conditions, evidence, dan kesimpulan tanpa memberi sertifikasi mutlak.
 ---
 
+## Standar mutu lintas skill
+Gunakan panduan khusus skill ini sebagai prosedur inti dan [standar mutu akademik](../../../policies/academic-quality.md) sebagai prinsip lintas tugas. Terapkan hanya langkah yang relevan. Untuk tugas mikro, jawab langsung di chat; buat file bila diminta atau berguna untuk pekerjaan lanjutan. Bedakan apa yang diperiksa/dijalankan dari asumsi atau saran, nyatakan batas yang berpengaruh, dan berhenti untuk meminta input hanya bila kekurangannya mengubah validitas atau arah hasil. Jaga hasil tetap dapat ditinjau manusia.
+
 ## Purpose
 Membantu pemeriksaan ilmiah yang transparan dan terbatas pada sumber serta konteks yang tersedia.
 
