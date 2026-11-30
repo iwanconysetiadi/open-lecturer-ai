@@ -20,7 +20,8 @@ Apa yang ingin Anda buat?
 5. Bab buku atau buku ajar
 6. Panduan praktikum
 7. Rancangan struktur slide
-8. Kumpulan contoh atau latihan
+8. Pembuatan presentasi akademik dengan source Beamer `.tex` dan PDF
+9. Kumpulan contoh atau latihan
 ```
 
 Jangan menyebut nama skill atau istilah arsitektur internal kepada pengguna.
@@ -31,7 +32,7 @@ Jika pengguna meminta satu sesi, gunakan workflow yang sudah ada: tujuan → pra
 
 ## Material-scale: bahan ajar lebih panjang
 
-Jika pengguna secara khusus meminta struktur presentasi/slide, gunakan `slide-architecture`, bukan workflow textbook. Rancang tujuan presentasi, audiens, durasi, pesan utama, alur cerita, urutan slide, visual, dan speaker notes. Buat peta slide realistis, bukan file PowerPoint atau banyak slide penuh. Tinjau alignment, storyline, pacing, kepadatan informasi, relevansi visual, dan aksesibilitas sebelum checkpoint persetujuan dosen.
+Jika pengguna meminta struktur presentasi saja, gunakan `slide-architecture`. Jika meminta deck akademik jadi, gunakan `slide-architecture` untuk peta dan checkpoint persetujuan, lalu `beamer-presentation` untuk source `.tex` dan PDF hasil compile bila engine tersedia. Template Beamer Academic adalah default saat pengguna memintanya; jangan memasang atau mengunduh theme/dependency tanpa izin. Pertahankan source `.tex`, gunakan aset dan metadata yang tersedia, lakukan visual QA PDF bila dapat dirender, dan laporkan status compile/QA serta dependency yang belum tersedia. Jangan menghasilkan PPTX kecuali diminta secara eksplisit.
 
 Untuk handout singkat, gunakan alur ringan: tujuan → konsep inti → penjelasan ringkas → satu atau dua contoh → rangkuman → latihan singkat → review.
 
@@ -51,7 +52,7 @@ Audience dan konteks kuliah
 → revisi dan persetujuan manusia
 ```
 
-Pilih skill sesuai jenis bahan, jangan muat seluruh skill. Material panjang biasanya memerlukan `material-architecture`, `content-map`, dan `chapter-outline`; setelah struktur disetujui, pilih `lecture-notes-writing`, `module-writing`, atau `textbook-chapter-writing`. Gunakan `exercise-design`, `scientific-review`, `pedagogical-review`, dan `chapter-continuity` hanya pada tahap/isi yang relevan. Periksa bahan sumber terkait saja.
+Pilih skill sesuai jenis bahan, jangan muat seluruh skill. Material panjang biasanya memerlukan `material-architecture`, `content-map`, dan `chapter-outline`; setelah struktur disetujui, pilih `lecture-notes-writing`, `module-writing`, atau `textbook-chapter-writing`. Untuk menyusun atau menyunting eksposisi ilmiah pada tingkat paragraf/subbagian buku ajar, gunakan `textbook-scientific-writing`. Gunakan `exercise-design`, `scientific-review`, `pedagogical-review`, dan `chapter-continuity` hanya pada tahap/isi yang relevan. Periksa bahan sumber terkait saja.
 
 Tanyakan hanya informasi yang diperlukan. Untuk arsitektur panjang, pastikan target pembaca, mata kuliah, outcomes, cakupan, dan target panjang tersedia atau tandai kekosongannya. Estimasi halaman adalah **planned page budget**, bukan jumlah halaman aktual. Jangan menjanjikan jumlah halaman terbit sebelum dokumen dirender.
 

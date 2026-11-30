@@ -17,11 +17,13 @@ Gunakan saat dosen meminta struktur presentasi. Jangan memuat satu textbook penu
 5. Rencanakan visual hanya jika membantu pemahaman. Catat tujuan visual, tipe (diagram/grafik/persamaan/foto/tabel/animasi), elemen wajib, dan sumber (**original**, **user-provided**, **reference required**). Jangan mengarang sumber gambar.
 6. Siapkan speaker notes ringkas: penjelasan tambahan, transisi, pertanyaan mahasiswa, contoh lisan, dan peringatan miskonsepsi bila relevan.
 
+Jika pengguna menyebut template Beamer Academic, petakan tiap slide ke fungsi/layout yang sesuai (mis. pemisah bagian, teks, teks+figur, rumus, tabel, gambar besar, kesimpulan), tetapi jangan memaksakan semua layout atau komposisi ritmis tertentu. Peta yang disetujui dapat diteruskan ke `beamer-presentation` untuk menghasilkan source `.tex` dan PDF.
+
 ## Output dan review
 
 Simpan artifact relevan di folder proyek: `slide-brief.md`, `slide-map.md`, `visual-plan.md`, dan `speaker-notes.md`. Satu ide utama per slide; slide mendukung presentasi dosen dan tidak harus menggantikan bacaan mandiri.
 
-Review alignment tujuan, storyline, pacing, kepadatan informasi, relevansi visual, aksesibilitas, dan notasi. Tampilkan peta sebagai draft, minta dosen menyetujui pesan dan urutan sebelum ekspansi. Skill ini merancang arsitektur, bukan membuat file PowerPoint.
+Review alignment tujuan, storyline, pacing, kepadatan informasi, relevansi visual, aksesibilitas, dan notasi. Tampilkan peta sebagai draft, minta dosen menyetujui pesan dan urutan sebelum ekspansi. Skill ini merancang arsitektur, bukan menghasilkan source `.tex` atau PDF; gunakan `beamer-presentation` setelah peta siap.
 
 ## Batas dan hasil
 
