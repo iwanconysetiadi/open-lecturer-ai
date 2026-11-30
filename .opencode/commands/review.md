@@ -7,7 +7,9 @@ Tinjau file/artifact dan jenis review yang saya minta: $ARGUMENTS
 
 Kenali genre dari file/permintaan. Jika jenis review tidak jelas dan memengaruhi kriteria, tanyakan satu pertanyaan. Jangan rewrite seluruh dokumen kecuali diminta. Baca hanya bagian dan sumber yang diperlukan.
 
-Pilih mode sempit sesuai kebutuhan: `proposal-review`, `methodology-audit`, `scientific-validation`, `evidence-synthesis`, `results-to-findings`, `reference-management`, `document-continuity`, `academic-writing`, atau skill teaching/assessment yang sesuai. Jangan memuat semua skill.
+Pilih mode sempit sesuai kebutuhan: `scientific-review`, `proposal-review`, `methodology-audit`, `scientific-validation`, `evidence-synthesis`, `results-to-findings`, `reference-management`, `document-continuity`, `academic-writing`, atau skill teaching/assessment yang sesuai. Jangan memuat semua skill.
+
+Untuk **review beberapa paper yang diberikan atau ditautkan**, gunakan `scientific-review` untuk scope dan kritik tiap studi; tambahkan `literature-mapping` untuk matriks/sintesis lintas paper; tambahkan `research-gap-analysis` hanya jika bukti dan cakupan cukup. Catat status akses (teks penuh/abstrak/tautan gagal), locator bukti, perbedaan metode/konteks, dan bukti tandingan. Batasi gap pada korpus dan pencarian yang benar-benar dilakukan; jangan mengklaim novelty bidang dari beberapa paper terpilih.
 
 Klasifikasikan temuan dengan severity proporsional:
 
